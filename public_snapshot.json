@@ -1,8 +1,8 @@
 {
   "revision": "2026-11-28",
-  "map_sha256": "35d8e62633dee6d1baaa1c5b22a9892a67b463947174bed888ed52c514f5aab1",
+  "map_sha256": "120fbf456534298a13b9e02ec6309e2f8df584ef15f9ddf0df50b46cdd85b3da",
   "same_bytes_as_requested_map": true,
-  "source_revision": "d64c6cf",
+  "source_revision": "a4690aa",
   "views": {
     "fdr": {
       "pathways": 5,
@@ -19,5 +19,6 @@
     "Manuscript",
     "Raw study files",
     "Complete pathway library tables"
-  ]
+  ],
+  "school_logo": "Supplied UTHealth Houston School of Behavioral Health Sciences mark embedded in header and PDF export"
 }
