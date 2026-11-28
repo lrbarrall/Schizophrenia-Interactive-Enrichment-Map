@@ -1,0 +1,23 @@
+{
+  "revision": "2026-11-28",
+  "map_sha256": "35d8e62633dee6d1baaa1c5b22a9892a67b463947174bed888ed52c514f5aab1",
+  "same_bytes_as_requested_map": true,
+  "source_revision": "d64c6cf",
+  "views": {
+    "fdr": {
+      "pathways": 5,
+      "links": 4
+    },
+    "context": {
+      "pathways": 45,
+      "links": 319
+    }
+  },
+  "scope": "Standalone derived-results presentation only",
+  "excluded": [
+    "Private repository history",
+    "Manuscript",
+    "Raw study files",
+    "Complete pathway library tables"
+  ]
+}
