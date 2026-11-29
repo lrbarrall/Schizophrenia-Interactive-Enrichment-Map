@@ -1,6 +1,6 @@
 {
-  "revision": "2026-11-28",
-  "map_sha256": "22eb8eca3e3bc0ee44e7a8cf507cbf0ff261ba74d51ebb1e11cef2f6052849a8",
+  "revision": "2026-11-29",
+  "map_sha256": "9b3d4c19b7abe1fd9f1011d398eebd49c80e2f04184e90da73d811731ff70a02",
   "same_bytes_as_requested_map": false,
   "views": {
     "fdr": {
@@ -21,7 +21,7 @@
   ],
   "school_logo": "Supplied orange-and-gray UTHealth Houston mark, top-right of HTML Evidence view box only; excluded from PDF and static exports",
   "designer_credit": "Designed by Lorna Barrall; HTML only",
-  "documentation_revision": "2026-11-28",
+  "documentation_revision": "2026-11-29",
   "root_analysis_payload_unchanged": true,
   "gallery": "gallery.html",
   "published_maps": 11,
@@ -30,5 +30,6 @@
   "source_provenance": "Per-map source and published HTML checksums are recorded in public_maps.json.",
   "layout_revision": "Separate module regions with deterministic within-module spring placement; original GWAS root layout retained",
   "text_collision_guard": "Measured joint packing for visible pathway, module and gene labels; PDF capture included; placement math tested at 100\u2013800%; live browser validation pending",
-  "auto_fit_revision": "Responsive module-row packing to panel aspect ratio; tight visible bounds; unused plot frame excluded; manual zoom retained"
+  "auto_fit_revision": "Responsive module-row packing to panel aspect ratio; tight visible bounds; unused plot frame excluded; manual zoom retained",
+  "hover_revision": "Direct pathway/neighbor/edge highlighting; stationary label hit targets and camera; preview anchored to measured rendered label. Handler simulation passed; live browser pending."
 }

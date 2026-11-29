@@ -57,3 +57,5 @@ Module overviews place each frozen group in its own space, following the origina
 Visible pathway labels, module headings and shared-gene labels use a joint collision guard based on measured screen rectangles, including rotated text. Labels can move outward when space is tight; full text is retained. The guard also runs immediately before PDF capture.
 
 Auto-fit uses the visible diagram bounds with small margins. Separated-module overviews repack their rows and columns to match the panel proportions on resize; focused views keep their connection layout. Manual zoom and the text-size controls remain available.
+
+Hover highlights the pathway, its direct neighbours and their connecting edges while keeping label hit targets and the camera stationary. An enlarged pointer-transparent preview uses the actual rendered pathway-label position; leaving the pathway restores the current selection or overview.
