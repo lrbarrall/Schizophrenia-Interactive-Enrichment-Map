@@ -20,3 +20,5 @@ Module colours identify groups within a view; they are not significance or effec
 Only the 11 selected viewers in the gallery are publicly hosted. The full SOBP project and unselected maps remain private. These pages provide fixed results presentations, not a new enrichment-analysis backend. The original schizophrenia root URL is preserved for existing abstract links. Numerical, file-identity and syntax checks passed; browser interaction and PDF-export testing of the current interface remain pending.
 
 Module overviews place each frozen group in its own space, following the original schizophrenia GWAS map. Within-module positions use deterministic spring placement; display distance and module shape do not represent biological effect size or independent evidence. Clicking a pathway still opens its circle of connections.
+
+Visible pathway labels, module headings and shared-gene labels use a joint collision guard based on measured screen rectangles, including rotated text. Labels can move outward when space is tight; full text is retained. The guard also runs immediately before PDF capture.

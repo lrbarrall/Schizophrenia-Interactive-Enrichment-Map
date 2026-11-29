@@ -1,6 +1,6 @@
 {
   "revision": "2026-11-28",
-  "map_sha256": "0503694f808e79c9f886af1d8f4345135894e49424d8a859aa0e1f537ed65b0c",
+  "map_sha256": "ebb37c34120db614c7e8b5e743030e0cbbaf6421fa46d73710c8f2dcff54e1af",
   "same_bytes_as_requested_map": false,
   "views": {
     "fdr": {
@@ -28,5 +28,6 @@
   "catalog": "public_maps.json",
   "original_root_url_preserved": true,
   "source_provenance": "Per-map source and published HTML checksums are recorded in public_maps.json.",
-  "layout_revision": "Separate module regions with deterministic within-module spring placement; original GWAS root layout retained"
+  "layout_revision": "Separate module regions with deterministic within-module spring placement; original GWAS root layout retained",
+  "text_collision_guard": "Measured joint packing for visible pathway, module and gene labels; PDF capture included; placement math tested at 100\u2013800%; live browser validation pending"
 }
