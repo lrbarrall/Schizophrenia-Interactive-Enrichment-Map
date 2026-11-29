@@ -27,5 +27,6 @@
   "published_maps": 11,
   "catalog": "public_maps.json",
   "original_root_url_preserved": true,
-  "source_provenance": "Per-map source and published HTML checksums are recorded in public_maps.json."
+  "source_provenance": "Per-map source and published HTML checksums are recorded in public_maps.json.",
+  "layout_revision": "Separate module regions with deterministic within-module spring placement; original GWAS root layout retained"
 }

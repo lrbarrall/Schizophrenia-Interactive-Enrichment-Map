@@ -51,3 +51,5 @@ The common frozen Enrichr-delivered snapshot is labelled GO Biological Process 2
 ## Verification and provenance
 
 public_maps.json records each published path, full and displayed counts, source checksum and published checksum. The source analysis payloads are unchanged; an HTML-only gallery-navigation strip was added. The original root URL continues to open the schizophrenia GWAS map. Only standalone derived viewers and gallery documentation are published, without private repository history, the manuscript, raw study files or complete pathway libraries. Numerical, syntax and served-file checks are distinct from browser interaction and PDF-export testing; the latter remain pending for this interface revision.
+
+Module overviews place each frozen group in its own space, following the original schizophrenia GWAS map. Within-module positions use deterministic spring placement; display distance and module shape do not represent biological effect size or independent evidence. Clicking a pathway still opens its circle of connections.
