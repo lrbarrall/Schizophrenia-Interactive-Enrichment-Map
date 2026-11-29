@@ -1,0 +1,340 @@
+{
+  "status": "PASS",
+  "browser": "158.0.8127.37",
+  "revision": "2026-11-29",
+  "records": [
+    {
+      "dataset": "schizophrenia_core",
+      "public": true,
+      "url": "https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/index.html",
+      "views": {
+        "fdr": {
+          "nodes": 3,
+          "edges": 3,
+          "font_small": "48.8 px",
+          "pdf": "schizophrenia_core-fdr-current.pdf",
+          "font_large": "68.3 px",
+          "auto_fit": true,
+          "highlighted_edges": 2,
+          "pathway_pdf": "schizophrenia_core-pathway-current.pdf",
+          "module_pdf": "schizophrenia_core-module-current.pdf",
+          "module_leaders_hidden": true
+        },
+        "context": {
+          "nodes": 45,
+          "edges": 319,
+          "font_small": "8.9 px",
+          "pdf": "schizophrenia_core-context-current.pdf",
+          "module_leaders_hidden": true
+        }
+      },
+      "errors": [],
+      "other_rows": 2,
+      "status": "PASS",
+      "published_html_sha256": "e6723e95ec674fbe04096dda417b6652c9194e1af74757d220bc6c2cc6073845"
+    },
+    {
+      "dataset": "ancestry2025_pops",
+      "public": true,
+      "url": "https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/ancestry2025_pops/index.html",
+      "views": {
+        "fdr": {
+          "nodes": 98,
+          "edges": 735,
+          "font_small": "8.2 px",
+          "pdf": "ancestry2025_pops-fdr-current.pdf",
+          "font_large": "11.7 px",
+          "auto_fit": true,
+          "highlighted_edges": 25,
+          "pathway_pdf": "ancestry2025_pops-pathway-current.pdf",
+          "module_pdf": "ancestry2025_pops-module-current.pdf",
+          "module_leaders_hidden": true
+        },
+        "context": {
+          "nodes": 88,
+          "edges": 540,
+          "font_small": "7.8 px",
+          "pdf": "ancestry2025_pops-context-current.pdf",
+          "module_leaders_hidden": true
+        }
+      },
+      "errors": [],
+      "other_rows": 8,
+      "status": "PASS",
+      "published_html_sha256": "0492f89cfb3c5d23ff7badd7c27794d27e604adc0a5b8e894c63759fd0e2bd72"
+    },
+    {
+      "dataset": "gsea_brainseq_dlpfc",
+      "public": true,
+      "url": "https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_brainseq_dlpfc/index.html",
+      "views": {
+        "fdr": {
+          "nodes": 74,
+          "edges": 227,
+          "font_small": "7.0 px",
+          "pdf": "gsea_brainseq_dlpfc-fdr-current.pdf",
+          "font_large": "12.9 px",
+          "auto_fit": true,
+          "highlighted_edges": 3,
+          "pathway_pdf": "gsea_brainseq_dlpfc-pathway-current.pdf",
+          "module_pdf": "gsea_brainseq_dlpfc-module-current.pdf",
+          "module_leaders_hidden": true
+        },
+        "context": {
+          "nodes": 76,
+          "edges": 281,
+          "font_small": "7.4 px",
+          "pdf": "gsea_brainseq_dlpfc-context-current.pdf",
+          "module_leaders_hidden": true
+        }
+      },
+      "errors": [],
+      "other_rows": 47,
+      "status": "PASS",
+      "published_html_sha256": "d3bd4b193e83b141b92a59de2a9b69167820ec49104f4e8ec8194309d7632fad"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ast",
+      "public": true,
+      "url": "https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_ruzicka_Ast/index.html",
+      "views": {
+        "fdr": {
+          "nodes": 63,
+          "edges": 182,
+          "font_small": "7.7 px",
+          "pdf": "gsea_ruzicka_Ast-fdr-current.pdf",
+          "font_large": "12.6 px",
+          "auto_fit": true,
+          "highlighted_edges": 7,
+          "pathway_pdf": "gsea_ruzicka_Ast-pathway-current.pdf",
+          "module_pdf": "gsea_ruzicka_Ast-module-current.pdf",
+          "module_leaders_hidden": true
+        },
+        "context": {
+          "nodes": 71,
+          "edges": 243,
+          "font_small": "7.6 px",
+          "pdf": "gsea_ruzicka_Ast-context-current.pdf",
+          "module_leaders_hidden": true
+        }
+      },
+      "errors": [],
+      "other_rows": 27,
+      "status": "PASS",
+      "published_html_sha256": "033c1e44abf06a23865988a9bca2fed95cdcbe0c61526b701d5eb116f588e487"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L23",
+      "public": true,
+      "url": "https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_ruzicka_Ex-L23/index.html",
+      "views": {
+        "fdr": {
+          "nodes": 58,
+          "edges": 310,
+          "font_small": "9.5 px",
+          "pdf": "gsea_ruzicka_Ex-L23-fdr-current.pdf",
+          "font_large": "14.3 px",
+          "auto_fit": true,
+          "highlighted_edges": 17,
+          "pathway_pdf": "gsea_ruzicka_Ex-L23-pathway-current.pdf",
+          "module_pdf": "gsea_ruzicka_Ex-L23-module-current.pdf",
+          "module_leaders_hidden": true
+        },
+        "context": {
+          "nodes": 79,
+          "edges": 508,
+          "font_small": "8.1 px",
+          "pdf": "gsea_ruzicka_Ex-L23-context-current.pdf",
+          "module_leaders_hidden": true
+        }
+      },
+      "errors": [],
+      "other_rows": 5,
+      "status": "PASS",
+      "published_html_sha256": "ae17501f1c042230fa3056191552b8a39df26569238553f560dca42caabe9b08"
+    },
+    {
+      "dataset": "gsea_psychencode_bulk",
+      "public": true,
+      "url": "https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_psychencode_bulk/index.html",
+      "views": {
+        "fdr": {
+          "nodes": 25,
+          "edges": 51,
+          "font_small": "12.1 px",
+          "pdf": "gsea_psychencode_bulk-fdr-current.pdf",
+          "font_large": "22.6 px",
+          "auto_fit": true,
+          "highlighted_edges": 2,
+          "pathway_pdf": "gsea_psychencode_bulk-pathway-current.pdf",
+          "module_pdf": "gsea_psychencode_bulk-module-current.pdf",
+          "module_leaders_hidden": true
+        },
+        "context": {
+          "nodes": 53,
+          "edges": 142,
+          "font_small": "8.1 px",
+          "pdf": "gsea_psychencode_bulk-context-current.pdf",
+          "module_leaders_hidden": true
+        }
+      },
+      "errors": [],
+      "other_rows": 35,
+      "status": "PASS",
+      "published_html_sha256": "ff884bd010053b9c85a5df14306122af4450b6492bda2163b5a1a2716dd48e5f"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L56_CC_NTNG2",
+      "public": true,
+      "url": "https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_ruzicka_Ex-L56_CC_NTNG2/index.html",
+      "views": {
+        "fdr": {
+          "nodes": 53,
+          "edges": 927,
+          "font_small": "9.1 px",
+          "pdf": "gsea_ruzicka_Ex-L56_CC_NTNG2-fdr-current.pdf",
+          "font_large": "13.7 px",
+          "auto_fit": true,
+          "highlighted_edges": 43,
+          "pathway_pdf": "gsea_ruzicka_Ex-L56_CC_NTNG2-pathway-current.pdf",
+          "module_pdf": "gsea_ruzicka_Ex-L56_CC_NTNG2-module-current.pdf",
+          "module_leaders_hidden": true
+        },
+        "context": {
+          "nodes": 91,
+          "edges": 1172,
+          "font_small": "6.5 px",
+          "pdf": "gsea_ruzicka_Ex-L56_CC_NTNG2-context-current.pdf",
+          "module_leaders_hidden": true
+        }
+      },
+      "errors": [],
+      "other_rows": 5,
+      "status": "PASS",
+      "published_html_sha256": "fee55c764b073d4346ee2ee347d5d6e442eb4adacb537f8a5f5bc2e716e1125e"
+    },
+    {
+      "dataset": "gsea_ruzicka_In-PV_Basket",
+      "public": true,
+      "url": "https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_ruzicka_In-PV_Basket/index.html",
+      "views": {
+        "fdr": {
+          "nodes": 40,
+          "edges": 474,
+          "font_small": "9.7 px",
+          "pdf": "gsea_ruzicka_In-PV_Basket-fdr-current.pdf",
+          "font_large": "16.2 px",
+          "auto_fit": true,
+          "highlighted_edges": 30,
+          "pathway_pdf": "gsea_ruzicka_In-PV_Basket-pathway-current.pdf",
+          "module_pdf": "gsea_ruzicka_In-PV_Basket-module-current.pdf",
+          "module_leaders_hidden": true
+        },
+        "context": {
+          "nodes": 85,
+          "edges": 1089,
+          "font_small": "6.7 px",
+          "pdf": "gsea_ruzicka_In-PV_Basket-context-current.pdf",
+          "module_leaders_hidden": true
+        }
+      },
+      "errors": [],
+      "other_rows": 13,
+      "status": "PASS",
+      "published_html_sha256": "b2a2e3ef9eead320fd4ea76a903b3b3e6257bc31961ad938bee47b4b9e633c9b"
+    },
+    {
+      "dataset": "gsea_brainseq_caudate",
+      "public": true,
+      "url": "https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_brainseq_caudate/index.html",
+      "views": {
+        "fdr": {
+          "nodes": 34,
+          "edges": 93,
+          "font_small": "9.4 px",
+          "pdf": "gsea_brainseq_caudate-fdr-current.pdf",
+          "font_large": "18.1 px",
+          "auto_fit": true,
+          "highlighted_edges": 7,
+          "pathway_pdf": "gsea_brainseq_caudate-pathway-current.pdf",
+          "module_pdf": "gsea_brainseq_caudate-module-current.pdf",
+          "module_leaders_hidden": true
+        },
+        "context": {
+          "nodes": 74,
+          "edges": 241,
+          "font_small": "7.5 px",
+          "pdf": "gsea_brainseq_caudate-context-current.pdf",
+          "module_leaders_hidden": true
+        }
+      },
+      "errors": [],
+      "other_rows": 15,
+      "status": "PASS",
+      "published_html_sha256": "f0101fcdfc613b7862b08a38ce96482207b5043b4aa5074e5744c3a21ec3d1be"
+    },
+    {
+      "dataset": "ruzicka_Ex-L6b_SEMA3D_higher",
+      "public": true,
+      "url": "https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/ruzicka_Ex-L6b_SEMA3D_higher/index.html",
+      "views": {
+        "fdr": {
+          "nodes": 46,
+          "edges": 791,
+          "font_small": "11.5 px",
+          "pdf": "ruzicka_Ex-L6b_SEMA3D_higher-fdr-current.pdf",
+          "font_large": "17.9 px",
+          "auto_fit": true,
+          "highlighted_edges": 23,
+          "pathway_pdf": "ruzicka_Ex-L6b_SEMA3D_higher-pathway-current.pdf",
+          "module_pdf": "ruzicka_Ex-L6b_SEMA3D_higher-module-current.pdf",
+          "module_leaders_hidden": true
+        },
+        "context": {
+          "nodes": 99,
+          "edges": 2117,
+          "font_small": "6.6 px",
+          "pdf": "ruzicka_Ex-L6b_SEMA3D_higher-context-current.pdf",
+          "module_leaders_hidden": true
+        }
+      },
+      "errors": [],
+      "other_rows": 0,
+      "status": "PASS",
+      "published_html_sha256": "f4bcfba2a280ab5238c2150c6aa24c616e58632c5d5d8c6e7439910b4298ab6c"
+    },
+    {
+      "dataset": "gsea_ruzicka_Oli",
+      "public": true,
+      "url": "https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_ruzicka_Oli/index.html",
+      "views": {
+        "fdr": {
+          "nodes": 38,
+          "edges": 404,
+          "font_small": "13.0 px",
+          "pdf": "gsea_ruzicka_Oli-fdr-current.pdf",
+          "font_large": "18.1 px",
+          "auto_fit": true,
+          "highlighted_edges": 31,
+          "pathway_pdf": "gsea_ruzicka_Oli-pathway-current.pdf",
+          "module_pdf": "gsea_ruzicka_Oli-module-current.pdf",
+          "module_leaders_hidden": true
+        },
+        "context": {
+          "nodes": 82,
+          "edges": 697,
+          "font_small": "6.9 px",
+          "pdf": "gsea_ruzicka_Oli-context-current.pdf",
+          "module_leaders_hidden": true
+        }
+      },
+      "errors": [],
+      "other_rows": 7,
+      "status": "PASS",
+      "published_html_sha256": "67d303b6da07ad98f565707654c9938af94161b82a0795ade5938ec1c52a9036"
+    }
+  ],
+  "expected_count": 11,
+  "completed_count": 11,
+  "scope": "Browser checks on 29 November 2026 passed for all 11 public viewers: both network views, hover highlighting, pathway and module selection, text growth with Auto-fit retained, hidden module-title leaders, significant-pathway table counts and native PDF downloads. These checks cover the exercised states and do not establish biological validation or exhaustive usability testing."
+}

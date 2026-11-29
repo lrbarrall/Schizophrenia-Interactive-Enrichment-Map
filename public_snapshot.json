@@ -29,10 +29,10 @@
   "original_root_url_preserved": true,
   "source_provenance": "Per-map source and published HTML checksums are recorded in public_maps.json.",
   "layout_revision": "Measured elliptical pathway rows in overview and selected-module views; panel aspect controls row arrangement",
-  "text_collision_guard": "Measured joint packing for visible pathway, module and gene labels; PDF capture included; placement math tested at 100\u2013800%; live browser validation pending",
+  "text_collision_guard": "Measured joint packing for visible pathway, module and gene labels; PDF capture included; placement math tested at 100\u2013800%; browser interaction and native PDF checks passed on 2026-11-29",
   "auto_fit_revision": "Auto-fit stays selected during text-size changes; full view refits inside panel. Manual zoom remains available; camera/input-handler unit checks passed from 100\u2013800%.",
-  "hover_revision": "Direct pathway/neighbor/edge highlighting; stationary label hit targets and camera; preview anchored to measured rendered label. Handler simulation passed; live browser pending.",
-  "module_focus_revision": "Measured pathway icon-and-label cells packed to viewing-panel aspect; 3\u2013100 terms and 100\u2013800% tested; membership and statistics unchanged. Live browser pending.",
+  "hover_revision": "Direct pathway/neighbor/edge highlighting; stationary label hit targets and camera; preview anchored to measured rendered label. Handler simulation passed; browser checks passed on 2026-11-29.",
+  "module_focus_revision": "Measured pathway icon-and-label cells packed to viewing-panel aspect; 3\u2013100 terms and 100\u2013800% tested; membership and statistics unchanged. Browser checks passed on 2026-11-29.",
   "manual_zoom_revision": "Fixed fitted bounds during manual zoom; first + step enlarges rendered map and text by 25%; camera-handler tests passed",
   "text_size_policy": "Label text grows relative to fixed gaps; headings/icons grow more moderately; full-map fit remains priority; readout is displayed pixel size.",
   "other_significant_pathways": 2,
@@ -45,5 +45,12 @@
   "module_rules": "Frozen assignment; at least three connected terms; exploratory degree >=2 within retained module; max 100 network terms",
   "module_heading_leaders": "Hidden in network and PDF graphics",
   "other_table_scope": "Corrected candidates outside retained modules, plus full-result corrected isolates/small groups where assessable; terms excluded solely by the network cap are not relabelled independent.",
-  "label_growth_revision": "Label fonts grow relative to fixed gaps; icon and heading geometry grows more moderately; displayed pixels reported. Quantitative fitted-layout checks show endpoint enlargement in the dense ancestry example; live visual verification pending."
+  "label_growth_revision": "Label fonts grow relative to fixed gaps; icon and heading geometry grows more moderately; displayed pixels reported. Quantitative fitted-layout checks show endpoint enlargement in the dense ancestry example; current browser checks passed on 2026-11-29.",
+  "browser_verification": {
+    "report": "browser_checks.json",
+    "public_viewers": 11,
+    "status": "PASS",
+    "date": "2026-11-29",
+    "scope": "Browser checks on 29 November 2026 passed for all 11 public viewers: both network views, hover highlighting, pathway and module selection, text growth with Auto-fit retained, hidden module-title leaders, significant-pathway table counts and native PDF downloads. These checks cover the exercised states and do not establish biological validation or exhaustive usability testing."
+  }
 }
