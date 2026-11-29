@@ -1,8 +1,8 @@
 {
   "revision": "2026-11-28",
-  "map_sha256": "c8202d4aa65378588671042247f226b761c1928f999fb0a98118082019d41560",
+  "map_sha256": "0cf95d7dc27cc796775669384bf43f328ade324287ab17732fcd4c53c9970e45",
   "same_bytes_as_requested_map": true,
-  "source_revision": "bead14f",
+  "source_revision": "5a412a2",
   "views": {
     "fdr": {
       "pathways": 5,
@@ -20,5 +20,6 @@
     "Raw study files",
     "Complete pathway library tables"
   ],
-  "school_logo": "Supplied orange-and-gray UTHealth Houston mark, top-right of HTML Evidence view box only; excluded from PDF and static exports"
+  "school_logo": "Supplied orange-and-gray UTHealth Houston mark, top-right of HTML Evidence view box only; excluded from PDF and static exports",
+  "designer_credit": "Designed by Lorna Barrall; HTML only"
 }
