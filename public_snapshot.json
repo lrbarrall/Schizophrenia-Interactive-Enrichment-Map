@@ -1,6 +1,6 @@
 {
   "revision": "2026-11-29",
-  "map_sha256": "9b3d4c19b7abe1fd9f1011d398eebd49c80e2f04184e90da73d811731ff70a02",
+  "map_sha256": "42e58908267c1ca26930236ceaa30dfe7c59eed65bbabd02126f462237f2d106",
   "same_bytes_as_requested_map": false,
   "views": {
     "fdr": {
@@ -30,6 +30,6 @@
   "source_provenance": "Per-map source and published HTML checksums are recorded in public_maps.json.",
   "layout_revision": "Separate module regions with deterministic within-module spring placement; original GWAS root layout retained",
   "text_collision_guard": "Measured joint packing for visible pathway, module and gene labels; PDF capture included; placement math tested at 100\u2013800%; live browser validation pending",
-  "auto_fit_revision": "Responsive module-row packing to panel aspect ratio; tight visible bounds; unused plot frame excluded; manual zoom retained",
+  "auto_fit_revision": "Auto-fit stays selected during text-size changes; full view refits inside panel. Manual zoom remains available; camera/input-handler unit checks passed from 100\u2013800%.",
   "hover_revision": "Direct pathway/neighbor/edge highlighting; stationary label hit targets and camera; preview anchored to measured rendered label. Handler simulation passed; live browser pending."
 }

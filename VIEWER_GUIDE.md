@@ -8,7 +8,7 @@ Use **Evidence view** to switch between FDR-supported results and exploratory co
 
 Use **Gene labels** to show the full shared-gene lists. Lists wrap according to measured connection length, and spoke labels use staggered radial positions. Dense maps can still have overlapping labels. Search locates a pathway or exact gene identifier.
 
-**Increase text** ranges from 100% to 800%; pathway icons scale with the text, and background boxes grow to fit. Increasing text also chooses a readable on-screen zoom so fitting cannot cancel the enlargement. When needed, Auto-fit switches off and the drawing becomes scrollable. Fit or explicitly enabling Auto-fit shows the whole current selection; labels may then appear smaller. Manual +/− zoom overrides automatic text zoom, and moving the text slider applies it again.
+**Increase text** ranges from 100% to 800%; pathway icons scale with the text, and background boxes grow to fit. When Auto-fit is selected, it stays selected as text size changes, and the whole current selection is refitted inside the viewing box. Auto-fit may reduce the apparent enlargement to retain the complete view. Turn Auto-fit off or use +/− when you prefer a larger, scrollable view.
 
 
 ## Export and interpret

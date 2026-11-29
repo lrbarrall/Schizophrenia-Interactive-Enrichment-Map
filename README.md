@@ -26,7 +26,7 @@ Counts below are pathway FDR < 0.05 within each analysis, before the display cap
 
 ## Use the maps
 
-Click a public link above to open the live viewer. Maps start on corrected results; Exploratory context includes nominal terms that can fail pathway correction. Click on a pathway to explore its connections, or a module heading to focus a group. Hover highlights links. Gene labels retain complete shared-gene lists; text scales from 100% to 800%. Increasing text also chooses a readable on-screen zoom; if needed, the drawing becomes scrollable and Auto-fit switches off. Fit or explicitly enabling Auto-fit shows the whole current view and may reduce the apparent label size. Manual zoom, search and current-view PDF export remain available. Blank background, Escape or Return to modules restores the overview.
+Click a public link above to open the live viewer. Maps start on corrected results; Exploratory context includes nominal terms that can fail pathway correction. Click on a pathway to explore its connections, or a module heading to focus a group. Hover highlights links. Gene labels retain complete shared-gene lists; text scales from 100% to 800%. When Auto-fit is selected, changing text size keeps it selected and refits the whole current view inside the viewing box. Turn Auto-fit off or use +/− for manual zoom. Manual zoom, search and current-view PDF export remain available. Blank background, Escape or Return to modules restores the overview.
 
 [Download this repository as a ZIP](https://github.com/lrbarrall/Schizophrenia-Interactive-Enrichment-Map/archive/refs/heads/main.zip), extract it and open gallery.html for offline use. Each individual map HTML is also self-contained. GitHub raw HTML URLs display source text rather than hosting the viewer.
 
