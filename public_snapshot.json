@@ -1,6 +1,6 @@
 {
   "revision": "2026-11-29",
-  "map_sha256": "926e8a82a719671164db758344f88586f6bdf93fbfff8f5de938557733a797d2",
+  "map_sha256": "f19dc5b815edeb87bfe83978bbd22de3deff48f32b36a7f05195c96f19386d33",
   "same_bytes_as_requested_map": false,
   "views": {
     "fdr": {
@@ -33,5 +33,6 @@
   "auto_fit_revision": "Auto-fit stays selected during text-size changes; full view refits inside panel. Manual zoom remains available; camera/input-handler unit checks passed from 100\u2013800%.",
   "hover_revision": "Direct pathway/neighbor/edge highlighting; stationary label hit targets and camera; preview anchored to measured rendered label. Handler simulation passed; live browser pending.",
   "module_focus_revision": "Measured pathway icon-and-label cells packed to viewing-panel aspect; 3\u2013100 terms and 100\u2013800% tested; membership and statistics unchanged. Live browser pending.",
-  "manual_zoom_revision": "Fixed fitted bounds during manual zoom; first + step enlarges rendered map and text by 25%; camera-handler tests passed"
+  "manual_zoom_revision": "Fixed fitted bounds during manual zoom; first + step enlarges rendered map and text by 25%; camera-handler tests passed",
+  "text_size_policy": "Full-map Auto-fit has priority; text control shows requested scale and measured fitted pathway-label size separately."
 }

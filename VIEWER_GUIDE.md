@@ -8,7 +8,7 @@ Use **Evidence view** to switch between FDR-supported results and exploratory co
 
 Use **Gene labels** to show the full shared-gene lists. Lists wrap according to measured connection length, and spoke labels use staggered radial positions. Dense maps can still have overlapping labels. Search locates a pathway or exact gene identifier.
 
-**Increase text** ranges from 100% to 800%; pathway icons scale with the text, and background boxes grow to fit. When Auto-fit is selected, it stays selected as text size changes, and the whole current selection is refitted inside the viewing box. Auto-fit may reduce the apparent enlargement to retain the complete view. Turn Auto-fit off or use +/− when you prefer a larger, scrollable view.
+**Text size (fit-limited)** accepts requested scales from 100% to 800%; pathway icons scale with the text, and background boxes grow to fit. When Auto-fit is selected, it stays selected as text size changes, and the whole current selection is refitted inside the viewing box. Auto-fit may reduce the apparent enlargement to retain the complete view. Turn Auto-fit off or use +/− when you prefer a larger, scrollable view.
 
 
 ## Export and interpret
@@ -30,3 +30,5 @@ Hover highlights the pathway, its direct neighbours and their connecting edges w
 Selecting a dense module opens a label-aware pathway layout sized to the viewing panel. Each pathway icon and its full label have their own space; the arrangement adapts to panel width, text size and spacing. This changes presentation coordinates only, preserving the module, pathways, connections and enrichment results.
 
 Pathways use label-aware elliptical rows matched to the panel, in overview and module focus. The +/− buttons zoom the entire drawing, so text and icons enlarge together; manual zoom holds the fitted bounds fixed. The text-size slider still honours Auto-fit, so fitting a complete dense map can limit apparent text enlargement. Use + for a closer, scrollable view.
+
+The full-map fit takes priority over requested text magnification. The text control separately reports the requested percentage and the measured fitted pathway-label font size in screen pixels; 800% requested does not promise eightfold on-screen enlargement. Auto-fit keeps the entire view inside the panel.

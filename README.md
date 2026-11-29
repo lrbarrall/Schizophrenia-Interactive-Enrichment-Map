@@ -26,7 +26,7 @@ Counts below are pathway FDR < 0.05 within each analysis, before the display cap
 
 ## Use the maps
 
-Click a public link above to open the live viewer. Maps start on corrected results; Exploratory context includes nominal terms that can fail pathway correction. Click on a pathway to explore its connections, or a module heading to focus a group. Hover highlights links. Gene labels retain complete shared-gene lists; text scales from 100% to 800%. When Auto-fit is selected, changing text size keeps it selected and refits the whole current view inside the viewing box. Turn Auto-fit off or use +/− for manual zoom. Manual zoom, search and current-view PDF export remain available. Blank background, Escape or Return to modules restores the overview.
+Click a public link above to open the live viewer. Maps start on corrected results; Exploratory context includes nominal terms that can fail pathway correction. Click on a pathway to explore its connections, or a module heading to focus a group. Hover highlights links. Gene labels retain complete shared-gene lists; the requested text scale ranges from 100% to 800%. When Auto-fit is selected, changing text size keeps it selected and refits the whole current view inside the viewing box. Turn Auto-fit off or use +/− for manual zoom. Manual zoom, search and current-view PDF export remain available. Blank background, Escape or Return to modules restores the overview.
 
 [Download this repository as a ZIP](https://github.com/lrbarrall/Schizophrenia-Interactive-Enrichment-Map/archive/refs/heads/main.zip), extract it and open gallery.html for offline use. Each individual map HTML is also self-contained. GitHub raw HTML URLs display source text rather than hosting the viewer.
 
@@ -63,3 +63,5 @@ Hover highlights the pathway, its direct neighbours and their connecting edges w
 Selecting a dense module opens a label-aware pathway layout sized to the viewing panel. Each pathway icon and its full label have their own space; the arrangement adapts to panel width, text size and spacing. This changes presentation coordinates only, preserving the module, pathways, connections and enrichment results.
 
 Pathways use label-aware elliptical rows matched to the panel, in overview and module focus. The +/− buttons zoom the entire drawing, so text and icons enlarge together; manual zoom holds the fitted bounds fixed. The text-size slider still honours Auto-fit, so fitting a complete dense map can limit apparent text enlargement. Use + for a closer, scrollable view.
+
+The full-map fit takes priority over requested text magnification. The text control separately reports the requested percentage and the measured fitted pathway-label font size in screen pixels; 800% requested does not promise eightfold on-screen enlargement. Auto-fit keeps the entire view inside the panel.
