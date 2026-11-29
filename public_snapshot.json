@@ -1,6 +1,6 @@
 {
   "revision": "2026-11-29",
-  "map_sha256": "fe1b5de564ed6693b823835ed67ae2a928d68301aba70ba1b08ed0821803fa16",
+  "map_sha256": "926e8a82a719671164db758344f88586f6bdf93fbfff8f5de938557733a797d2",
   "same_bytes_as_requested_map": false,
   "views": {
     "fdr": {
@@ -28,9 +28,10 @@
   "catalog": "public_maps.json",
   "original_root_url_preserved": true,
   "source_provenance": "Per-map source and published HTML checksums are recorded in public_maps.json.",
-  "layout_revision": "Separate module regions with deterministic within-module spring placement; original GWAS root layout retained",
+  "layout_revision": "Measured elliptical pathway rows in overview and selected-module views; panel aspect controls row arrangement",
   "text_collision_guard": "Measured joint packing for visible pathway, module and gene labels; PDF capture included; placement math tested at 100\u2013800%; live browser validation pending",
   "auto_fit_revision": "Auto-fit stays selected during text-size changes; full view refits inside panel. Manual zoom remains available; camera/input-handler unit checks passed from 100\u2013800%.",
   "hover_revision": "Direct pathway/neighbor/edge highlighting; stationary label hit targets and camera; preview anchored to measured rendered label. Handler simulation passed; live browser pending.",
-  "module_focus_revision": "Measured pathway icon-and-label cells packed to viewing-panel aspect; 3\u2013100 terms and 100\u2013800% tested; membership and statistics unchanged. Live browser pending."
+  "module_focus_revision": "Measured pathway icon-and-label cells packed to viewing-panel aspect; 3\u2013100 terms and 100\u2013800% tested; membership and statistics unchanged. Live browser pending.",
+  "manual_zoom_revision": "Fixed fitted bounds during manual zoom; first + step enlarges rendered map and text by 25%; camera-handler tests passed"
 }
