@@ -1,8 +1,7 @@
 {
   "revision": "2026-11-28",
-  "map_sha256": "0cf95d7dc27cc796775669384bf43f328ade324287ab17732fcd4c53c9970e45",
-  "same_bytes_as_requested_map": true,
-  "source_revision": "5a412a2",
+  "map_sha256": "0503694f808e79c9f886af1d8f4345135894e49424d8a859aa0e1f537ed65b0c",
+  "same_bytes_as_requested_map": false,
   "views": {
     "fdr": {
       "pathways": 5,
@@ -13,7 +12,7 @@
       "links": 319
     }
   },
-  "scope": "Standalone derived-results presentation only",
+  "scope": "Eleven explicitly selected standalone derived-result viewers and a gallery",
   "excluded": [
     "Private repository history",
     "Manuscript",
@@ -22,5 +21,11 @@
   ],
   "school_logo": "Supplied orange-and-gray UTHealth Houston mark, top-right of HTML Evidence view box only; excluded from PDF and static exports",
   "designer_credit": "Designed by Lorna Barrall; HTML only",
-  "documentation_revision": "2026-11-28"
+  "documentation_revision": "2026-11-28",
+  "root_analysis_payload_unchanged": true,
+  "gallery": "gallery.html",
+  "published_maps": 11,
+  "catalog": "public_maps.json",
+  "original_root_url_preserved": true,
+  "source_provenance": "Per-map source and published HTML checksums are recorded in public_maps.json."
 }

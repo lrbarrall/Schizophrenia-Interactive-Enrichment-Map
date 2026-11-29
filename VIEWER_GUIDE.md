@@ -1,6 +1,6 @@
 # Public map viewer guide
 
-[Open the interactive schizophrenia map](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/). No login is required. The same index.html file can be downloaded and opened offline.
+[Open the 11-map public gallery](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/gallery.html), or use the [original schizophrenia map](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/). No login is required. Each map has a self-contained HTML file. Download and extract the repository ZIP, then open gallery.html for offline use.
 
 ## Inspect the results
 
@@ -8,13 +8,13 @@ Use **Evidence view** to switch between FDR-supported results and exploratory co
 
 Use **Gene labels** to show the full shared-gene lists. Lists wrap according to measured connection length, and spoke labels use staggered radial positions. Dense maps can still have overlapping labels. Search locates a pathway or exact gene identifier.
 
-**Increase text** ranges from 100% to 800%; pathway icons scale with the text, and background boxes grow to fit. Auto-fit keeps the current view within the panel. Use manual zoom for closer reading and Fit to restore the current selection to the panel.
+**Increase text** ranges from 100% to 800%; pathway icons scale with the text, and background boxes grow to fit. Increasing text also chooses a readable on-screen zoom so fitting cannot cancel the enlargement. When needed, Auto-fit switches off and the drawing becomes scrollable. Fit or explicitly enabling Auto-fit shows the whole current selection; labels may then appear smaller. Manual +/− zoom overrides automatic text zoom, and moving the text slider applies it again.
 
 
 ## Export and interpret
 
 **Download current view as PDF** exports the scientific diagram with its current selection, visible gene labels, text scaling and enabled analysis layers. It does not include the HTML-only logo or designer credit.
 
-Module colours identify groups within a view; they are not significance or effect-size scales. Module headings are representative pathway names, not summaries of every member. This public map uses unsigned ORA evidence for marker fill. Shared-gene links show annotation overlap, not fold change, risk direction, physical interaction or independent genetic effects. Optional coassignment layers describe conditional algorithmic stability, not biological probability.
+Module colours identify groups within a view; they are not significance or effect-size scales. Module headings are representative pathway names, not summaries of every member. ORA maps use unsigned pathway evidence for marker fill. GSEA maps use signed NES: negative/red indicates enrichment toward lower schizophrenia expression and positive/green toward higher expression. NES is not pathway log₂ fold change or pathway activation. GSEA links use shared leading-edge genes, and its connected display groups are not Louvain stable cores. Shared-gene links show annotation overlap, not fold change, risk direction, physical interaction or independent genetic effects. Optional coassignment layers describe conditional algorithmic stability, not biological probability.
 
-Only this standalone schizophrenia result is publicly hosted. The full SOBP project and other maps remain private. The page provides a fixed results presentation, not a new enrichment-analysis backend. Numerical, file-identity and syntax checks passed; browser interaction and PDF-export testing of the current interface remain pending.
+Only the 11 selected viewers in the gallery are publicly hosted. The full SOBP project and unselected maps remain private. These pages provide fixed results presentations, not a new enrichment-analysis backend. The original schizophrenia root URL is preserved for existing abstract links. Numerical, file-identity and syntax checks passed; browser interaction and PDF-export testing of the current interface remain pending.

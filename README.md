@@ -1,26 +1,53 @@
-# Schizophrenia Interactive Enrichment Map
+# Schizophrenia Genomics Interactive Enrichment Maps
 
-**Open the interactive map:** https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/
+**[Open the public gallery — 11 interactive maps](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/gallery.html)**
 
-A static, interactive research-results viewer for pathway overrepresentation analysis of schizophrenia GWAS-prioritized genes. Prepared by Lorna Barrall and Consuelo Walss-Bass for the SOBP conference project. This public repository contains the standalone map and its notices. The full research project remains private.
+[Original schizophrenia GWAS map](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/) · [Viewer guide](VIEWER_GUIDE.md)
 
-## Use the map
+A curated gallery of fixed research results from schizophrenia genetic prioritization, bulk brain expression and cell-type expression. Prepared by Lorna Barrall and Consuelo Walss-Bass for the SOBP conference project. No login or analysis installation is required. The full research project and unselected viewers remain private.
 
-The map opens on five FDR-supported pathways with four shared-gene links. Exploratory context contains 45 displayed pathways and 319 links after the current display rules. Context is not equivalent to corrected support. Each exploratory term has at least two distinct neighbours; a maximum of 100 terms applies after complete statistical testing. The complete research analysis is not recomputed in this viewer.
+## Maps and corrected-pathway counts
 
-Click a pathway to open its connection circle, or a module heading to focus that group. Hover highlights connections. Use Gene labels to show full shared-gene lists, Increase text for 100%–800% scaling, and the zoom/Fit controls to adjust the view. Click blank background or Return to modules to restore the overview. Download current view as PDF preserves the visible interactive state. Dense gene labels use measured wrapping and staggered radial positions.
+Counts below are pathway FDR < 0.05 within each analysis, before the display cap. Each evidence view displays at most 100 pathways.
 
-Module colours identify groups within a view and do not represent statistical evidence. Module headings use representative pathway names. Marker fill represents unsigned pathway evidence; shared-gene links encode annotation overlap, not fold change, direction of genetic risk, physical interaction or independent genetic support. This is gene-list ORA, not an LD-aware pathway test or independent validation.
+| Map | Analysis | Full corrected pathways | Displayed corrected pathways |
+| --- | --- | ---: | ---: |
+| [Schizophrenia GWAS-prioritized genes](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/index.html) | ORA | 5 | 5 |
+| [Ancestry 2025 PoPS-selected genes](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/ancestry2025_pops/index.html) | ORA | 236 | 100 |
+| [BrainSeq DLPFC](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_brainseq_dlpfc/index.html) | GSEA | 163 | 100 |
+| [Ruzicka astrocytes](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_ruzicka_Ast/index.html) | GSEA | 90 | 90 |
+| [Ruzicka Ex-L23](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_ruzicka_Ex-L23/index.html) | GSEA | 63 | 63 |
+| [PsychENCODE bulk](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_psychencode_bulk/index.html) | GSEA | 60 | 60 |
+| [Ruzicka Ex-L56_CC_NTNG2](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_ruzicka_Ex-L56_CC_NTNG2/index.html) | GSEA | 58 | 58 |
+| [Ruzicka In-PV_Basket](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_ruzicka_In-PV_Basket/index.html) | GSEA | 53 | 53 |
+| [BrainSeq caudate](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_brainseq_caudate/index.html) | GSEA | 49 | 49 |
+| [Ruzicka Ex-L6b_SEMA3D — higher expression](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/ruzicka_Ex-L6b_SEMA3D_higher/index.html) | ORA | 46 | 46 |
+| [Ruzicka oligodendrocytes](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_ruzicka_Oli/index.html) | GSEA | 45 | 45 |
 
-No sign-in or analysis installation is needed to view the public page. You can also download index.html and open it offline. Refresh a previously opened copy to see updates.
+## Use the maps
+
+Click a public link above to open the live viewer. Maps start on corrected results; Exploratory context includes nominal terms that can fail pathway correction. Click on a pathway to explore its connections, or a module heading to focus a group. Hover highlights links. Gene labels retain complete shared-gene lists; text scales from 100% to 800%. Increasing text also chooses a readable on-screen zoom; if needed, the drawing becomes scrollable and Auto-fit switches off. Fit or explicitly enabling Auto-fit shows the whole current view and may reduce the apparent label size. Manual zoom, search and current-view PDF export remain available. Blank background, Escape or Return to modules restores the overview.
+
+[Download this repository as a ZIP](https://github.com/lrbarrall/Schizophrenia-Interactive-Enrichment-Map/archive/refs/heads/main.zip), extract it and open gallery.html for offline use. Each individual map HTML is also self-contained. GitHub raw HTML URLs display source text rather than hosting the viewer.
+
+## What the analyses represent
+
+- **ORA:** selected gene lists with unsigned pathway evidence. The PoPS map uses annotation-informed prioritized genes; its enrichment is not independent validation of those annotations. The Ruzicka Ex-L6b_SEMA3D higher-expression ORA query applies source gene FDR < 0.05 and log₂ fold change > 0.1.
+- **GSEA:** full retained coding-gene rankings using native t/meta-t statistics, without a DEG prefilter. Signed NES colours use red for negative/lower and green for positive/higher schizophrenia expression. NES is not pathway log₂ fold change or pathway activation. GSEA edges use shared leading-edge genes.
+
+These selected examples are not a performance benchmark or independent validation. Source cohorts may overlap, and selection rules, backgrounds and null hypotheses differ. Corrected-pathway counts do not establish a power or accuracy ranking. The source atlas contains 86 active panels; 48 have at least one corrected pathway and 38 have none under their recorded settings. The 25 historical FDR-only panels remain archived outside active navigation. Only the 11 listed viewers are public.
 
 ## Study and annotation attribution
 
-GWAS source: Trubetskoy et al. (2022), Mapping genomic loci implicates genes and synaptic biology in schizophrenia, Nature. https://doi.org/10.1038/s41586-022-04434-5
+- Trubetskoy et al., schizophrenia GWAS (Nature, 2022): https://doi.org/10.1038/s41586-022-04434-5.
+- Gene-level analysis reveals the genetic aetiology and therapeutic targets of schizophrenia (Nature Human Behaviour, 2025), published PoPS selection: https://doi.org/10.1038/s41562-024-02091-4.
+- Collado-Torres et al., BrainSeq Phase II DLPFC (Neuron, 2019): https://doi.org/10.1016/j.neuron.2019.05.013.
+- Gandal et al., PsychENCODE bulk (Science, 2018): https://doi.org/10.1126/science.aat8127.
+- Ruzicka et al., cell-type meta-analysis (Science, 2024): https://doi.org/10.1126/science.adg5136.
+- Analysis of the caudate nucleus transcriptome in individuals with schizophrenia highlights effects of antipsychotics and new risk genes (Nature Neuroscience, 2022): https://doi.org/10.1038/s41593-022-01182-7.
 
-Analysis used a frozen Enrichr-delivered snapshot labelled GO Biological Process 2025, GO Cellular Component 2025, GO Molecular Function 2025, Reactome Pathways 2024 and KEGG 2021 Human. Library names describe the delivery snapshot, not necessarily primary database release dates. See NOTICE.md for third-party terms and software attribution.
+The common frozen Enrichr-delivered snapshot is labelled GO Biological Process 2025, GO Cellular Component 2025, GO Molecular Function 2025, Reactome Pathways 2024 and KEGG 2021 Human. Delivery labels do not necessarily match primary database release dates. See NOTICE.md for source notices.
 
-## Viewer documentation
+## Verification and provenance
 
-[Read the viewer guide](VIEWER_GUIDE.md) for navigation, logo and credit placement, and PDF export behavior.
-
+public_maps.json records each published path, full and displayed counts, source checksum and published checksum. The source analysis payloads are unchanged; an HTML-only gallery-navigation strip was added. The original root URL continues to open the schizophrenia GWAS map. Only standalone derived viewers and gallery documentation are published, without private repository history, the manuscript, raw study files or complete pathway libraries. Numerical, syntax and served-file checks are distinct from browser interaction and PDF-export testing; the latter remain pending for this interface revision.
