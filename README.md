@@ -24,6 +24,3 @@ Analysis used a frozen Enrichr-delivered snapshot labelled GO Biological Process
 
 [Read the viewer guide](VIEWER_GUIDE.md) for navigation, logo and credit placement, and PDF export behavior.
 
-## Public snapshot
-
-Published from the 28 November 2026 interface revision. The map is a fixed results presentation with no enrichment backend, uploads, credentials or complete annotation-library downloads. Source and output checksum information is in public_snapshot.json. Numerical and interface-code checks passed in the private project; live browser interaction and current-view PDF testing for this revision remain pending.
