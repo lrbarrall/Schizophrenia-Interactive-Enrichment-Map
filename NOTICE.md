@@ -13,5 +13,3 @@ This page presents a fixed set of derived enrichment results. It does not distri
 The self-contained viewer embeds jsPDF and svg2pdf.js for client-side PDF export. Their bundled license headers are preserved inside index.html. These dependencies retain their own MIT licenses and copyright notices; the project license does not replace them. Requested system fonts are not bundled.
 
 This is a research-results visualization; pathway overlap is not evidence of causal association, effect direction or clinical utility.
-
-Institution logo: supplied orange-and-gray UTHealth Houston mark, embedded in the HTML Evidence view box for research affiliation. The credit Designed by Lorna Barrall appears directly underneath in the HTML Evidence view box. Both are excluded from map PDF and static SVG exports and browser printing. The institutional mark retains its original rights; the MIT software license does not grant rights to reuse or alter it.
