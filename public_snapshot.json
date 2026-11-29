@@ -1,11 +1,11 @@
 {
   "revision": "2026-11-29",
-  "map_sha256": "f19dc5b815edeb87bfe83978bbd22de3deff48f32b36a7f05195c96f19386d33",
+  "map_sha256": "e6723e95ec674fbe04096dda417b6652c9194e1af74757d220bc6c2cc6073845",
   "same_bytes_as_requested_map": false,
   "views": {
     "fdr": {
-      "pathways": 5,
-      "links": 4
+      "pathways": 3,
+      "links": 3
     },
     "context": {
       "pathways": 45,
@@ -22,7 +22,7 @@
   "school_logo": "Supplied orange-and-gray UTHealth Houston mark, top-right of HTML Evidence view box only; excluded from PDF and static exports",
   "designer_credit": "Designed by Lorna Barrall; HTML only",
   "documentation_revision": "2026-11-29",
-  "root_analysis_payload_unchanged": true,
+  "root_analysis_payload_unchanged": false,
   "gallery": "gallery.html",
   "published_maps": 11,
   "catalog": "public_maps.json",
@@ -34,5 +34,16 @@
   "hover_revision": "Direct pathway/neighbor/edge highlighting; stationary label hit targets and camera; preview anchored to measured rendered label. Handler simulation passed; live browser pending.",
   "module_focus_revision": "Measured pathway icon-and-label cells packed to viewing-panel aspect; 3\u2013100 terms and 100\u2013800% tested; membership and statistics unchanged. Live browser pending.",
   "manual_zoom_revision": "Fixed fitted bounds during manual zoom; first + step enlarges rendered map and text by 25%; camera-handler tests passed",
-  "text_size_policy": "Full-map Auto-fit has priority; text control shows requested scale and measured fitted pathway-label size separately."
+  "text_size_policy": "Label text grows relative to fixed gaps; headings/icons grow more moderately; full-map fit remains priority; readout is displayed pixel size.",
+  "other_significant_pathways": 2,
+  "root_enrichment_statistics_unchanged": true,
+  "evidence_views": [
+    "FDR-supported modules",
+    "Exploratory modules",
+    "Other significant pathways"
+  ],
+  "module_rules": "Frozen assignment; at least three connected terms; exploratory degree >=2 within retained module; max 100 network terms",
+  "module_heading_leaders": "Hidden in network and PDF graphics",
+  "other_table_scope": "Corrected candidates outside retained modules, plus full-result corrected isolates/small groups where assessable; terms excluded solely by the network cap are not relabelled independent.",
+  "label_growth_revision": "Label fonts grow relative to fixed gaps; icon and heading geometry grows more moderately; displayed pixels reported. Quantitative fitted-layout checks show endpoint enlargement in the dense ancestry example; live visual verification pending."
 }

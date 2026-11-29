@@ -10,23 +10,31 @@ A curated gallery of fixed research results from schizophrenia genetic prioritiz
 
 Counts below are pathway FDR < 0.05 within each analysis, before the display cap. Each evidence view displays at most 100 pathways.
 
-| Map | Analysis | Full corrected pathways | Displayed corrected pathways |
-| --- | --- | ---: | ---: |
-| [Schizophrenia GWAS-prioritized genes](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/index.html) | ORA | 5 | 5 |
-| [Ancestry 2025 PoPS-selected genes](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/ancestry2025_pops/index.html) | ORA | 236 | 100 |
-| [BrainSeq DLPFC](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_brainseq_dlpfc/index.html) | GSEA | 163 | 100 |
-| [Ruzicka astrocytes](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_ruzicka_Ast/index.html) | GSEA | 90 | 90 |
-| [Ruzicka Ex-L23](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_ruzicka_Ex-L23/index.html) | GSEA | 63 | 63 |
-| [PsychENCODE bulk](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_psychencode_bulk/index.html) | GSEA | 60 | 60 |
-| [Ruzicka Ex-L56_CC_NTNG2](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_ruzicka_Ex-L56_CC_NTNG2/index.html) | GSEA | 58 | 58 |
-| [Ruzicka In-PV_Basket](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_ruzicka_In-PV_Basket/index.html) | GSEA | 53 | 53 |
-| [BrainSeq caudate](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_brainseq_caudate/index.html) | GSEA | 49 | 49 |
-| [Ruzicka Ex-L6b_SEMA3D — higher expression](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/ruzicka_Ex-L6b_SEMA3D_higher/index.html) | ORA | 46 | 46 |
-| [Ruzicka oligodendrocytes](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_ruzicka_Oli/index.html) | GSEA | 45 | 45 |
+| Map | Analysis | Full corrected pathways | In network modules | Other significant pathways |
+| --- | --- | ---: | ---: | ---: |
+| [Schizophrenia GWAS-prioritized genes](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/index.html) | ORA | 5 | 3 | 2 |
+| [Ancestry 2025 PoPS-selected genes](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/ancestry2025_pops/index.html) | ORA | 236 | 98 | 8 |
+| [BrainSeq DLPFC](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_brainseq_dlpfc/index.html) | GSEA | 163 | 74 | 47 |
+| [Ruzicka astrocytes](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_ruzicka_Ast/index.html) | GSEA | 90 | 63 | 27 |
+| [Ruzicka Ex-L23](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_ruzicka_Ex-L23/index.html) | GSEA | 63 | 58 | 5 |
+| [PsychENCODE bulk](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_psychencode_bulk/index.html) | GSEA | 60 | 25 | 35 |
+| [Ruzicka Ex-L56_CC_NTNG2](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_ruzicka_Ex-L56_CC_NTNG2/index.html) | GSEA | 58 | 53 | 5 |
+| [Ruzicka In-PV_Basket](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_ruzicka_In-PV_Basket/index.html) | GSEA | 53 | 40 | 13 |
+| [BrainSeq caudate](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_brainseq_caudate/index.html) | GSEA | 49 | 34 | 15 |
+| [Ruzicka Ex-L6b_SEMA3D — higher expression](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/ruzicka_Ex-L6b_SEMA3D_higher/index.html) | ORA | 46 | 46 | 0 |
+| [Ruzicka oligodendrocytes](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_ruzicka_Oli/index.html) | GSEA | 45 | 38 | 7 |
 
 ## Use the maps
 
-Click a public link above to open the live viewer. Maps start on corrected results; Exploratory context includes nominal terms that can fail pathway correction. Click on a pathway to explore its connections, or a module heading to focus a group. Hover highlights links. Gene labels retain complete shared-gene lists; the requested text scale ranges from 100% to 800%. When Auto-fit is selected, changing text size keeps it selected and refits the whole current view inside the viewing box. Turn Auto-fit off or use +/− for manual zoom. Manual zoom, search and current-view PDF export remain available. Blank background, Escape or Return to modules restores the overview.
+The evidence selector has three views:
+
+- **FDR-supported results:** corrected pathways that form connected modules with at least three displayed terms.
+- **Exploratory context:** nominally selected pathways retained in connected modules, with at least two connections within the retained module.
+- **Other significant pathways:** corrected pathways outside the displayed modules, including isolated terms and groups below the module minimum. Search pathways or genes, expand complete gene lists, or download the table as TSV. This label does not imply statistical independence.
+
+Each network contains at most 100 pathways. Fewer are shown when fewer terms form qualifying modules. Corrected terms excluded solely by the display cap can remain part of larger modules in the full analysis; the third tab is not a list of every term beyond the cap. Full tests and corrected P values are retained unchanged. Exploratory terms outside modules are excluded from the displayed viewer.
+
+Click on a pathway to explore its connections, or a module heading to focus the group. Hover highlights direct connections without moving the camera. Gene labels retain complete lists. **Label size** grows text relative to fixed gaps, then refits the complete map; its readout shows the fitted font size in pixels. Available space limits enlargement. The +/− buttons provide manual zoom. Blank background, Escape or Return to modules restores the overview. Dashed module-heading leader lines are omitted because colours identify membership.
 
 [Download this repository as a ZIP](https://github.com/lrbarrall/Schizophrenia-Interactive-Enrichment-Map/archive/refs/heads/main.zip), extract it and open gallery.html for offline use. Each individual map HTML is also self-contained. GitHub raw HTML URLs display source text rather than hosting the viewer.
 
@@ -50,18 +58,4 @@ The common frozen Enrichr-delivered snapshot is labelled GO Biological Process 2
 
 ## Verification and provenance
 
-public_maps.json records each published path, full and displayed counts, source checksum and published checksum. The source analysis payloads are unchanged; an HTML-only gallery-navigation strip was added. The original root URL continues to open the schizophrenia GWAS map. Only standalone derived viewers and gallery documentation are published, without private repository history, the manuscript, raw study files or complete pathway libraries. Numerical, syntax and served-file checks are distinct from browser interaction and PDF-export testing; the latter remain pending for this interface revision.
-
-Module overviews place each frozen group in its own space, following the original schizophrenia GWAS map. Within-module positions use deterministic spring placement; display distance and module shape do not represent biological effect size or independent evidence. Clicking a pathway still opens its circle of connections.
-
-Visible pathway labels, module headings and shared-gene labels use a joint collision guard based on measured screen rectangles, including rotated text. Labels can move outward when space is tight; full text is retained. The guard also runs immediately before PDF capture.
-
-Auto-fit uses the visible diagram bounds with small margins. Separated-module overviews repack their rows and columns to match the panel proportions on resize; focused views keep their connection layout. Manual zoom and the text-size controls remain available.
-
-Hover highlights the pathway, its direct neighbours and their connecting edges while keeping label hit targets and the camera stationary. An enlarged pointer-transparent preview uses the actual rendered pathway-label position; leaving the pathway restores the current selection or overview.
-
-Selecting a dense module opens a label-aware pathway layout sized to the viewing panel. Each pathway icon and its full label have their own space; the arrangement adapts to panel width, text size and spacing. This changes presentation coordinates only, preserving the module, pathways, connections and enrichment results.
-
-Pathways use label-aware elliptical rows matched to the panel, in overview and module focus. The +/− buttons zoom the entire drawing, so text and icons enlarge together; manual zoom holds the fitted bounds fixed. The text-size slider still honours Auto-fit, so fitting a complete dense map can limit apparent text enlargement. Use + for a closer, scrollable view.
-
-The full-map fit takes priority over requested text magnification. The text control separately reports the requested percentage and the measured fitted pathway-label font size in screen pixels; 800% requested does not promise eightfold on-screen enlargement. Auto-fit keeps the entire view inside the panel.
+public_maps.json records each published path, full and displayed counts, source checksum and published checksum. The source enrichment statistics are unchanged; the module-only selection and separate significant-pathway table are display rules. The original root URL continues to open the schizophrenia GWAS map. Only standalone derived viewers and gallery documentation are published, without private repository history, the manuscript, raw study files or complete pathway libraries. Numerical, syntax and served-file checks are distinct from browser interaction and PDF-export testing; the latter remain pending for this interface revision.

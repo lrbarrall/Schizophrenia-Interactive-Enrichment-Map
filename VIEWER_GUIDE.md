@@ -1,34 +1,35 @@
-# Public map viewer guide
+# Viewer guide
 
-[Open the 11-map public gallery](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/gallery.html), or use the [original schizophrenia map](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/). No login is required. Each map has a self-contained HTML file. Download and extract the repository ZIP, then open gallery.html for offline use.
+Open [the public gallery](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/gallery.html) and choose a study. The original schizophrenia map keeps its original public URL.
 
-## Inspect the results
+## Choose an evidence view
 
-Use **Evidence view** to switch between FDR-supported results and exploratory context. A nominal exploratory pathway is not corrected support. Click a module heading to focus that group, or click a pathway to open its direct connections. Hover highlights connected pathways. Click blank background, Return to modules or Escape to return to the overview.
+**FDR-supported results** shows corrected pathways in connected modules of at least three terms. **Exploratory context** shows nominally selected terms that belong to qualifying modules; each retained term has at least two connections within its module. Neither network displays more than 100 pathways. Empty networks are valid outputs.
 
-Use **Gene labels** to show the full shared-gene lists. Lists wrap according to measured connection length, and spoke labels use staggered radial positions. Dense maps can still have overlapping labels. Search locates a pathway or exact gene identifier.
+**Other significant pathways** lists corrected terms outside the displayed modules. These can be isolated terms or small groups below the module minimum. This is a display category, not evidence of statistical independence. Full corrected pathways beyond the network cap are not automatically included in this table if they belong to larger modules in the full analysis.
 
-**Text size (fit-limited)** accepts requested scales from 100% to 800%; pathway icons scale with the text, and background boxes grow to fit. When Auto-fit is selected, it stays selected as text size changes, and the whole current selection is refitted inside the viewing box. Auto-fit may reduce the apparent enlargement to retain the complete view. Turn Auto-fit off or use +/− when you prefer a larger, scrollable view.
+Use the third view's search box to find a pathway or gene. Expand a Genes cell to see the complete list. Download table (TSV) exports all its rows with nominal P, adjusted P/q, hits, genes, native NES when available, and the exclusion reason. No exploratory-only terms appear in this view.
 
+## Explore pathways and modules
 
-## Export and interpret
+Click on a pathway to explore its connections. Click a module heading to isolate its members and internal connections. Hover highlights a pathway, its direct neighbours and their connecting edges; hit targets and the camera stay fixed. Blank background, Escape or Return to modules restores the overview. Module colours identify membership; module-heading leader lines are omitted.
 
-**Download current view as PDF** exports the scientific diagram with its current selection, visible gene labels, text scaling and enabled analysis layers. It does not include the HTML-only logo or designer credit.
+## Text, fit and zoom
 
-Module colours identify groups within a view; they are not significance or effect-size scales. Module headings are representative pathway names, not summaries of every member. ORA maps use unsigned pathway evidence for marker fill. GSEA maps use signed NES: negative/red indicates enrichment toward lower schizophrenia expression and positive/green toward higher expression. NES is not pathway log₂ fold change or pathway activation. GSEA links use shared leading-edge genes, and its connected display groups are not Louvain stable cores. Shared-gene links show annotation overlap, not fold change, risk direction, physical interaction or independent genetic effects. Optional coassignment layers describe conditional algorithmic stability, not biological probability.
+The **Label size** slider grows labels relative to fixed gaps; icons and headings grow more moderately. Its readout gives the fitted pathway-label font size in pixels. Auto-fit stays selected during slider changes and keeps the complete current view inside the viewing box. Dense maps impose a maximum readable size; the control no longer promises an eightfold on-screen enlargement.
 
-Only the 11 selected viewers in the gallery are publicly hosted. The full SOBP project and unselected maps remain private. These pages provide fixed results presentations, not a new enrichment-analysis backend. The original schizophrenia root URL is preserved for existing abstract links. Numerical, file-identity and syntax checks passed; browser interaction and PDF-export testing of the current interface remain pending.
+The **+** button enlarges the drawing and text together, switching to manual zoom without recalculating the fit away. Use Fit or select Auto-fit to return to the complete view. The layout adapts elliptical pathway rows to the panel proportions.
 
-Module overviews place each frozen group in its own space, following the original schizophrenia GWAS map. Within-module positions use deterministic spring placement; display distance and module shape do not represent biological effect size or independent evidence. Clicking a pathway still opens its circle of connections.
+## Genes and optional analysis overlays
 
-Visible pathway labels, module headings and shared-gene labels use a joint collision guard based on measured screen rectangles, including rotated text. Labels can move outward when space is tight; full text is retained. The guard also runs immediately before PDF capture.
+Use Gene labels or the G shortcut to display complete shared-gene lists. Search finds pathways or exact gene identifiers. Optional analysis overlays remain off until selected and provide short explanations. Stability frequencies describe the specified analysis rather than biological probabilities.
 
-Auto-fit uses the visible diagram bounds with small margins. Separated-module overviews repack their rows and columns to match the panel proportions on resize; focused views keep their connection layout. Manual zoom and the text-size controls remain available.
+## Export and offline use
 
-Hover highlights the pathway, its direct neighbours and their connecting edges while keeping label hit targets and the camera stationary. An enlarged pointer-transparent preview uses the actual rendered pathway-label position; leaving the pathway restores the current selection or overview.
+Download current view as PDF captures the current network view, including module, pathway and gene-focused interactions. The third evidence view exports a TSV table. Download the repository ZIP and open gallery.html to browse offline, or open an individual extracted map HTML. No login or internet connection is required for the self-contained files; external pathway-record links require internet access.
 
-Selecting a dense module opens a label-aware pathway layout sized to the viewing panel. Each pathway icon and its full label have their own space; the arrangement adapts to panel width, text size and spacing. This changes presentation coordinates only, preserving the module, pathways, connections and enrichment results.
+## Interpret the evidence
 
-Pathways use label-aware elliptical rows matched to the panel, in overview and module focus. The +/− buttons zoom the entire drawing, so text and icons enlarge together; manual zoom holds the fitted bounds fixed. The text-size slider still honours Auto-fit, so fitting a complete dense map can limit apparent text enlargement. Use + for a closer, scrollable view.
+ORA displays selected-gene overlap; GSEA displays native signed NES and leading-edge overlap. NES is not pathway fold change or activation. Connections do not establish independent genetic effects. Display filtering does not change the underlying enrichment P values, correction family or source gene statistics. Library, cohort and selection differences prevent a power ranking from corrected-pathway counts.
 
-The full-map fit takes priority over requested text magnification. The text control separately reports the requested percentage and the measured fitted pathway-label font size in screen pixels; 800% requested does not promise eightfold on-screen enlargement. Auto-fit keeps the entire view inside the panel.
+Numerical tests, handler simulations and syntax checks are reported separately from browser interaction and PDF-export testing. Live visual verification of this revision remains pending. The full research project, raw inputs and unselected viewers remain private.
