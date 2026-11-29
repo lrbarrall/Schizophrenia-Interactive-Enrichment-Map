@@ -21,5 +21,6 @@
     "Complete pathway library tables"
   ],
   "school_logo": "Supplied orange-and-gray UTHealth Houston mark, top-right of HTML Evidence view box only; excluded from PDF and static exports",
-  "designer_credit": "Designed by Lorna Barrall; HTML only"
+  "designer_credit": "Designed by Lorna Barrall; HTML only",
+  "documentation_revision": "2026-11-28"
 }
