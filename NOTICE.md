@@ -14,4 +14,4 @@ The self-contained viewer embeds jsPDF and svg2pdf.js for client-side PDF export
 
 This is a research-results visualization; pathway overlap is not evidence of causal association, effect direction or clinical utility.
 
-School logo: supplied UTHealth Houston School of Behavioral Health Sciences mark, embedded for research affiliation. The institutional mark retains its original rights; the MIT software license does not grant rights to reuse or alter it.
+Institution logo: supplied orange-and-gray UTHealth Houston mark, embedded in the HTML Evidence view box for research affiliation. The mark is excluded from map PDF and static SVG exports. The institutional mark retains its original rights; the MIT software license does not grant rights to reuse or alter it.

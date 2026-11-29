@@ -24,6 +24,6 @@ Analysis used a frozen Enrichr-delivered snapshot labelled GO Biological Process
 
 Published from the 28 November 2026 interface revision. The map is a fixed results presentation with no enrichment backend, uploads, credentials or complete annotation-library downloads. Source and output checksum information is in public_snapshot.json. Numerical and interface-code checks passed in the private project; live browser interaction and current-view PDF testing for this revision remain pending.
 
-The supplied school logo appears in the top-right header and PDF export on a dark backing plate for its white lettering.
+The supplied orange-and-gray UTHealth Houston logo appears in the top-right corner of the HTML Evidence view box. PDF and static map exports omit the logo.
 
 The MIT license applies to original viewer adaptations and documentation. It does not relicense biological data, third-party databases or embedded dependencies. Their original terms and notices remain applicable.
