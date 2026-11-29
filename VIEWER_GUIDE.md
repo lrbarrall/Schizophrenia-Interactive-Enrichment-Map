@@ -10,11 +10,6 @@ Use **Gene labels** to show the full shared-gene lists. Lists wrap according to 
 
 **Increase text** ranges from 100% to 800%; pathway icons scale with the text, and background boxes grow to fit. Auto-fit keeps the current view within the panel. Use manual zoom for closer reading and Fit to restore the current selection to the panel.
 
-## Logo and designer credit
-
-The supplied orange-and-gray UTHealth Houston mark appears in the top-right corner of the outer Evidence view selector box. **Designed by Lorna Barrall** appears directly beneath it. The logo is embedded in the HTML, preserving offline use and its original proportions. It is separate from the scientific diagram.
-
-The logo and credit are excluded from current-view map PDF downloads, static SVG exports and browser printing. The institutional mark retains its original rights; it is not relicensed by the software license.
 
 ## Export and interpret
 
