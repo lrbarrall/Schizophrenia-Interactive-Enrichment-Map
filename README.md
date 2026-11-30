@@ -95,9 +95,3 @@ The common frozen Enrichr-delivered snapshot is labelled GO Biological Process 2
 
 public_maps.json records each published path, full and displayed counts, source checksum and published checksum. The source enrichment statistics are unchanged; the module-only selection and separate significant-pathway table are display rules. The original root URL continues to open the schizophrenia GWAS map. Only standalone derived viewers and gallery documentation are published, without private repository history, the manuscript, raw study files or complete pathway libraries. The expanded 30-map release checks both network-view counts, pathway focus, complete gene labels, lateral ordering, measured text overlap, Auto-fit, the Other significant pathways table and native PDF export. See public_release_checks.json for the tested files and states. Earlier interface reports separately cover hover, resizing, manual zoom and label-size limits. These checks do not establish biological validation or exhaustive usability.
 
-Pathway focus now uses an ellipse matched to the panel. Complete gene labels remain along their connections; rotated text bounds are planned jointly with pathway labels and markers. Resizing, Auto-fit, stable hover and native PDF export are checked in browser_checks.json.
-
-Pathways with larger shared-gene lists now occupy the left and right sides of pathway focus. Shorter lists occupy more vertical spokes. Layout checks are recorded in lateral_placement_checks.json; statistical results are unchanged.
-
-
-**30 November 2026 label update:** Module-view pathway names are repelled beyond their module hulls, with leaders back to their markers. Complete gene lists stay on their connections. Small focused modules expand when gene lists need clearance. See [module-label checks](module_label_priority_checks.json) for the tested views and remaining dense gene-label conflicts.
