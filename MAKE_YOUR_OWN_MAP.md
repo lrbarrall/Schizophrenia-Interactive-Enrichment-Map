@@ -4,9 +4,7 @@ This vignette builds a small gene-list **over-representation analysis (ORA)** ma
 
 ## 1. Obtain the build software
 
-The analysis engine is **build_interactive_enrichment_map 0.3.1a11**, a Python package that calls R. It is not an R package installed with `install.packages()`. The public gallery contains finished viewers; cloning it alone does not install the engine or reproduce the latest study interface.
-
-The engine currently requires access to the authors' [private software repository](https://github.com/lrbarrall/Interactive-Genomics-Enrichment-Map) or an author-provided wheel. Authorized study collaborators can find `software/build_interactive_enrichment_map-0.3.1a11-py3-none-any.whl` in the [research project](https://github.com/lrbarrall/SOBP-Schizophrenia-Pathway-Comparison). These links require permission; there is no public package-download link in this gallery. Obtain the wheel before running the example below.
+The open-source analysis engine is **build_interactive_enrichment_map 0.3.1a11**, a Python package that calls R. The [installable wheel](software/build_interactive_enrichment_map-0.3.1a11-py3-none-any.whl), [editable source](software/engine/) and license are included in this public repository. No login, private access or author-provided file is required. It is not an R package installed with `install.packages()`.
 
 Install Python 3.9 or later and R, with `Rscript` on your PATH. The study used R 4.6.1. Download/extract this public repository, open a terminal in its root folder, and run:
 
@@ -15,11 +13,11 @@ python -m venv .venv
 # macOS/Linux:
 source .venv/bin/activate
 # Windows PowerShell instead: .venv\Scripts\Activate.ps1
-python -m pip install /path/to/build_interactive_enrichment_map-0.3.1a11-py3-none-any.whl
+python -m pip install software/build_interactive_enrichment_map-0.3.1a11-py3-none-any.whl
 Rscript --vanilla examples/make_your_own_map/install_dependencies.R examples/make_your_own_map/dependencies.dcf .Rlib-map
 ```
 
-Replace `/path/to/…whl` with the wheel's actual location. The R installer restores the study versions of `data.table` (1.18.4), `igraph` (2.3.3), `jsonlite` (2.0.0), and their listed dependencies. It does not install R itself. Alternatively, for a new analysis using current packages, run `install.packages(c("data.table", "igraph", "jsonlite"))` in R and record `sessionInfo()`; this does not reproduce the pinned study environment. See the [official igraph documentation](https://cran.r-project.org/web/packages/igraph/index.html).
+To modify the engine, install from source instead with `python -m pip install -e software/engine`. [Checksums and source provenance](software/source_manifest.json) accompany the wheel. The R installer restores the study versions of `data.table` (1.18.4), `igraph` (2.3.3), `jsonlite` (2.0.0), and their listed dependencies. It does not install R itself. Alternatively, for a new analysis using current packages, run `install.packages(c("data.table", "igraph", "jsonlite"))` in R and record `sessionInfo()`; this does not reproduce the pinned study environment. See the [official igraph documentation](https://cran.r-project.org/web/packages/igraph/index.html).
 
 ## 2. Prepare four input files
 
@@ -63,9 +61,9 @@ Check `tables/all_terms.tsv`: the artificial example should contain twelve tests
 
 Keep `inputs/`, `tables/`, `provenance.json`, `analysis.log`, `community.log` and `timings.json` with the viewer. `map_data.json` stores the network; `map.svg` and `context.svg` provide static views. The HTML offers interactive focus, hover and current-view PDF export without an R server.
 
-## 4. Match the current gallery interface
+## Optional: reproduce the study gallery’s custom layout
 
-The gallery adds study-specific rendering to the engine output. The wheel alone produces the engine viewer. Exact current-gallery reconstruction also needs these files from the private research project:
+The steps above complete an interactive map with your own data, using only public software. The gallery adds study-specific rendering to the engine output. The wheel alone produces the engine viewer. Exact current-gallery reconstruction also needs these files from the private research project:
 
 | Stage | Study files |
 | --- | --- |

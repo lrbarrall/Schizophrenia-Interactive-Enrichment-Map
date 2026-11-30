@@ -73,5 +73,5 @@
   },
   "construction_vignette": "MAKE_YOUR_OWN_MAP.md",
   "construction_example": "examples/make_your_own_map/",
-  "build_engine_access": "Private software access or author-provided 0.3.1a11 wheel required; engine not included in public gallery"
+  "build_engine_access": "Public MIT-licensed 0.3.1a11 wheel and matching editable source in software/; no private access required"
 }

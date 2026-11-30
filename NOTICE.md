@@ -1,6 +1,6 @@
 # Attribution and third-party notices
 
-Original viewer adaptations and documentation: copyright 2026 GWAS Pathway Map contributors; MIT license in LICENSE. Project authors: Lorna Barrall and Consuelo Walss-Bass.
+Original engine software, viewer adaptations and documentation: copyright 2026 GWAS Pathway Map contributors; MIT license in LICENSE. Project authors: Lorna Barrall and Consuelo Walss-Bass.
 
 These 30 viewers present fixed sets of derived enrichment results. The repository does not distribute the full pathway catalogs, GWAS summary-statistics files, individual-level data or the private project history. Study results and annotation resources retain their original rights and attribution requirements.
 
@@ -26,3 +26,7 @@ These 30 viewers present fixed sets of derived enrichment results. The repositor
 The self-contained viewer embeds jsPDF and svg2pdf.js for client-side PDF export. Their bundled license headers are preserved inside the map HTML files. These dependencies retain their own MIT licenses and copyright notices; the project license does not replace them. Requested system fonts are not bundled.
 
 This is a research-results visualization; pathway overlap is not evidence of causal association, effect direction or clinical utility.
+
+## Public engine distribution
+
+The archived engine wheel and matching extracted source are included under `software/`, with their original MIT license. Bundled engine fonts (Noto Sans) retain the SIL Open Font License; font files and license text are preserved together in `software/engine/build_interactive_enrichment_map/assets/vendor/`. jsPDF and svg2pdf.js retain their bundled MIT notices. The public engine package contains no biological pathway catalogue or study dataset. See `software/source_manifest.json` for the wheel and package-file hashes.

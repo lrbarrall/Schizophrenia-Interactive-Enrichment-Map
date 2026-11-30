@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "date": "2026-11-30",
+  "archived_wheel_sha256": "53590c7196c2449ce0d4ac7cfd6678e6b00cbc9584f62db5ab45d2a459e63006",
+  "rebuilt_source_wheel_sha256": "094cb4f775b9ee65a3bb8c78d3c388fdcffc794bfcd5ddbd5866dc53bb7e8e25",
+  "package_files_compared": 33,
+  "all_package_files_identical_between_archive_source_and_rebuild": true,
+  "checks": {
+    "wheel": {
+      "installation": "PASS: installed into a fresh Python virtual environment",
+      "build": "PASS",
+      "tests": 12,
+      "corrected_terms": 9,
+      "edges_per_view": 9,
+      "modules_per_view": 3
+    },
+    "source": {
+      "installation": "PASS: installed into a fresh Python virtual environment",
+      "build": "PASS",
+      "tests": 12,
+      "corrected_terms": 9,
+      "edges_per_view": 9,
+      "modules_per_view": 3
+    }
+  },
+  "R_environment": "Existing R 4.6.1 with all eleven versions matching examples/make_your_own_map/dependencies.dcf; fresh dependency download not repeated.",
+  "scope": "Synthetic ORA creation using public software files. Does not exercise private study-specific gallery adaptations or optional GSEA.",
+  "browser_smoke_checks": {
+    "wheel": {
+      "offline_open": true,
+      "synthetic_pathways_visible": true,
+      "svg_present": true,
+      "javascript_errors": []
+    },
+    "source": {
+      "offline_open": true,
+      "synthetic_pathways_visible": true,
+      "svg_present": true,
+      "javascript_errors": []
+    }
+  }
+}

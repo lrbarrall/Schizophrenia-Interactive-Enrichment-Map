@@ -63,4 +63,4 @@ Auto-fit reserves room for the 30% hover enlargement. A hover preview is scaled 
 
 ## Make your own map
 
-See the [short construction vignette](MAKE_YOUR_OWN_MAP.md) for required inputs, Python and R installation, a tested artificial example, ORA/GSEA differences and the additional files needed to reproduce the current gallery interface.
+See the [short construction vignette](MAKE_YOUR_OWN_MAP.md) to install the publicly included engine wheel or editable source and build a map from your own data. It covers required inputs, Python/R setup, a tested artificial example, ORA/GSEA differences and study-specific gallery rendering.

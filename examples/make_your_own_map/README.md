@@ -6,4 +6,4 @@ These original, MIT-licensed software examples contain artificial G001–G300 id
 
 With this configuration, the expected nine supported terms have one-sided hypergeometric P ≈ 0.001540236 and pooled BH q ≈ 0.002053648 across all twelve tests. Expect nine edges and three three-term groups in each engine evidence view. Test these values before replacing the inputs. A new output directory is required for each build.
 
-The pinned R installer and dependency specification reproduce the study's ORA dependency closure. Installing from CRAN source archives may require the platform's R build tools. The engine wheel is an additional prerequisite; it is not included in this public example.
+The pinned R installer and dependency specification reproduce the study's ORA dependency closure. Installing from CRAN source archives may require the platform's R build tools. The public engine wheel is included under `software/` at the repository root; editable source is under `software/engine/`.
