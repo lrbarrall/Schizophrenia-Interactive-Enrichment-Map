@@ -65,5 +65,10 @@
     "analysis_payloads": "Unchanged"
   },
   "publication_policy": "publication_policy.json",
-  "root_analysis_payload_comparison": "Unchanged from the preceding public release; navigation strip changed from 11 to 30 maps"
+  "root_analysis_payload_comparison": "Unchanged from the preceding public release; navigation strip changed from 11 to 30 maps",
+  "biological_interpretation": {
+    "guide": "BIOLOGICAL_FINDINGS.md",
+    "evidence": "biological_findings_evidence.json",
+    "scope": "Descriptive corrected public-map comparisons; genetic and expression evidence distinguished; no causal or independent-replication claim"
+  }
 }

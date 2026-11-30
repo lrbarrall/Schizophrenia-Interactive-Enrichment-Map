@@ -43,6 +43,10 @@ The public gallery includes every active ORA and GSEA panel with at least five p
 | [Ruzicka oligodendrocyte precursor cells](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_ruzicka_OPC/index.html) | GSEA | 7 | 5 | 2 |
 | [Ruzicka oligodendrocytes](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_ruzicka_Oli/index.html) | GSEA | 45 | 38 | 7 |
 
+## Biological findings
+
+Read [Convergent and divergent schizophrenia pathway findings](BIOLOGICAL_FINDINGS.md) for the corrected-results synthesis. It distinguishes synaptic genetic-risk convergence from cell- and region-specific expression signatures, with [exact supporting terms and statistics](biological_findings_evidence.json). These comparisons are descriptive and do not establish causal mediation or independent replication.
+
 ## Use the maps
 
 The evidence selector has three views:

@@ -52,3 +52,6 @@ The public gallery includes every active ORA and GSEA panel with at least five p
 Pathway-name boxes are repelled beyond their own module hull, with leaders back to their pathway markers. Complete shared-gene lists take placement priority and stay on their own connections. The planner tries several positions along each connection and jointly resolves crossings in small modules. Small focused modules use an ellipse matched to the viewing panel. Auto-fit and current-view PDF export include the exterior labels. Dense modules can still have collisions between gene lists; selecting a pathway reduces the visible connections. Analysis membership and statistics are unchanged.
 
 The 30 November module-label check covers the largest corrected module in each public viewer, with additional SCHEMA text-size, portrait and PDF checks. See `module_label_priority_checks.json` in the public repository or `provenance/module_label_priority_checks.json` in the research project for exact scope and remaining dense gene-label conflicts.
+
+
+For biological interpretation of the corrected map results, see [convergent and divergent findings](BIOLOGICAL_FINDINGS.md). Layout checks and biological evidence are evaluated separately.
