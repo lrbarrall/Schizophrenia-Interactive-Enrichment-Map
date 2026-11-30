@@ -1,6 +1,6 @@
 {
   "revision": "2026-11-29",
-  "map_sha256": "e6723e95ec674fbe04096dda417b6652c9194e1af74757d220bc6c2cc6073845",
+  "map_sha256": "73862400867ea5f59146edd3314123515749ce638ef2280316eaa6f50f7fb474",
   "same_bytes_as_requested_map": false,
   "views": {
     "fdr": {
@@ -12,7 +12,7 @@
       "links": 319
     }
   },
-  "scope": "Eleven explicitly selected standalone derived-result viewers and a gallery",
+  "scope": "All 30 active analysis panels with at least five full-analysis corrected pathways; 15 ORA and 15 GSEA",
   "excluded": [
     "Private repository history",
     "Manuscript",
@@ -22,9 +22,9 @@
   "school_logo": "Supplied orange-and-gray UTHealth Houston mark, top-right of HTML Evidence view box only; excluded from PDF and static exports",
   "designer_credit": "Designed by Lorna Barrall; HTML only",
   "documentation_revision": "2026-11-29",
-  "root_analysis_payload_unchanged": false,
+  "root_analysis_payload_unchanged": true,
   "gallery": "gallery.html",
-  "published_maps": 11,
+  "published_maps": 30,
   "catalog": "public_maps.json",
   "original_root_url_preserved": true,
   "source_provenance": "Per-map source and published HTML checksums are recorded in public_maps.json.",
@@ -47,11 +47,11 @@
   "other_table_scope": "Corrected candidates outside retained modules, plus full-result corrected isolates/small groups where assessable; terms excluded solely by the network cap are not relabelled independent.",
   "label_growth_revision": "Label fonts grow relative to fixed gaps; icon and heading geometry grows more moderately; displayed pixels reported. Quantitative fitted-layout checks show endpoint enlargement in the dense ancestry example; current browser checks passed on 2026-11-29.",
   "browser_verification": {
-    "report": "browser_checks.json",
-    "public_viewers": 11,
+    "report": "public_release_checks.json",
+    "public_viewers": 30,
+    "scope": "The expanded 30-map release checks both network-view counts, pathway focus, complete gene labels, lateral ordering, measured text overlap, Auto-fit, the Other significant pathways table and native PDF export. See public_release_checks.json for the tested files and states. Earlier interface reports separately cover hover, resizing, manual zoom and label-size limits. These checks do not establish biological validation or exhaustive usability.",
     "status": "PASS",
-    "date": "2026-11-29",
-    "scope": "Browser checks on 29 November 2026 passed for all 11 public viewers: both network views, hover highlighting, pathway and module selection, text growth with Auto-fit retained, hidden module-title leaders, significant-pathway table counts and native PDF downloads. These checks cover the exercised states and do not establish biological validation or exhaustive usability testing."
+    "completed": 30
   },
   "pathway_focus_revision": {
     "layout": "Panel-shaped ellipse",
@@ -63,5 +63,7 @@
     "rule": "Largest shared-gene lists on the most horizontal spokes; stable ties by gene-list text length and pathway identifier",
     "latest_checks": "lateral_placement_checks.json",
     "analysis_payloads": "Unchanged"
-  }
+  },
+  "publication_policy": "publication_policy.json",
+  "root_analysis_payload_comparison": "Unchanged from the preceding public release; navigation strip changed from 11 to 30 maps"
 }

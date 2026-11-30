@@ -32,7 +32,7 @@ Download current view as PDF captures the current network view, including module
 
 ORA displays selected-gene overlap; GSEA displays native signed NES and leading-edge overlap. NES is not pathway fold change or activation. Connections do not establish independent genetic effects. Display filtering does not change the underlying enrichment P values, correction family or source gene statistics. Library, cohort and selection differences prevent a power ranking from corrected-pathway counts.
 
-Numerical tests, handler simulations and syntax checks are reported separately from browser interaction and PDF-export testing. Browser checks on 29 November 2026 passed for all 11 public viewers: both network views, hover highlighting, pathway and module selection, text growth with Auto-fit retained, hidden module-title leaders, significant-pathway table counts and native PDF downloads. These checks cover the exercised states and do not establish biological validation or exhaustive usability testing. The full research project, raw inputs and unselected viewers remain private.
+Numerical tests, handler simulations and syntax checks are reported separately from browser interaction and PDF-export testing. The expanded 30-map release checks both network-view counts, pathway focus, complete gene labels, lateral ordering, measured text overlap, Auto-fit, the Other significant pathways table and native PDF export. See public_release_checks.json for the tested files and states. Earlier interface reports separately cover hover, resizing, manual zoom and label-size limits. These checks do not establish biological validation or exhaustive usability. The full research project, raw inputs and unselected viewers remain private.
 
 ## Elliptical pathway focus
 
@@ -41,3 +41,7 @@ Click a pathway to explore its connections in an ellipse that follows the viewin
 ### Gene lists on lateral spokes
 
 Pathway focus assigns neighbours with the most shared genes to the most lateral spokes of the ellipse. Gene counts refer to the shared genes actually listed on each connection to the selected pathway. Ties use gene-list text length and a stable pathway identifier. Placement stays consistent when gene labels are toggled. This is a readability rule, not a measure of significance or biological distance.
+
+## Public inclusion threshold
+
+The public gallery includes every active ORA and GSEA panel with at least five pathways at within-analysis BH FDR < 0.05 in its full results. Selection precedes the display cap and module filtering. There are 30 public panels: 15 ORA and 15 GSEA. The 56 active panels below this cutoff, the full manuscript, raw inputs and archived sensitivity panels remain private. The original schizophrenia URL is preserved. ORA and GSEA, including directional expression panels, qualify separately. A map can qualify with five full corrected pathways while displaying fewer than five module terms.

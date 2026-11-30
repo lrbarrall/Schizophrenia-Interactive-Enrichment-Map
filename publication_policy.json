@@ -1,0 +1,12 @@
+{
+  "minimum_full_corrected_pathways": 5,
+  "pathway_significance": "within-analysis BH FDR q < 0.05",
+  "selection_stage": "full statistical results before display cap and module filtering",
+  "active_panels_only": true,
+  "published_panels": 30,
+  "ORA": 15,
+  "GSEA": 15,
+  "active_private_panels": 56,
+  "archived_sensitivity_public": false,
+  "research_manuscript_public": false
+}

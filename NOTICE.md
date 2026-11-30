@@ -2,9 +2,10 @@
 
 Original viewer adaptations and documentation: copyright 2026 GWAS Pathway Map contributors; MIT license in LICENSE. Project authors: Lorna Barrall and Consuelo Walss-Bass.
 
-These 11 viewers present fixed sets of derived enrichment results. It does not distribute the full pathway catalogs, GWAS summary-statistics files, individual-level data or the private project history. Study results and annotation resources retain their original rights and attribution requirements.
+These 30 viewers present fixed sets of derived enrichment results. The repository does not distribute the full pathway catalogs, GWAS summary-statistics files, individual-level data or the private project history. Study results and annotation resources retain their original rights and attribution requirements.
 
 - Schizophrenia GWAS: Trubetskoy et al., Nature (2022), https://doi.org/10.1038/s41586-022-04434-5.
+- SCHEMA rare coding variants: Singh et al., Nature (2022), https://doi.org/10.1038/s41586-022-04556-w; SCHEMA v2 source release: https://schema.broadinstitute.org/downloads.
 - BrainSeq Phase II DLPFC: https://doi.org/10.1016/j.neuron.2019.05.013.
 - Ruzicka cell-type results: https://doi.org/10.1126/science.adg5136.
 - PsychENCODE bulk: https://doi.org/10.1126/science.aat8127.

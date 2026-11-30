@@ -1,0 +1,1301 @@
+{
+  "status": "PASS",
+  "revision": "2026-11-29 five-corrected-pathway public inclusion rule",
+  "browser": "158.0.8127.37",
+  "public_viewers": 30,
+  "expected": 30,
+  "completed": 30,
+  "records": [
+    {
+      "dataset": "schizophrenia_core",
+      "public_path": "index.html",
+      "published_html_sha256": "73862400867ea5f59146edd3314123515749ce638ef2280316eaa6f50f7fb474",
+      "views": {
+        "fdr": {
+          "nodes": 3,
+          "edges": 3,
+          "focus": {
+            "focus": "term_1",
+            "neighbors": 2,
+            "geneLabels": 2,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 45,
+          "edges": 319,
+          "focus": {
+            "focus": "term_4",
+            "neighbors": 27,
+            "geneLabels": 27,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "e056535aeed734cdea42fed96d15d356da053e8863de4d65232fd66ab1cf6a5b",
+        "bytes": 76334,
+        "native_download_verified": true
+      },
+      "other_rows": 2,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ancestry2025_pops",
+      "public_path": "maps/ancestry2025_pops/index.html",
+      "published_html_sha256": "4dd67d1518b086f6760efbd0002b9750deffd37309a2efe88b816e0e53c21ab3",
+      "views": {
+        "fdr": {
+          "nodes": 98,
+          "edges": 735,
+          "focus": {
+            "focus": "term_23",
+            "neighbors": 35,
+            "geneLabels": 35,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 88,
+          "edges": 540,
+          "focus": {
+            "focus": "term_17",
+            "neighbors": 28,
+            "geneLabels": 28,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "8cf6c511a917d1ed640fcba3de1b648f924ad301b4f4b14aef105d8dbaa7d618",
+        "bytes": 91665,
+        "native_download_verified": true
+      },
+      "other_rows": 8,
+      "status": "PASS"
+    },
+    {
+      "dataset": "schema_v2",
+      "public_path": "maps/schema_v2/index.html",
+      "published_html_sha256": "0b4c9ae8934e31d3c6da31430792d80f7ba318a6221ab8e2f98b8e4973ad5297",
+      "views": {
+        "fdr": {
+          "nodes": 4,
+          "edges": 6,
+          "focus": {
+            "focus": "term_1",
+            "neighbors": 3,
+            "geneLabels": 3,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 34,
+          "edges": 126,
+          "focus": {
+            "focus": "term_1",
+            "neighbors": 15,
+            "geneLabels": 15,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "9dbbb26ad459602fbda0579172833c0fea3f34b0f2e0b1b551267f4c3a48edc1",
+        "bytes": 77479,
+        "native_download_verified": true
+      },
+      "other_rows": 1,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_brainseq_dlpfc",
+      "public_path": "maps/gsea_brainseq_dlpfc/index.html",
+      "published_html_sha256": "bc1137b028554e985c8a09d350fd41647ffad43a8c149279e10fdd6f72aa1040",
+      "views": {
+        "fdr": {
+          "nodes": 74,
+          "edges": 227,
+          "focus": {
+            "focus": "term_16",
+            "neighbors": 13,
+            "geneLabels": 13,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 76,
+          "edges": 281,
+          "focus": {
+            "focus": "term_74",
+            "neighbors": 16,
+            "geneLabels": 16,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "e67a3789c652c04f98439f831fa214ed51014818406cda077c3bf049b268d300",
+        "bytes": 83791,
+        "native_download_verified": true
+      },
+      "other_rows": 47,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_brainseq_caudate",
+      "public_path": "maps/gsea_brainseq_caudate/index.html",
+      "published_html_sha256": "80aab781c0ce1f4f0c9557f08555887ee230cc5080cf318d0111a6b31642f84d",
+      "views": {
+        "fdr": {
+          "nodes": 34,
+          "edges": 93,
+          "focus": {
+            "focus": "term_10",
+            "neighbors": 12,
+            "geneLabels": 12,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 74,
+          "edges": 241,
+          "focus": {
+            "focus": "term_14",
+            "neighbors": 15,
+            "geneLabels": 15,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "37e4971ba866c229dd322584c367b4f8d261aea134970058a5f088639c4e0114",
+        "bytes": 86071,
+        "native_download_verified": true
+      },
+      "other_rows": 15,
+      "status": "PASS"
+    },
+    {
+      "dataset": "brainseq_caudate",
+      "public_path": "maps/brainseq_caudate/index.html",
+      "published_html_sha256": "cf7b56e90d5b05c06131e488ac2683dcc2438fcb68efe60135dde0523ae15089",
+      "views": {
+        "fdr": {
+          "nodes": 22,
+          "edges": 37,
+          "focus": {
+            "focus": "term_3",
+            "neighbors": 7,
+            "geneLabels": 7,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 65,
+          "edges": 160,
+          "focus": {
+            "focus": "term_107",
+            "neighbors": 12,
+            "geneLabels": 12,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "ceb998848e47264dcba113bd9a13dd6728a61936b8b15f0dd54a75fbb0876ff2",
+        "bytes": 81748,
+        "native_download_verified": true
+      },
+      "other_rows": 9,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_psychencode_bulk",
+      "public_path": "maps/gsea_psychencode_bulk/index.html",
+      "published_html_sha256": "86cd466d7dd201680478840cff78b1cef942a7d3f6d0140ea96ed4e5d90f91ab",
+      "views": {
+        "fdr": {
+          "nodes": 25,
+          "edges": 51,
+          "focus": {
+            "focus": "term_35",
+            "neighbors": 7,
+            "geneLabels": 7,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 53,
+          "edges": 142,
+          "focus": {
+            "focus": "term_38",
+            "neighbors": 12,
+            "geneLabels": 12,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "359073f3fbed6896059ce310b0a3d2f555448df2e835661f13e2cb2c9b3bca0a",
+        "bytes": 81183,
+        "native_download_verified": true
+      },
+      "other_rows": 35,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L2_lower",
+      "public_path": "maps/ruzicka_Ex-L2_lower/index.html",
+      "published_html_sha256": "124a1cf2a01e38fd5220cdae55ef055dba1c434b62be0544f392a6e06480645f",
+      "views": {
+        "fdr": {
+          "nodes": 9,
+          "edges": 19,
+          "focus": {
+            "focus": "term_2",
+            "neighbors": 7,
+            "geneLabels": 7,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 84,
+          "edges": 435,
+          "focus": {
+            "focus": "term_26",
+            "neighbors": 30,
+            "geneLabels": 30,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "b2c3865d6748014b04e5d04043781c6f89074eeea0c60c57eb479ca80b280b4a",
+        "bytes": 80593,
+        "native_download_verified": true
+      },
+      "other_rows": 1,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L23",
+      "public_path": "maps/gsea_ruzicka_Ex-L23/index.html",
+      "published_html_sha256": "ca9f36c067d37f7d86d25ee76d58e76ff529429fb15e95457ebbba478a7d1061",
+      "views": {
+        "fdr": {
+          "nodes": 58,
+          "edges": 310,
+          "focus": {
+            "focus": "term_13",
+            "neighbors": 20,
+            "geneLabels": 20,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 79,
+          "edges": 508,
+          "focus": {
+            "focus": "term_44",
+            "neighbors": 29,
+            "geneLabels": 29,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "19f2f8715862e73a9bf20c3f8ce604f57dee7b4fde93ea7e1c0abc6f101a3207",
+        "bytes": 87926,
+        "native_download_verified": true
+      },
+      "other_rows": 5,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L23_higher",
+      "public_path": "maps/ruzicka_Ex-L23_higher/index.html",
+      "published_html_sha256": "8b7f38f8de3b712e1dcad3e0b3f8bdbc9db64389ff7128039e8539aae0de0176",
+      "views": {
+        "fdr": {
+          "nodes": 32,
+          "edges": 151,
+          "focus": {
+            "focus": "term_18",
+            "neighbors": 15,
+            "geneLabels": 15,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 86,
+          "edges": 794,
+          "focus": {
+            "focus": "term_13",
+            "neighbors": 38,
+            "geneLabels": 38,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "c942eaef458124bcb981cf61f886991339a4549ed3c28ed573e13fd2c36a510b",
+        "bytes": 82476,
+        "native_download_verified": true
+      },
+      "other_rows": 1,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L23_lower",
+      "public_path": "maps/ruzicka_Ex-L23_lower/index.html",
+      "published_html_sha256": "39fb5be15e5f50bb878c685b8d4357bd87850578466a2c30694ff4de7da2ef0d",
+      "views": {
+        "fdr": {
+          "nodes": 5,
+          "edges": 8,
+          "focus": {
+            "focus": "term_1",
+            "neighbors": 4,
+            "geneLabels": 4,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 73,
+          "edges": 338,
+          "focus": {
+            "focus": "term_5",
+            "neighbors": 27,
+            "geneLabels": 27,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "5aadf0cfc5fc18bd9a0381c2d1aea630c7b5b33899166cab9080b8b82d8dfd9a",
+        "bytes": 79729,
+        "native_download_verified": true
+      },
+      "other_rows": 0,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L3",
+      "public_path": "maps/gsea_ruzicka_Ex-L3/index.html",
+      "published_html_sha256": "b26b268eee7e95088411176d89ef0e8111e4e28449e004dacbed62b0b6ed1838",
+      "views": {
+        "fdr": {
+          "nodes": 13,
+          "edges": 33,
+          "focus": {
+            "focus": "term_1",
+            "neighbors": 6,
+            "geneLabels": 6,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 84,
+          "edges": 389,
+          "focus": {
+            "focus": "term_44",
+            "neighbors": 18,
+            "geneLabels": 18,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "c85029ee032bb0b1aea49b8708754c762f6be49b09418d782a949f7af4527bd9",
+        "bytes": 81899,
+        "native_download_verified": true
+      },
+      "other_rows": 0,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L3_lower",
+      "public_path": "maps/ruzicka_Ex-L3_lower/index.html",
+      "published_html_sha256": "aa3089aa399a9d5fbd32ead62ff363e08a33c11aa458195487aed8aa47eb1d53",
+      "views": {
+        "fdr": {
+          "nodes": 20,
+          "edges": 82,
+          "focus": {
+            "focus": "term_10",
+            "neighbors": 13,
+            "geneLabels": 13,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 84,
+          "edges": 636,
+          "focus": {
+            "focus": "term_39",
+            "neighbors": 41,
+            "geneLabels": 41,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "2811fa032cfaf18c633af89d5b384e54df6817412df73085f19444bfd933a511",
+        "bytes": 83505,
+        "native_download_verified": true
+      },
+      "other_rows": 1,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L45_LRRK1_higher",
+      "public_path": "maps/ruzicka_Ex-L45_LRRK1_higher/index.html",
+      "published_html_sha256": "d343888b4fa19a7cd9815669c3c04f01f3d9945ed711c17f4e9df96e76094d35",
+      "views": {
+        "fdr": {
+          "nodes": 6,
+          "edges": 12,
+          "focus": {
+            "focus": "term_2",
+            "neighbors": 5,
+            "geneLabels": 5,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 83,
+          "edges": 658,
+          "focus": {
+            "focus": "term_6",
+            "neighbors": 40,
+            "geneLabels": 40,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "756873230de881a4c4ea1598e72502a698b5afaddd47faf2836b3ccdfcc8d631",
+        "bytes": 79724,
+        "native_download_verified": true
+      },
+      "other_rows": 0,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L45_LRRK1_lower",
+      "public_path": "maps/ruzicka_Ex-L45_LRRK1_lower/index.html",
+      "published_html_sha256": "b55ca75350d9f8b226409fccc54d682ed94c7f552771f758777ea1b3a652d3c3",
+      "views": {
+        "fdr": {
+          "nodes": 6,
+          "edges": 8,
+          "focus": {
+            "focus": "term_4",
+            "neighbors": 5,
+            "geneLabels": 5,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 70,
+          "edges": 301,
+          "focus": {
+            "focus": "term_1",
+            "neighbors": 20,
+            "geneLabels": 20,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "7573e95eb16d7cf32f06afe232168bd71a1a9d9a5dfd8cd3a361577913a66697",
+        "bytes": 79868,
+        "native_download_verified": true
+      },
+      "other_rows": 0,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L45_MET_higher",
+      "public_path": "maps/ruzicka_Ex-L45_MET_higher/index.html",
+      "published_html_sha256": "e456088130f336fda50020d393c5c809123b3c3feba45ca2b05d24b4eedc678a",
+      "views": {
+        "fdr": {
+          "nodes": 15,
+          "edges": 104,
+          "focus": {
+            "focus": "term_1",
+            "neighbors": 14,
+            "geneLabels": 14,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 28,
+          "edges": 133,
+          "focus": {
+            "focus": "term_1",
+            "neighbors": 18,
+            "geneLabels": 18,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "8341cabb7202b99d0d0050f873ffe0de35ed4f0b257e2ffa042cba8260760cf0",
+        "bytes": 82105,
+        "native_download_verified": true
+      },
+      "other_rows": 0,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L4_MYLK",
+      "public_path": "maps/gsea_ruzicka_Ex-L4_MYLK/index.html",
+      "published_html_sha256": "e8bb4e949e19729af594dcf83bc931ec8957ab795fda397ef375f34b1a378699",
+      "views": {
+        "fdr": {
+          "nodes": 19,
+          "edges": 171,
+          "focus": {
+            "focus": "term_2",
+            "neighbors": 18,
+            "geneLabels": 18,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 79,
+          "edges": 928,
+          "focus": {
+            "focus": "term_29",
+            "neighbors": 43,
+            "geneLabels": 43,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "2f5247ffda56d54c3259e86bb3fc91ee7f81404aefbb2281d894003d5778c38c",
+        "bytes": 89474,
+        "native_download_verified": true
+      },
+      "other_rows": 3,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L56_higher",
+      "public_path": "maps/ruzicka_Ex-L56_higher/index.html",
+      "published_html_sha256": "866bb9a0dcb9113ab33225e5056188b321e98869cdd86db234a4636bcbd70e2c",
+      "views": {
+        "fdr": {
+          "nodes": 18,
+          "edges": 128,
+          "focus": {
+            "focus": "term_1",
+            "neighbors": 16,
+            "geneLabels": 16,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 52,
+          "edges": 383,
+          "focus": {
+            "focus": "term_17",
+            "neighbors": 39,
+            "geneLabels": 39,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "c250a3ac3bf14b928389877ac26b8cbaa8e03e52d99b1f502f9bd94fe933c665",
+        "bytes": 81149,
+        "native_download_verified": true
+      },
+      "other_rows": 0,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L56_CC_NTNG2",
+      "public_path": "maps/gsea_ruzicka_Ex-L56_CC_NTNG2/index.html",
+      "published_html_sha256": "35bf076462f0c93b5c8be85b2629a044f6e8e217a055bf83ba723d597ff789f0",
+      "views": {
+        "fdr": {
+          "nodes": 53,
+          "edges": 927,
+          "focus": {
+            "focus": "term_1",
+            "neighbors": 43,
+            "geneLabels": 43,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 91,
+          "edges": 1172,
+          "focus": {
+            "focus": "term_5",
+            "neighbors": 48,
+            "geneLabels": 48,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "cf030aaaaa89323d909bdc4189fa2f1bc3fb4dc9da4a9304e9b69edc228a244d",
+        "bytes": 100523,
+        "native_download_verified": true
+      },
+      "other_rows": 5,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L5b_HTR2C",
+      "public_path": "maps/gsea_ruzicka_Ex-L5b_HTR2C/index.html",
+      "published_html_sha256": "5c32ed02a2375cf6b4484c3b01202a8a8f4bc9485f2158161d546aa2704f7692",
+      "views": {
+        "fdr": {
+          "nodes": 32,
+          "edges": 431,
+          "focus": {
+            "focus": "term_6",
+            "neighbors": 29,
+            "geneLabels": 29,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 82,
+          "edges": 779,
+          "focus": {
+            "focus": "term_13",
+            "neighbors": 41,
+            "geneLabels": 41,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "f97c98f9842503bab33ac10027bdfa130eee7b874b9e76504ea5eb4fc346d6a5",
+        "bytes": 96162,
+        "native_download_verified": true
+      },
+      "other_rows": 9,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L6_CC_SEMA3A",
+      "public_path": "maps/gsea_ruzicka_Ex-L6_CC_SEMA3A/index.html",
+      "published_html_sha256": "9256654a145c119889153932089a6947e302ed21599a1ca3e550aee1eb8bed4b",
+      "views": {
+        "fdr": {
+          "nodes": 5,
+          "edges": 10,
+          "focus": {
+            "focus": "term_2",
+            "neighbors": 4,
+            "geneLabels": 4,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 89,
+          "edges": 411,
+          "focus": {
+            "focus": "term_13",
+            "neighbors": 24,
+            "geneLabels": 24,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "f8cef10e576cd6c116f80b83bc3f3c6fc58d309401743882abd0d9b42323f744",
+        "bytes": 79491,
+        "native_download_verified": true
+      },
+      "other_rows": 3,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L6_CC_SEMA3A_lower",
+      "public_path": "maps/ruzicka_Ex-L6_CC_SEMA3A_lower/index.html",
+      "published_html_sha256": "d2a609684eb4a7e6967169753c3c750bd37cab2aea992fef7a9b1aa9dc87ace3",
+      "views": {
+        "fdr": {
+          "nodes": 11,
+          "edges": 28,
+          "focus": {
+            "focus": "term_1",
+            "neighbors": 8,
+            "geneLabels": 8,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 75,
+          "edges": 500,
+          "focus": {
+            "focus": "term_31",
+            "neighbors": 31,
+            "geneLabels": 31,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "f8a92105d5464e0bdfce7ac3f8896a6460ef00c7c7e916a8b56dc2c6d9c9f63b",
+        "bytes": 82064,
+        "native_download_verified": true
+      },
+      "other_rows": 2,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L6b_SEMA3D",
+      "public_path": "maps/gsea_ruzicka_Ex-L6b_SEMA3D/index.html",
+      "published_html_sha256": "a8ac6e4c4b1557f2cf4a9a3f3931b57db59584207404d3f794e0a8686717f838",
+      "views": {
+        "fdr": {
+          "nodes": 4,
+          "edges": 6,
+          "focus": {
+            "focus": "term_1",
+            "neighbors": 3,
+            "geneLabels": 3,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 69,
+          "edges": 312,
+          "focus": {
+            "focus": "term_10",
+            "neighbors": 17,
+            "geneLabels": 17,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "fd9719a1d67cc9dd17566b26a980006df249e610e2b8495049573fae269ef3e3",
+        "bytes": 78686,
+        "native_download_verified": true
+      },
+      "other_rows": 3,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L6b_SEMA3D_higher",
+      "public_path": "maps/ruzicka_Ex-L6b_SEMA3D_higher/index.html",
+      "published_html_sha256": "726b2aaa36af793b7530f30a8e7e5ceb3a732abb387810bc31c4f080cfd86311",
+      "views": {
+        "fdr": {
+          "nodes": 46,
+          "edges": 791,
+          "focus": {
+            "focus": "term_5",
+            "neighbors": 45,
+            "geneLabels": 45,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 99,
+          "edges": 2117,
+          "focus": {
+            "focus": "term_54",
+            "neighbors": 79,
+            "geneLabels": 79,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "f78f003c2cfdb4cb2a45fc2ada935a4de45fdea6a72f5bbc257438026673ea79",
+        "bytes": 92731,
+        "native_download_verified": true
+      },
+      "other_rows": 0,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L6b_SEMA3D_lower",
+      "public_path": "maps/ruzicka_Ex-L6b_SEMA3D_lower/index.html",
+      "published_html_sha256": "8f261e2f3c337a36f5d7f7a6ad3046bbb3853c0068007743e9c0d175946e6160",
+      "views": {
+        "fdr": {
+          "nodes": 6,
+          "edges": 9,
+          "focus": {
+            "focus": "term_1",
+            "neighbors": 4,
+            "geneLabels": 4,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 78,
+          "edges": 308,
+          "focus": {
+            "focus": "term_22",
+            "neighbors": 18,
+            "geneLabels": 18,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "ca09e190894dc72a750b86d422589fa252ada32764b1b2b68b79bd169b34c571",
+        "bytes": 80385,
+        "native_download_verified": true
+      },
+      "other_rows": 0,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_In-PV_Basket",
+      "public_path": "maps/gsea_ruzicka_In-PV_Basket/index.html",
+      "published_html_sha256": "3097f5fea871019f58d110e69b7c0f64323991472e46fd3783c4688ec7366d4d",
+      "views": {
+        "fdr": {
+          "nodes": 40,
+          "edges": 474,
+          "focus": {
+            "focus": "term_16",
+            "neighbors": 31,
+            "geneLabels": 31,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 85,
+          "edges": 1089,
+          "focus": {
+            "focus": "term_49",
+            "neighbors": 46,
+            "geneLabels": 46,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "82fe3542c2e62e6521d30df27f49d53218f29ef9e058a734a58fe570cbc0fb96",
+        "bytes": 96016,
+        "native_download_verified": true
+      },
+      "other_rows": 13,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_In-PV_Chandelier",
+      "public_path": "maps/gsea_ruzicka_In-PV_Chandelier/index.html",
+      "published_html_sha256": "b2549747aa60f5fc6079df99b040a5a0d679e8596b89e508123b09c934144808",
+      "views": {
+        "fdr": {
+          "nodes": 22,
+          "edges": 112,
+          "focus": {
+            "focus": "term_4",
+            "neighbors": 15,
+            "geneLabels": 15,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 79,
+          "edges": 637,
+          "focus": {
+            "focus": "term_27",
+            "neighbors": 35,
+            "geneLabels": 35,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "0d222a5650115ce0e8740a556b243986670f5f580e2a610b09875005a149e18b",
+        "bytes": 87720,
+        "native_download_verified": true
+      },
+      "other_rows": 3,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ast",
+      "public_path": "maps/gsea_ruzicka_Ast/index.html",
+      "published_html_sha256": "57d730201fbc1b122d4425f905e3c40678dbd458fbb598ab91970751a263ac5e",
+      "views": {
+        "fdr": {
+          "nodes": 63,
+          "edges": 182,
+          "focus": {
+            "focus": "term_68",
+            "neighbors": 15,
+            "geneLabels": 15,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 71,
+          "edges": 243,
+          "focus": {
+            "focus": "term_30",
+            "neighbors": 20,
+            "geneLabels": 20,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "42f13a4cb42e3027df41c7be607382a971e64113cf409357382d89cabfb6ee9a",
+        "bytes": 84411,
+        "native_download_verified": true
+      },
+      "other_rows": 27,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_OPC",
+      "public_path": "maps/gsea_ruzicka_OPC/index.html",
+      "published_html_sha256": "471347780b595660653e04700fc5577480caebe11177c18dab90a75e6982ea90",
+      "views": {
+        "fdr": {
+          "nodes": 5,
+          "edges": 5,
+          "focus": {
+            "focus": "term_2",
+            "neighbors": 3,
+            "geneLabels": 3,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 68,
+          "edges": 421,
+          "focus": {
+            "focus": "term_45",
+            "neighbors": 28,
+            "geneLabels": 28,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "e77fe04ea8936cf7c61271d57a831cbd7ad1436eda73b9c25dbc91fcbd84cb07",
+        "bytes": 80746,
+        "native_download_verified": true
+      },
+      "other_rows": 2,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Oli",
+      "public_path": "maps/gsea_ruzicka_Oli/index.html",
+      "published_html_sha256": "95d40a5b770de9224cc0a8da1ac693e97cc1a67206530d737711f528559c9249",
+      "views": {
+        "fdr": {
+          "nodes": 38,
+          "edges": 404,
+          "focus": {
+            "focus": "term_1",
+            "neighbors": 31,
+            "geneLabels": 31,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        },
+        "context": {
+          "nodes": 82,
+          "edges": 697,
+          "focus": {
+            "focus": "term_63",
+            "neighbors": 41,
+            "geneLabels": 41,
+            "overlaps": 0,
+            "wrongGenes": 0,
+            "offSpoke": 0,
+            "rankingViolations": 0,
+            "autoFit": true
+          }
+        }
+      },
+      "errors": [],
+      "pdf": {
+        "sha256": "573d3efa94de1556bd3b9867ad049026b5912c42ddcd1eb15f70843846fa0009",
+        "bytes": 95235,
+        "native_download_verified": true
+      },
+      "other_rows": 7,
+      "status": "PASS"
+    }
+  ],
+  "scope": "Exact local publication candidates: both network-view counts, pathway focus and complete gene labels, rotated text overlap, lateral ordering, Auto-fit, third-view counts and one native PDF download per map."
+}
