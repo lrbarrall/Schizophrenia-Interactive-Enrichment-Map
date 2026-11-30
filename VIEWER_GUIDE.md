@@ -60,3 +60,7 @@ For biological interpretation of the corrected map results, see [convergent and 
 ## Hover label visibility
 
 Auto-fit reserves room for the 30% hover enlargement. A hover preview is scaled down only when required to show its complete name, then kept inside the visible map during collision handling, including manual zoom and panning. The camera, pathway positions and hover targets remain stationary during highlighting. Exact tested states are recorded in hover_label_bounds_checks.json in the public repository, or provenance/hover_label_bounds_checks.json in the research project.
+
+## Make your own map
+
+See the [short construction vignette](MAKE_YOUR_OWN_MAP.md) for required inputs, Python and R installation, a tested artificial example, ORA/GSEA differences and the additional files needed to reproduce the current gallery interface.
