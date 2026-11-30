@@ -52,5 +52,11 @@
     "status": "PASS",
     "date": "2026-11-29",
     "scope": "Browser checks on 29 November 2026 passed for all 11 public viewers: both network views, hover highlighting, pathway and module selection, text growth with Auto-fit retained, hidden module-title leaders, significant-pathway table counts and native PDF downloads. These checks cover the exercised states and do not establish biological validation or exhaustive usability testing."
+  },
+  "pathway_focus_revision": {
+    "layout": "Panel-shaped ellipse",
+    "genes": "Complete gene names wrapped and staggered on their own connections; joint rotated-bound collision planning; no detached gene blocks",
+    "auto_fit": "Preserved during label changes and panel resize; hover freezes pending camera fitting",
+    "verification": "browser_checks.json; 11 corrected public viewers and four dense exploratory views; current native PDF exports verified"
   }
 }
