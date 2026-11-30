@@ -1,0 +1,1364 @@
+{
+  "status": "PASS",
+  "revision": "2026-11-30 hover preview containment",
+  "browser": "158.0.8127.37",
+  "maps": 30,
+  "scope": "Real pointer hover over extreme-position and longest pathway labels in corrected/context overview, corrected module and pathway views; genes enabled; extra 800 text, narrow viewport and manual zoom checks in GWAS and SCHEMA. Full preview text retained without moving camera or node targets.",
+  "records": [
+    {
+      "dataset": "schizophrenia_core",
+      "published_html_sha256": "1fbf4d99acd91f7ab1d01851ccf7cdded3f69ecaef398f372bc111ac26f81247",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 3,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 3,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 3,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "large-text",
+          "hovered": 3,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "narrow-large-text",
+          "hovered": 3,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "manual-zoom",
+          "hovered": 3,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "ancestry2025_pops",
+      "published_html_sha256": "7b264ead37fa6ce452869d8efc7220013aa2c866e33049bf8a48b74a312b6e1c",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "schema_v2",
+      "published_html_sha256": "75fce11c83b0c0facdc31e85dc69c7214ee2399ca7f05347ba5db6d6cea033f5",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "large-text",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "narrow-large-text",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "manual-zoom",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "gsea_brainseq_dlpfc",
+      "published_html_sha256": "3305e99b5de8d9c47c13f80f125491586fbcb0554b0f7fb7312ae803db957a3f",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "gsea_brainseq_caudate",
+      "published_html_sha256": "3a5c0bceb813fea5f4dc2d98bd444d6efe49d50f697e64382750280c110d6bab",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "brainseq_caudate",
+      "published_html_sha256": "11fad0ec35c0d87c48b183b4795ebf0db5ac8bdb044cbbe264ebc5566b20ecfe",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "gsea_psychencode_bulk",
+      "published_html_sha256": "1f9d7c7297deb42a093b1dff772cacc71ba3b7a11c7917859baecbffde6236ae",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 3,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 3,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "ruzicka_Ex-L2_lower",
+      "published_html_sha256": "8f333685a51b37c4db2b35f1afbd7dc6f3a531c80ca57564f6e7783263704cd8",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L23",
+      "published_html_sha256": "47a309613f60796950ac23b61f97997f8993404b90a77389c07c15bad5fd1885",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "ruzicka_Ex-L23_higher",
+      "published_html_sha256": "5671dae20dd43c64c15db0c4f1273d9c639d1f23ff48c645ada374525ca2c9b0",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "ruzicka_Ex-L23_lower",
+      "published_html_sha256": "db9a74e64d34afecb9d8bb2a9f9f8fea8d8cba1889a424f576ba27a451071e65",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L3",
+      "published_html_sha256": "e4109bb8bc0583d3757f1145ebdffaa382e9e4f7c3ee89fce60bf3c2d3946652",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "ruzicka_Ex-L3_lower",
+      "published_html_sha256": "b11795251e843b44089c5abcb3dacc55e26b1cda1d3d84c637a4255e66746eb3",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": [],
+      "pathwayLabelFallbacks": 1
+    },
+    {
+      "dataset": "ruzicka_Ex-L45_LRRK1_higher",
+      "published_html_sha256": "dda34ce75b75daf02b732ebbc2cb073ac6e9ab37e12eee3e72feb086954db1d1",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 3,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "ruzicka_Ex-L45_LRRK1_lower",
+      "published_html_sha256": "f95b00b7ea4e112b39dc4559590cb250700fbe0177ecb68424e60fb2c6342e4a",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 3,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "ruzicka_Ex-L45_MET_higher",
+      "published_html_sha256": "ace55e6a3a5066e076b5031b78acde81e2f9b23d5c6bd3171e6bc99bab00b304",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L4_MYLK",
+      "published_html_sha256": "17785ea40b1e9391f1310da7fcfb7996ed8625e96f7a33110f3e29083535a417",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": [],
+      "pathwayLabelFallbacks": 1
+    },
+    {
+      "dataset": "ruzicka_Ex-L56_higher",
+      "published_html_sha256": "b1f28cd4754b743e0adae8dcfafbb4efe26717d6e45520f04ebc90185111a31c",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L56_CC_NTNG2",
+      "published_html_sha256": "878e2c6a02d312583e04212ea07a59c00b1b1424db8706b8c4c15536c275b525",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": [],
+      "pathwayLabelFallbacks": 3
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L5b_HTR2C",
+      "published_html_sha256": "f09064a93d09204e593dc47b11c1b59ceba38587c4c6bc18c6a03c476594fd5b",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L6_CC_SEMA3A",
+      "published_html_sha256": "87d2ec2e612acfcbfccbbbf9c87149288f55289c6b5e005d396ad620cde64d50",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 3,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "ruzicka_Ex-L6_CC_SEMA3A_lower",
+      "published_html_sha256": "57289732af5d8933dfe47155b598468caff838e67c6e10c566a4f706258bf65e",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L6b_SEMA3D",
+      "published_html_sha256": "b0b09919ea5db508c8d297b8c61ef484405a1a5b1f12befd321c62ad4491456c",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 3,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "ruzicka_Ex-L6b_SEMA3D_higher",
+      "published_html_sha256": "d1360906b697725d5f02ae48f4b79f76d9acd3430e3895c5ac82317113aef770",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "ruzicka_Ex-L6b_SEMA3D_lower",
+      "published_html_sha256": "07585bf8dcc3c7fecbc433b70afeba738910dce448ddcd9d4354ec9526df3468",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "gsea_ruzicka_In-PV_Basket",
+      "published_html_sha256": "acba61cd62bca47c32c0826cb882d1d96026e44bdb81fd9b1f536574a84a04b0",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "gsea_ruzicka_In-PV_Chandelier",
+      "published_html_sha256": "d14e53a6545ccc8f44b43595373a7b12dce378e4cb28cdda3fcf21c537a95bab",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "gsea_ruzicka_Ast",
+      "published_html_sha256": "5287c1ff20afee177e77aeef6d7e99379f7e7691f788414328e2f5931c96d18e",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "gsea_ruzicka_OPC",
+      "published_html_sha256": "2e022db4dadf1e95a09ce5989a24bfd67ff4205141fc976635acd46c45eaa732",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "gsea_ruzicka_Oli",
+      "published_html_sha256": "a36079cdf83e8c63b54204c76b683f7b16b069c79b8b51d703d531b396336032",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "native_pdf_checks": {
+    "status": "PASS",
+    "datasets": [
+      "schizophrenia_core",
+      "schema_v2"
+    ],
+    "scope": "Large-text module exports with Include last hover highlight; both rendered PDFs visually checked for complete pathway names"
+  }
+}

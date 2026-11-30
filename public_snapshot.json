@@ -1,6 +1,6 @@
 {
   "revision": "2026-11-30",
-  "map_sha256": "e091661d6bba394b95ccd8ab7e2546189d64de7269b3166d730706627f5301cd",
+  "map_sha256": "1fbf4d99acd91f7ab1d01851ccf7cdded3f69ecaef398f372bc111ac26f81247",
   "same_bytes_as_requested_map": false,
   "views": {
     "fdr": {
@@ -31,7 +31,7 @@
   "layout_revision": "Pathway names outside module hulls; complete gene lists remain anchored to their connections; small focused modules follow an ellipse matched to the panel",
   "text_collision_guard": "Module names and exterior pathway boxes avoid the reserved gene-label polygons. Small modules jointly allocate gene lists and expand when necessary. Dense gene/gene conflicts remain reported.",
   "auto_fit_revision": "Auto-fit stays selected during text-size changes; full view refits inside panel. Manual zoom remains available; camera/input-handler unit checks passed from 100\u2013800%.",
-  "hover_revision": "Direct pathway/neighbor/edge highlighting; stationary label hit targets and camera; preview anchored to measured rendered label. Handler simulation passed; browser checks passed on 2026-11-29.",
+  "hover_revision": "Auto-fit reserves 30% label enlargement; hover previews retain full names and are constrained to the visible SVG/panel intersection, including manual zoom, without camera or target movement. See hover_label_bounds_checks.json for tested states.",
   "module_focus_revision": "Exterior pathway-name boxes, complete connection-constrained genes, automatic interior clearance in small focused modules; see module_label_priority_checks.json for exact browser scope",
   "manual_zoom_revision": "Fixed fitted bounds during manual zoom; first + step enlarges rendered map and text by 25%; camera-handler tests passed",
   "text_size_policy": "Label text grows relative to fixed gaps; headings/icons grow more moderately; full-map fit remains priority; readout is displayed pixel size.",

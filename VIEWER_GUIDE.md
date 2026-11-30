@@ -55,3 +55,8 @@ The 30 November module-label check covers the largest corrected module in each p
 
 
 For biological interpretation of the corrected map results, see [convergent and divergent findings](BIOLOGICAL_FINDINGS.md). Layout checks and biological evidence are evaluated separately.
+
+
+## Hover label visibility
+
+Auto-fit reserves room for the 30% hover enlargement. A hover preview is scaled down only when required to show its complete name, then kept inside the visible map during collision handling, including manual zoom and panning. The camera, pathway positions and hover targets remain stationary during highlighting. Exact tested states are recorded in hover_label_bounds_checks.json in the public repository, or provenance/hover_label_bounds_checks.json in the research project.
