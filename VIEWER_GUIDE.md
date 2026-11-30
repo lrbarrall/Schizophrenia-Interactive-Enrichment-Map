@@ -37,3 +37,7 @@ Numerical tests, handler simulations and syntax checks are reported separately f
 ## Elliptical pathway focus
 
 Click a pathway to explore its connections in an ellipse that follows the viewing panel proportions. Gene labels wrap complete names along their own connections; the layout reserves space around the central pathway and outer labels. Labels no longer move into detached blocks outside the network. Auto-fit stays selected during label-size changes; the displayed pixel readout reflects the space available. Manual zoom enlarges the drawing. Resizing replans the ellipse, hover keeps the camera fixed, and PDF export uses the same layout. Analysis statistics and the three evidence views are unchanged.
+
+### Gene lists on lateral spokes
+
+Pathway focus assigns neighbours with the most shared genes to the most lateral spokes of the ellipse. Gene counts refer to the shared genes actually listed on each connection to the selected pathway. Ties use gene-list text length and a stable pathway identifier. Placement stays consistent when gene labels are toggled. This is a readability rule, not a measure of significance or biological distance.

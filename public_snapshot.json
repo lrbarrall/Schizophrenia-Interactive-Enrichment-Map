@@ -58,5 +58,10 @@
     "genes": "Complete gene names wrapped and staggered on their own connections; joint rotated-bound collision planning; no detached gene blocks",
     "auto_fit": "Preserved during label changes and panel resize; hover freezes pending camera fitting",
     "verification": "browser_checks.json; 11 corrected public viewers and four dense exploratory views; current native PDF exports verified"
+  },
+  "lateral_gene_placement": {
+    "rule": "Largest shared-gene lists on the most horizontal spokes; stable ties by gene-list text length and pathway identifier",
+    "latest_checks": "lateral_placement_checks.json",
+    "analysis_payloads": "Unchanged"
   }
 }
