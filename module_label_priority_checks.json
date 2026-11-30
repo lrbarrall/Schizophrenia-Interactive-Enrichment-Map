@@ -1,0 +1,4068 @@
+{
+  "status": "PASS",
+  "date": "2026-11-30",
+  "scope": "Largest corrected module in each public map; SCHEMA also 300/800 text, portrait, native PDF. Exterior pathway labels and complete connection-anchored genes. Dense gene/gene collisions are reported, not hidden.",
+  "records": [
+    {
+      "dataset": "schizophrenia_core",
+      "module": "1",
+      "normal": {
+        "pathways": 3,
+        "geneLabels": 3,
+        "genesOnConnections": true,
+        "geneConflicts": 0,
+        "placements": [
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 146.77273559570312
+          },
+          {
+            "id": "term_3",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 24
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "e091661d6bba394b95ccd8ab7e2546189d64de7269b3166d730706627f5301cd"
+    },
+    {
+      "dataset": "ancestry2025_pops",
+      "module": "1",
+      "normal": {
+        "pathways": 98,
+        "geneLabels": 735,
+        "genesOnConnections": true,
+        "geneConflicts": 222,
+        "placements": [
+          {
+            "id": "term_65",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 487.8515472412055
+          },
+          {
+            "id": "term_51",
+            "module": "1",
+            "clearance": 889.8562215169186
+          },
+          {
+            "id": "term_69",
+            "module": "1",
+            "clearance": 448.4343566894531
+          },
+          {
+            "id": "term_28",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_93",
+            "module": "1",
+            "clearance": 466.6171366373683
+          },
+          {
+            "id": "term_35",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_71",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_68",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_43",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_9",
+            "module": "1",
+            "clearance": 178.61718241373546
+          },
+          {
+            "id": "term_17",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_32",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_47",
+            "module": "1",
+            "clearance": 116.77030944824128
+          },
+          {
+            "id": "term_40",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_38",
+            "module": "1",
+            "clearance": 147.69374593098837
+          },
+          {
+            "id": "term_33",
+            "module": "1",
+            "clearance": 302.3109283447243
+          },
+          {
+            "id": "term_74",
+            "module": "1",
+            "clearance": 426.00467427571266
+          },
+          {
+            "id": "term_94",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_78",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_83",
+            "module": "1",
+            "clearance": 147.6937459309902
+          },
+          {
+            "id": "term_88",
+            "module": "1",
+            "clearance": 278.6606140136719
+          },
+          {
+            "id": "term_44",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_59",
+            "module": "1",
+            "clearance": 236.21717834472656
+          },
+          {
+            "id": "term_64",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_49",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_58",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_62",
+            "module": "1",
+            "clearance": 147.6937459309902
+          },
+          {
+            "id": "term_6",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_70",
+            "module": "1",
+            "clearance": 147.69374593098837
+          },
+          {
+            "id": "term_19",
+            "module": "1",
+            "clearance": 333.2343648274714
+          },
+          {
+            "id": "term_27",
+            "module": "1",
+            "clearance": 487.8515472412064
+          },
+          {
+            "id": "term_42",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_16",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_22",
+            "module": "1",
+            "clearance": 271.38749186197674
+          },
+          {
+            "id": "term_34",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_100",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_48",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_85",
+            "module": "1",
+            "clearance": 321.1040496826172
+          },
+          {
+            "id": "term_63",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_23",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_24",
+            "module": "1",
+            "clearance": 24.00000000000091
+          },
+          {
+            "id": "term_14",
+            "module": "1",
+            "clearance": 456.9281107584593
+          },
+          {
+            "id": "term_52",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_10",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_7",
+            "module": "1",
+            "clearance": 490.87779235839844
+          },
+          {
+            "id": "term_82",
+            "module": "1",
+            "clearance": 915.3121490478516
+          },
+          {
+            "id": "term_15",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_76",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_86",
+            "module": "1",
+            "clearance": 363.5474853515625
+          },
+          {
+            "id": "term_56",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_92",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_98",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_67",
+            "module": "1",
+            "clearance": 456.9281107584593
+          },
+          {
+            "id": "term_11",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_87",
+            "module": "1",
+            "clearance": 159.82405217488395
+          },
+          {
+            "id": "term_46",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_5",
+            "module": "1",
+            "clearance": 179.22748819986737
+          },
+          {
+            "id": "term_30",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_61",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_21",
+            "module": "1",
+            "clearance": 271.38749186197674
+          },
+          {
+            "id": "term_36",
+            "module": "1",
+            "clearance": 321.1040496826172
+          },
+          {
+            "id": "term_77",
+            "module": "1",
+            "clearance": 426.0046742757122
+          },
+          {
+            "id": "term_89",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_96",
+            "module": "1",
+            "clearance": 240.46405537922965
+          },
+          {
+            "id": "term_25",
+            "module": "1",
+            "clearance": 426.0046742757122
+          },
+          {
+            "id": "term_29",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_72",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_31",
+            "module": "1",
+            "clearance": 179.227488199871
+          },
+          {
+            "id": "term_97",
+            "module": "1",
+            "clearance": 333.2343648274755
+          },
+          {
+            "id": "term_73",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_12",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_66",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_84",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_55",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_57",
+            "module": "1",
+            "clearance": 54.92343648274755
+          },
+          {
+            "id": "term_75",
+            "module": "1",
+            "clearance": 178.61718241373774
+          },
+          {
+            "id": "term_39",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_54",
+            "module": "1",
+            "clearance": 240.464055379231
+          },
+          {
+            "id": "term_26",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 159.82405217488395
+          },
+          {
+            "id": "term_50",
+            "module": "1",
+            "clearance": 363.5474853515625
+          },
+          {
+            "id": "term_8",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_60",
+            "module": "1",
+            "clearance": 302.31092834472383
+          },
+          {
+            "id": "term_20",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_45",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_91",
+            "module": "1",
+            "clearance": 426.0046742757122
+          },
+          {
+            "id": "term_3",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_90",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_53",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_18",
+            "module": "1",
+            "clearance": 412.0687204996684
+          },
+          {
+            "id": "term_13",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_37",
+            "module": "1",
+            "clearance": 363.5474853515625
+          },
+          {
+            "id": "term_81",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_80",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_41",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_99",
+            "module": "1",
+            "clearance": 448.4343566894531
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "dce4c7ea8206cdca41a7facd96dc282ce0e7bd4bf4f6a609fe8b261b25d2cfeb"
+    },
+    {
+      "dataset": "schema_v2",
+      "module": "1",
+      "normal": {
+        "pathways": 4,
+        "geneLabels": 6,
+        "genesOnConnections": true,
+        "geneConflicts": 0,
+        "placements": [
+          {
+            "id": "term_5",
+            "module": "1",
+            "clearance": 147.20758056640625
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 24
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "text300": {
+        "pathways": 4,
+        "geneLabels": 6,
+        "genesOnConnections": true,
+        "geneConflicts": 0,
+        "placements": [
+          {
+            "id": "term_5",
+            "module": "1",
+            "clearance": 318.35584047540306
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 41.569219381653056
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 41.569219381653056
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 41.569219381653056
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "text800": {
+        "pathways": 4,
+        "geneLabels": 6,
+        "genesOnConnections": true,
+        "geneConflicts": 0,
+        "placements": [
+          {
+            "id": "term_5",
+            "module": "1",
+            "clearance": 558.3213785980752
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 313.10181479599214
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 405.2618286306274
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 313.10181479599214
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "portrait": {
+        "pathways": 4,
+        "geneLabels": 6,
+        "genesOnConnections": true,
+        "geneConflicts": 0,
+        "placements": [
+          {
+            "id": "term_5",
+            "module": "1",
+            "clearance": 313.5719889496379
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 313.57198894963767
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 405.73200278427316
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 313.57198894963744
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "published_html_sha256": "4da5bf8bacd3c0d6ded0d08bcf6df54e46504b3c4915d6c2e0ac4b2f41165d99"
+    },
+    {
+      "dataset": "gsea_brainseq_dlpfc",
+      "module": "2",
+      "normal": {
+        "pathways": 56,
+        "geneLabels": 196,
+        "genesOnConnections": true,
+        "geneConflicts": 142,
+        "placements": [
+          {
+            "id": "term_67",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_13",
+            "module": "2",
+            "clearance": 399.8529968261719
+          },
+          {
+            "id": "term_92",
+            "module": "2",
+            "clearance": 265.93157958984375
+          },
+          {
+            "id": "term_68",
+            "module": "2",
+            "clearance": 205.4486846923828
+          },
+          {
+            "id": "term_38",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_18",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_58",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_56",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_49",
+            "module": "2",
+            "clearance": 232.80722045898438
+          },
+          {
+            "id": "term_41",
+            "module": "2",
+            "clearance": 107.52288818359375
+          },
+          {
+            "id": "term_7",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_86",
+            "module": "2",
+            "clearance": 237.12579345703125
+          },
+          {
+            "id": "term_74",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_62",
+            "module": "2",
+            "clearance": 24.000000000000227
+          },
+          {
+            "id": "term_87",
+            "module": "2",
+            "clearance": 232.80722045898438
+          },
+          {
+            "id": "term_4",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_55",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_40",
+            "module": "2",
+            "clearance": 175.20723724365234
+          },
+          {
+            "id": "term_83",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_100",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_35",
+            "module": "2",
+            "clearance": 399.8529968261719
+          },
+          {
+            "id": "term_32",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_79",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_99",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_51",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_24",
+            "module": "2",
+            "clearance": 477.6217117309575
+          },
+          {
+            "id": "term_64",
+            "module": "2",
+            "clearance": 54.24144744873047
+          },
+          {
+            "id": "term_70",
+            "module": "2",
+            "clearance": 399.8529968261719
+          },
+          {
+            "id": "term_60",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_22",
+            "module": "2",
+            "clearance": 356.65592193603516
+          },
+          {
+            "id": "term_39",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_44",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_88",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_9",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_16",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_93",
+            "module": "2",
+            "clearance": 191.0457763671875
+          },
+          {
+            "id": "term_20",
+            "module": "2",
+            "clearance": 235.69013214111328
+          },
+          {
+            "id": "term_59",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_3",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_95",
+            "module": "2",
+            "clearance": 149.28433227539062
+          },
+          {
+            "id": "term_19",
+            "module": "2",
+            "clearance": 326.4144744873047
+          },
+          {
+            "id": "term_8",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_90",
+            "module": "2",
+            "clearance": 175.20723724365212
+          },
+          {
+            "id": "term_2",
+            "module": "2",
+            "clearance": 267.37879435221294
+          },
+          {
+            "id": "term_48",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_50",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_72",
+            "module": "2",
+            "clearance": 149.28433227539062
+          },
+          {
+            "id": "term_28",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_29",
+            "module": "2",
+            "clearance": 316.3301086425781
+          },
+          {
+            "id": "term_69",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_76",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_26",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_37",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_17",
+            "module": "2",
+            "clearance": 483.3758850097656
+          },
+          {
+            "id": "term_12",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_80",
+            "module": "2",
+            "clearance": 441.61444091796875
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "f52b679e94686cfe5a2237cc99af456bd1cf7f26ce251a30e689f85160e4eede"
+    },
+    {
+      "dataset": "gsea_brainseq_caudate",
+      "module": "2",
+      "normal": {
+        "pathways": 18,
+        "geneLabels": 54,
+        "genesOnConnections": true,
+        "geneConflicts": 46,
+        "placements": [
+          {
+            "id": "term_37",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_43",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_20",
+            "module": "2",
+            "clearance": 66.6030934651692
+          },
+          {
+            "id": "term_7",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_5",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_10",
+            "module": "2",
+            "clearance": 272.66477457682254
+          },
+          {
+            "id": "term_21",
+            "module": "2",
+            "clearance": 117.2492904663086
+          },
+          {
+            "id": "term_34",
+            "module": "2",
+            "clearance": 23.999999999999773
+          },
+          {
+            "id": "term_8",
+            "module": "2",
+            "clearance": 272.66477457682413
+          },
+          {
+            "id": "term_19",
+            "module": "2",
+            "clearance": 55.08309682210324
+          },
+          {
+            "id": "term_15",
+            "module": "2",
+            "clearance": 23.999999999999773
+          },
+          {
+            "id": "term_47",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_23",
+            "module": "2",
+            "clearance": 55.0830968221029
+          },
+          {
+            "id": "term_22",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_31",
+            "module": "2",
+            "clearance": 241.58167775472043
+          },
+          {
+            "id": "term_12",
+            "module": "2",
+            "clearance": 148.33238728841206
+          },
+          {
+            "id": "term_35",
+            "module": "2",
+            "clearance": 24
+          },
+          {
+            "id": "term_17",
+            "module": "2",
+            "clearance": 459.163355509442
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "6ec9de7d069adb95c337a5449bdab524d274c8d3d3f2fc1828e5c3ca3def4c28"
+    },
+    {
+      "dataset": "brainseq_caudate",
+      "module": "1",
+      "normal": {
+        "pathways": 13,
+        "geneLabels": 27,
+        "genesOnConnections": true,
+        "geneConflicts": 14,
+        "placements": [
+          {
+            "id": "term_26",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_27",
+            "module": "1",
+            "clearance": 177.10550689697266
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_31",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 54.62110137939453
+          },
+          {
+            "id": "term_19",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_16",
+            "module": "1",
+            "clearance": 54.62110137939453
+          },
+          {
+            "id": "term_21",
+            "module": "1",
+            "clearance": 391.4532165527344
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 23.999999999999773
+          },
+          {
+            "id": "term_12",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_22",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_3",
+            "module": "1",
+            "clearance": 54.62110137939453
+          },
+          {
+            "id": "term_18",
+            "module": "1",
+            "clearance": 24
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "9fda4139d4dc8b6ff234b5c5a52973f8056f5bab4775359f1e1c670b5be2288e"
+    },
+    {
+      "dataset": "gsea_psychencode_bulk",
+      "module": "3",
+      "normal": {
+        "pathways": 9,
+        "geneLabels": 23,
+        "genesOnConnections": true,
+        "geneConflicts": 3,
+        "placements": [
+          {
+            "id": "term_53",
+            "module": "3",
+            "clearance": 24.000000000000114
+          },
+          {
+            "id": "term_7",
+            "module": "3",
+            "clearance": 24
+          },
+          {
+            "id": "term_15",
+            "module": "3",
+            "clearance": 109.02519734700513
+          },
+          {
+            "id": "term_34",
+            "module": "3",
+            "clearance": 24
+          },
+          {
+            "id": "term_35",
+            "module": "3",
+            "clearance": 24.000000000000114
+          },
+          {
+            "id": "term_12",
+            "module": "3",
+            "clearance": 24
+          },
+          {
+            "id": "term_5",
+            "module": "3",
+            "clearance": 24
+          },
+          {
+            "id": "term_28",
+            "module": "3",
+            "clearance": 24.000000000000114
+          },
+          {
+            "id": "term_45",
+            "module": "3",
+            "clearance": 23.999999999999886
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "6310ad267550544165f5a755fb41afe6d1cbb80c1ff582171b60b30ff14e63c0"
+    },
+    {
+      "dataset": "ruzicka_Ex-L2_lower",
+      "module": "1",
+      "normal": {
+        "pathways": 9,
+        "geneLabels": 19,
+        "genesOnConnections": true,
+        "geneConflicts": 0,
+        "placements": [
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 23.999999999999886
+          },
+          {
+            "id": "term_7",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_6",
+            "module": "1",
+            "clearance": 116.9790725708009
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_8",
+            "module": "1",
+            "clearance": 24.000000000000114
+          },
+          {
+            "id": "term_5",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_9",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_10",
+            "module": "1",
+            "clearance": 24
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "828651e4c9ed0de4e6627620c54570f8878f25bf82c80985e3737ec1f8ad61c8"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L23",
+      "module": "1",
+      "normal": {
+        "pathways": 54,
+        "geneLabels": 304,
+        "genesOnConnections": true,
+        "geneConflicts": 747,
+        "placements": [
+          {
+            "id": "term_58",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_63",
+            "module": "1",
+            "clearance": 336.8914133707667
+          },
+          {
+            "id": "term_45",
+            "module": "1",
+            "clearance": 794.9963951110844
+          },
+          {
+            "id": "term_14",
+            "module": "1",
+            "clearance": 462.0479787190734
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 63.53827667236328
+          },
+          {
+            "id": "term_21",
+            "module": "1",
+            "clearance": 305.60227203369004
+          },
+          {
+            "id": "term_50",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_9",
+            "module": "1",
+            "clearance": 142.61483001708984
+          },
+          {
+            "id": "term_26",
+            "module": "1",
+            "clearance": 109.6182861328125
+          },
+          {
+            "id": "term_44",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_16",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_57",
+            "module": "1",
+            "clearance": 180.44570668538336
+          },
+          {
+            "id": "term_6",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_43",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_15",
+            "module": "1",
+            "clearance": 243.0239893595367
+          },
+          {
+            "id": "term_33",
+            "module": "1",
+            "clearance": 24.000000000000227
+          },
+          {
+            "id": "term_35",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_20",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_24",
+            "module": "1",
+            "clearance": 86.57828267415334
+          },
+          {
+            "id": "term_36",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_52",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_62",
+            "module": "1",
+            "clearance": 295.64573669433594
+          },
+          {
+            "id": "term_13",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_8",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_34",
+            "module": "1",
+            "clearance": 55.28914133707667
+          },
+          {
+            "id": "term_12",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_47",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_18",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_53",
+            "module": "1",
+            "clearance": 368.1805547078434
+          },
+          {
+            "id": "term_11",
+            "module": "1",
+            "clearance": 837.3737182617192
+          },
+          {
+            "id": "term_28",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_48",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_46",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_30",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_29",
+            "module": "1",
+            "clearance": 274.31313069661337
+          },
+          {
+            "id": "term_3",
+            "module": "1",
+            "clearance": 430.7588373819967
+          },
+          {
+            "id": "term_23",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_49",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_22",
+            "module": "1",
+            "clearance": 152.42742919921875
+          },
+          {
+            "id": "term_37",
+            "module": "1",
+            "clearance": 24.000000000000455
+          },
+          {
+            "id": "term_19",
+            "module": "1",
+            "clearance": 280.8548583984375
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_32",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_10",
+            "module": "1",
+            "clearance": 155.69828287760447
+          },
+          {
+            "id": "term_42",
+            "module": "1",
+            "clearance": 452.0914306640625
+          },
+          {
+            "id": "term_17",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_7",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_31",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_59",
+            "module": "1",
+            "clearance": 430.7588373819967
+          },
+          {
+            "id": "term_25",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_27",
+            "module": "1",
+            "clearance": 280.8548583984375
+          },
+          {
+            "id": "term_41",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_40",
+            "module": "1",
+            "clearance": 24
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "dad8dd8f30e2de8621217072d7e60fd19969c99fb83c615954fa929b48b173e3"
+    },
+    {
+      "dataset": "ruzicka_Ex-L23_higher",
+      "module": "1",
+      "normal": {
+        "pathways": 32,
+        "geneLabels": 151,
+        "genesOnConnections": true,
+        "geneConflicts": 33,
+        "placements": [
+          {
+            "id": "term_23",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_31",
+            "module": "1",
+            "clearance": 423.80894724527843
+          },
+          {
+            "id": "term_29",
+            "module": "1",
+            "clearance": 823.617894490556
+          },
+          {
+            "id": "term_11",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_3",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_24",
+            "module": "1",
+            "clearance": 158.64173762003475
+          },
+          {
+            "id": "term_19",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_12",
+            "module": "1",
+            "clearance": 292.9726765950513
+          },
+          {
+            "id": "term_8",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_25",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 239.28174082438204
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_33",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_7",
+            "module": "1",
+            "clearance": 423.808947245278
+          },
+          {
+            "id": "term_30",
+            "module": "1",
+            "clearance": 23.999999999999545
+          },
+          {
+            "id": "term_18",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_16",
+            "module": "1",
+            "clearance": 489.0198974609375
+          },
+          {
+            "id": "term_13",
+            "module": "1",
+            "clearance": 823.617894490556
+          },
+          {
+            "id": "term_22",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_20",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_14",
+            "module": "1",
+            "clearance": 423.808947245278
+          },
+          {
+            "id": "term_27",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_28",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_9",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_15",
+            "module": "1",
+            "clearance": 66.27453613281227
+          },
+          {
+            "id": "term_6",
+            "module": "1",
+            "clearance": 100.93813578287791
+          },
+          {
+            "id": "term_10",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_32",
+            "module": "1",
+            "clearance": 23.999999999999545
+          },
+          {
+            "id": "term_17",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_21",
+            "module": "1",
+            "clearance": 404.4708251953125
+          },
+          {
+            "id": "term_5",
+            "module": "1",
+            "clearance": 24
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "7c76182c5c08850bff8dbbae17e0eb02f1998b20466db811d69440d1e3ef6ffb"
+    },
+    {
+      "dataset": "ruzicka_Ex-L23_lower",
+      "module": "1",
+      "normal": {
+        "pathways": 5,
+        "geneLabels": 8,
+        "genesOnConnections": true,
+        "geneConflicts": 0,
+        "placements": [
+          {
+            "id": "term_3",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 116.33100891113281
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_5",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 24
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "d87e8e0a1ebbefa595b147226a4bfd44055d2c5c5fd25e49eb31d272c468fc81"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L3",
+      "module": "1",
+      "normal": {
+        "pathways": 7,
+        "geneLabels": 18,
+        "genesOnConnections": true,
+        "geneConflicts": 16,
+        "placements": [
+          {
+            "id": "term_5",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_7",
+            "module": "1",
+            "clearance": 116.87108612060553
+          },
+          {
+            "id": "term_10",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_13",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_12",
+            "module": "1",
+            "clearance": 24
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "b5b7ba975fd02f992419506856c45814de218d8751b191ccf9afd9862ea094e7"
+    },
+    {
+      "dataset": "ruzicka_Ex-L3_lower",
+      "module": "1",
+      "normal": {
+        "pathways": 20,
+        "geneLabels": 82,
+        "genesOnConnections": true,
+        "geneConflicts": 11,
+        "placements": [
+          {
+            "id": "term_3",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_9",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_12",
+            "module": "1",
+            "clearance": 24.000000000000227
+          },
+          {
+            "id": "term_6",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_14",
+            "module": "1",
+            "clearance": 43.332734425862554
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 24.000000000000227
+          },
+          {
+            "id": "term_13",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_8",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_10",
+            "module": "1",
+            "clearance": 23.999999999999773
+          },
+          {
+            "id": "term_20",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_16",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_19",
+            "module": "1",
+            "clearance": 66.3727366129558
+          },
+          {
+            "id": "term_21",
+            "module": "1",
+            "clearance": 23.999999999999773
+          },
+          {
+            "id": "term_17",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_7",
+            "module": "1",
+            "clearance": 239.9691441853837
+          },
+          {
+            "id": "term_15",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_11",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_5",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 24
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "d179b094112d500b9b97c1d79bfeddec4123a985019e3392ad2fdbdb4f2ccdac"
+    },
+    {
+      "dataset": "ruzicka_Ex-L45_LRRK1_higher",
+      "module": "1",
+      "normal": {
+        "pathways": 6,
+        "geneLabels": 12,
+        "genesOnConnections": true,
+        "geneConflicts": 0,
+        "placements": [
+          {
+            "id": "term_5",
+            "module": "1",
+            "clearance": 23.999999999999886
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 116.32867431640625
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_6",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_3",
+            "module": "1",
+            "clearance": 24
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "0681f9a12f4040ee16476fdf94313dd8ac52de86c413315ce67b202876e378e3"
+    },
+    {
+      "dataset": "ruzicka_Ex-L45_LRRK1_lower",
+      "module": "1",
+      "normal": {
+        "pathways": 6,
+        "geneLabels": 8,
+        "genesOnConnections": true,
+        "geneConflicts": 0,
+        "placements": [
+          {
+            "id": "term_6",
+            "module": "1",
+            "clearance": 23.999999999999886
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 139.2159881591797
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_5",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_3",
+            "module": "1",
+            "clearance": 24
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "85ae5d1543ee4fb6da78c755fe519249ea7bb93c7110c25b47abfc181444733d"
+    },
+    {
+      "dataset": "ruzicka_Ex-L45_MET_higher",
+      "module": "1",
+      "normal": {
+        "pathways": 15,
+        "geneLabels": 104,
+        "genesOnConnections": true,
+        "geneConflicts": 63,
+        "placements": [
+          {
+            "id": "term_15",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_13",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_6",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_12",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_10",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_5",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_14",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_3",
+            "module": "1",
+            "clearance": 23.999999999999886
+          },
+          {
+            "id": "term_11",
+            "module": "1",
+            "clearance": 101.67717997233092
+          },
+          {
+            "id": "term_7",
+            "module": "1",
+            "clearance": 116.81788635253929
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_8",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_9",
+            "module": "1",
+            "clearance": 24
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "c0822aa91c6d360e91d32a1b87f78c89646a33669442985d86b6a6ed248717f5"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L4_MYLK",
+      "module": "1",
+      "normal": {
+        "pathways": 19,
+        "geneLabels": 171,
+        "genesOnConnections": true,
+        "geneConflicts": 970,
+        "placements": [
+          {
+            "id": "term_16",
+            "module": "1",
+            "clearance": 361.837707519531
+          },
+          {
+            "id": "term_12",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_14",
+            "module": "1",
+            "clearance": 215.89713795979742
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 277.37828063964844
+          },
+          {
+            "id": "term_13",
+            "module": "1",
+            "clearance": 54.709714253743414
+          },
+          {
+            "id": "term_15",
+            "module": "1",
+            "clearance": 192.91885375976562
+          },
+          {
+            "id": "term_22",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_11",
+            "module": "1",
+            "clearance": 331.0971425374353
+          },
+          {
+            "id": "term_8",
+            "module": "1",
+            "clearance": 54.70971425374364
+          },
+          {
+            "id": "term_5",
+            "module": "1",
+            "clearance": 392.51657104492347
+          },
+          {
+            "id": "term_18",
+            "module": "1",
+            "clearance": 24.000000000000227
+          },
+          {
+            "id": "term_21",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 177.54857126871707
+          },
+          {
+            "id": "term_19",
+            "module": "1",
+            "clearance": 177.54857126871718
+          },
+          {
+            "id": "term_9",
+            "module": "1",
+            "clearance": 292.74860127766954
+          },
+          {
+            "id": "term_6",
+            "module": "1",
+            "clearance": 158.32799657185797
+          },
+          {
+            "id": "term_7",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_3",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_20",
+            "module": "1",
+            "clearance": 208.25828552246185
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "4a4d41f1ac14603992094d7960c288b85c82c7371e9953311cc38112c2847797"
+    },
+    {
+      "dataset": "ruzicka_Ex-L56_higher",
+      "module": "1",
+      "normal": {
+        "pathways": 18,
+        "geneLabels": 128,
+        "genesOnConnections": true,
+        "geneConflicts": 4,
+        "placements": [
+          {
+            "id": "term_12",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_6",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_13",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_8",
+            "module": "1",
+            "clearance": 208.12918090820358
+          },
+          {
+            "id": "term_10",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_5",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_3",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_11",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_18",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_7",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_9",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_15",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 23.999999999999773
+          },
+          {
+            "id": "term_16",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_14",
+            "module": "1",
+            "clearance": 446.0819854736326
+          },
+          {
+            "id": "term_17",
+            "module": "1",
+            "clearance": 24
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "af2e0ca8ccbf473f8b80f00765b6f7fcbf1c33b31581080cbacff2aa26fbe7ae"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L56_CC_NTNG2",
+      "module": "1",
+      "normal": {
+        "pathways": 44,
+        "geneLabels": 912,
+        "genesOnConnections": true,
+        "geneConflicts": 17472,
+        "placements": [
+          {
+            "id": "term_34",
+            "module": "1",
+            "clearance": 350.5005798339844
+          },
+          {
+            "id": "term_6",
+            "module": "1",
+            "clearance": 66.89675903320312
+          },
+          {
+            "id": "term_13",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 275.01409912109375
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_29",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_23",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_42",
+            "module": "1",
+            "clearance": 118.13028717041016
+          },
+          {
+            "id": "term_11",
+            "module": "1",
+            "clearance": 238.48379516601585
+          },
+          {
+            "id": "term_10",
+            "module": "1",
+            "clearance": 520.4189847310399
+          },
+          {
+            "id": "term_5",
+            "module": "1",
+            "clearance": 149.50704956054688
+          },
+          {
+            "id": "term_49",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_28",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_36",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_9",
+            "module": "1",
+            "clearance": 55.37676239013672
+          },
+          {
+            "id": "term_3",
+            "module": "1",
+            "clearance": 262.28111267090026
+          },
+          {
+            "id": "term_24",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_14",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_48",
+            "module": "1",
+            "clearance": 651.5352478027344
+          },
+          {
+            "id": "term_37",
+            "module": "1",
+            "clearance": 281.38055419921875
+          },
+          {
+            "id": "term_7",
+            "module": "1",
+            "clearance": 710.34814453125
+          },
+          {
+            "id": "term_12",
+            "module": "1",
+            "clearance": 1221.1687927246094
+          },
+          {
+            "id": "term_39",
+            "module": "1",
+            "clearance": 431.89791107177734
+          },
+          {
+            "id": "term_32",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_19",
+            "module": "1",
+            "clearance": 109.79351806640625
+          },
+          {
+            "id": "term_26",
+            "module": "1",
+            "clearance": 588.7817230224609
+          },
+          {
+            "id": "term_20",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_38",
+            "module": "1",
+            "clearance": 89.93676249186183
+          },
+          {
+            "id": "term_35",
+            "module": "1",
+            "clearance": 109.79351806640625
+          },
+          {
+            "id": "term_53",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_22",
+            "module": "1",
+            "clearance": 109.79351806640602
+          },
+          {
+            "id": "term_55",
+            "module": "1",
+            "clearance": 341.7081502278652
+          },
+          {
+            "id": "term_8",
+            "module": "1",
+            "clearance": 306.3908615112307
+          },
+          {
+            "id": "term_27",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_44",
+            "module": "1",
+            "clearance": 275.01409912109375
+          },
+          {
+            "id": "term_16",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_31",
+            "module": "1",
+            "clearance": 400.5211486816406
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 400.5211486816406
+          },
+          {
+            "id": "term_17",
+            "module": "1",
+            "clearance": 83.57027816772506
+          },
+          {
+            "id": "term_15",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_21",
+            "module": "1",
+            "clearance": 538.7611083984375
+          },
+          {
+            "id": "term_18",
+            "module": "1",
+            "clearance": 350.5005798339844
+          },
+          {
+            "id": "term_25",
+            "module": "1",
+            "clearance": 808.419059753418
+          },
+          {
+            "id": "term_40",
+            "module": "1",
+            "clearance": 1216.3169708251953
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "d88ca0394f14351cf6cf53ec905eca8bdc4fc22701344c4026d8d3eee8460212"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L5b_HTR2C",
+      "module": "1",
+      "normal": {
+        "pathways": 32,
+        "geneLabels": 431,
+        "genesOnConnections": true,
+        "geneConflicts": 5018,
+        "placements": [
+          {
+            "id": "term_8",
+            "module": "1",
+            "clearance": 532.6756896972656
+          },
+          {
+            "id": "term_21",
+            "module": "1",
+            "clearance": 278.3378448486328
+          },
+          {
+            "id": "term_13",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_6",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 178.34819539387945
+          },
+          {
+            "id": "term_25",
+            "module": "1",
+            "clearance": 240.08747355143146
+          },
+          {
+            "id": "term_22",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_23",
+            "module": "1",
+            "clearance": 24.000000000000227
+          },
+          {
+            "id": "term_10",
+            "module": "1",
+            "clearance": 193.55856323242188
+          },
+          {
+            "id": "term_7",
+            "module": "1",
+            "clearance": 275.5452690124512
+          },
+          {
+            "id": "term_30",
+            "module": "1",
+            "clearance": 401.3674621582031
+          },
+          {
+            "id": "term_20",
+            "module": "1",
+            "clearance": 401.3674621582031
+          },
+          {
+            "id": "term_5",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_18",
+            "module": "1",
+            "clearance": 209.21783447265534
+          },
+          {
+            "id": "term_32",
+            "module": "1",
+            "clearance": 425.30530802408657
+          },
+          {
+            "id": "term_24",
+            "module": "1",
+            "clearance": 394.4356689453107
+          },
+          {
+            "id": "term_34",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_26",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_17",
+            "module": "1",
+            "clearance": 178.34819539387945
+          },
+          {
+            "id": "term_39",
+            "module": "1",
+            "clearance": 240.08747355143123
+          },
+          {
+            "id": "term_27",
+            "module": "1",
+            "clearance": 332.6963907877589
+          },
+          {
+            "id": "term_16",
+            "module": "1",
+            "clearance": 23.999999999999773
+          },
+          {
+            "id": "term_19",
+            "module": "1",
+            "clearance": 239.6385498046875
+          },
+          {
+            "id": "term_12",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_33",
+            "module": "1",
+            "clearance": 116.6089172363279
+          },
+          {
+            "id": "term_11",
+            "module": "1",
+            "clearance": 363.11712646484375
+          },
+          {
+            "id": "term_9",
+            "module": "1",
+            "clearance": 575.0653305053713
+          },
+          {
+            "id": "term_15",
+            "module": "1",
+            "clearance": 209.21783447265534
+          },
+          {
+            "id": "term_28",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_14",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_40",
+            "module": "1",
+            "clearance": 456.17494710286246
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "d345a9bf1d42d76bb139253a5fcdbe5ca291e1f08f902644777f341216be77cc"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L6_CC_SEMA3A",
+      "module": "1",
+      "normal": {
+        "pathways": 5,
+        "geneLabels": 10,
+        "genesOnConnections": true,
+        "geneConflicts": 0,
+        "placements": [
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_5",
+            "module": "1",
+            "clearance": 154.36294555664062
+          },
+          {
+            "id": "term_6",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_3",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 24
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "74b8051e1e0d5d323221259790892f4068a79ca16242e11fd9ec4fd788ce9aa3"
+    },
+    {
+      "dataset": "ruzicka_Ex-L6_CC_SEMA3A_lower",
+      "module": "1",
+      "normal": {
+        "pathways": 11,
+        "geneLabels": 28,
+        "genesOnConnections": true,
+        "geneConflicts": 13,
+        "placements": [
+          {
+            "id": "term_7",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_9",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_3",
+            "module": "1",
+            "clearance": 115.33683776855457
+          },
+          {
+            "id": "term_11",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_12",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_6",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_8",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_13",
+            "module": "1",
+            "clearance": 24
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "ad059882e26c5f9485a36b91906d81add4bc9de83373e5bb1051f6a02025af38"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L6b_SEMA3D",
+      "module": "1",
+      "normal": {
+        "pathways": 4,
+        "geneLabels": 6,
+        "genesOnConnections": true,
+        "geneConflicts": 0,
+        "placements": [
+          {
+            "id": "term_6",
+            "module": "1",
+            "clearance": 108.59966532389319
+          },
+          {
+            "id": "term_3",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 24
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "f5557e603bd4a006777788dc7ec91ccfbe37dae5630c192056aa4a311bf32ed1"
+    },
+    {
+      "dataset": "ruzicka_Ex-L6b_SEMA3D_higher",
+      "module": "1",
+      "normal": {
+        "pathways": 46,
+        "geneLabels": 791,
+        "genesOnConnections": true,
+        "geneConflicts": 79,
+        "placements": [
+          {
+            "id": "term_7",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_8",
+            "module": "1",
+            "clearance": 193.37684122721294
+          },
+          {
+            "id": "term_6",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_5",
+            "module": "1",
+            "clearance": 363.0662943522152
+          },
+          {
+            "id": "term_45",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_31",
+            "module": "1",
+            "clearance": 235.72105153401617
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_44",
+            "module": "1",
+            "clearance": 85.64841715494822
+          },
+          {
+            "id": "term_32",
+            "module": "1",
+            "clearance": 24.000000000000227
+          },
+          {
+            "id": "term_43",
+            "module": "1",
+            "clearance": 208.9452514648449
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 363.0662943522152
+          },
+          {
+            "id": "term_33",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_13",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_28",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_10",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_3",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_24",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_9",
+            "module": "1",
+            "clearance": 363.0662943522152
+          },
+          {
+            "id": "term_39",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_27",
+            "module": "1",
+            "clearance": 486.36312866211165
+          },
+          {
+            "id": "term_42",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_40",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_38",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_23",
+            "module": "1",
+            "clearance": 362.75368245442587
+          },
+          {
+            "id": "term_46",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_37",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_25",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_18",
+            "module": "1",
+            "clearance": 54.82420857747411
+          },
+          {
+            "id": "term_16",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_22",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_12",
+            "module": "1",
+            "clearance": 24.000000000000455
+          },
+          {
+            "id": "term_19",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_29",
+            "module": "1",
+            "clearance": 178.12104288737055
+          },
+          {
+            "id": "term_15",
+            "module": "1",
+            "clearance": 320.40947214762264
+          },
+          {
+            "id": "term_34",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_36",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_17",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_11",
+            "module": "1",
+            "clearance": 147.29683430989644
+          },
+          {
+            "id": "term_26",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_21",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_20",
+            "module": "1",
+            "clearance": 347.1852722167969
+          },
+          {
+            "id": "term_41",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_35",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_30",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_14",
+            "module": "1",
+            "clearance": 454.91369628906295
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "4a3f9ed3ab60f1794dccc57f453ddcc55df52297f41d72a78b99b5712fc95982"
+    },
+    {
+      "dataset": "ruzicka_Ex-L6b_SEMA3D_lower",
+      "module": "1",
+      "normal": {
+        "pathways": 6,
+        "geneLabels": 9,
+        "genesOnConnections": true,
+        "geneConflicts": 0,
+        "placements": [
+          {
+            "id": "term_6",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 116.33742523193354
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_3",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_5",
+            "module": "1",
+            "clearance": 24
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "036a37c2d96fcdfc056c29e73f195836890dd90aa10d272d9f9bab80f7f70435"
+    },
+    {
+      "dataset": "gsea_ruzicka_In-PV_Basket",
+      "module": "1",
+      "normal": {
+        "pathways": 33,
+        "geneLabels": 466,
+        "genesOnConnections": true,
+        "geneConflicts": 5534,
+        "placements": [
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 293.90098826090707
+          },
+          {
+            "id": "term_36",
+            "module": "1",
+            "clearance": 62.55728403727244
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 489.50508626301917
+          },
+          {
+            "id": "term_15",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_16",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_6",
+            "module": "1",
+            "clearance": 147.19456990559956
+          },
+          {
+            "id": "term_12",
+            "module": "1",
+            "clearance": 147.19456990559866
+          },
+          {
+            "id": "term_33",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_26",
+            "module": "1",
+            "clearance": 147.19456990559866
+          },
+          {
+            "id": "term_10",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_9",
+            "module": "1",
+            "clearance": 216.78642018636083
+          },
+          {
+            "id": "term_25",
+            "module": "1",
+            "clearance": 54.79864247639989
+          },
+          {
+            "id": "term_23",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_28",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_22",
+            "module": "1",
+            "clearance": 485.97963714599837
+          },
+          {
+            "id": "term_24",
+            "module": "1",
+            "clearance": 85.59728495279978
+          },
+          {
+            "id": "term_19",
+            "module": "1",
+            "clearance": 485.97963714599837
+          },
+          {
+            "id": "term_51",
+            "module": "1",
+            "clearance": 489.50508626301917
+          },
+          {
+            "id": "term_3",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_7",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_30",
+            "module": "1",
+            "clearance": 293.1932169596362
+          },
+          {
+            "id": "term_20",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_40",
+            "module": "1",
+            "clearance": 150.95593261718705
+          },
+          {
+            "id": "term_44",
+            "module": "1",
+            "clearance": 239.59049733479924
+          },
+          {
+            "id": "term_21",
+            "module": "1",
+            "clearance": 331.98642476399664
+          },
+          {
+            "id": "term_8",
+            "module": "1",
+            "clearance": 108.6372884114578
+          },
+          {
+            "id": "term_11",
+            "module": "1",
+            "clearance": 301.187782287599
+          },
+          {
+            "id": "term_5",
+            "module": "1",
+            "clearance": 531.8237304687482
+          },
+          {
+            "id": "term_37",
+            "module": "1",
+            "clearance": 239.59049733479924
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 320.2305094401031
+          },
+          {
+            "id": "term_31",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_43",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_17",
+            "module": "1",
+            "clearance": 531.8237304687482
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "64576668cdab939b07114e66acc9d9035efdce1dedb8b58d76e1528ec529a435"
+    },
+    {
+      "dataset": "gsea_ruzicka_In-PV_Chandelier",
+      "module": "1",
+      "normal": {
+        "pathways": 19,
+        "geneLabels": 109,
+        "genesOnConnections": true,
+        "geneConflicts": 375,
+        "placements": [
+          {
+            "id": "term_25",
+            "module": "1",
+            "clearance": 208.67015075683594
+          },
+          {
+            "id": "term_18",
+            "module": "1",
+            "clearance": 23.999999999999773
+          },
+          {
+            "id": "term_15",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_10",
+            "module": "1",
+            "clearance": 270.22686767578125
+          },
+          {
+            "id": "term_6",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_19",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_23",
+            "module": "1",
+            "clearance": 331.7835845947268
+          },
+          {
+            "id": "term_16",
+            "module": "1",
+            "clearance": 320.0885213216152
+          },
+          {
+            "id": "term_14",
+            "module": "1",
+            "clearance": 362.5619430541992
+          },
+          {
+            "id": "term_24",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 24.000000000000227
+          },
+          {
+            "id": "term_3",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_22",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_7",
+            "module": "1",
+            "clearance": 301.0052261352538
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 24.000000000000227
+          },
+          {
+            "id": "term_9",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_20",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_21",
+            "module": "1",
+            "clearance": 177.89179229736328
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "9091893e5b14637988a7c5b42cfc556e313301c79f8335681ee50fcd2a7df24f"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ast",
+      "module": "1",
+      "normal": {
+        "pathways": 50,
+        "geneLabels": 167,
+        "genesOnConnections": true,
+        "geneConflicts": 166,
+        "placements": [
+          {
+            "id": "term_78",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_51",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_17",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_63",
+            "module": "1",
+            "clearance": 300.57012176513535
+          },
+          {
+            "id": "term_14",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_76",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_46",
+            "module": "1",
+            "clearance": 150.7500381469731
+          },
+          {
+            "id": "term_31",
+            "module": "1",
+            "clearance": 362.00010172526163
+          },
+          {
+            "id": "term_11",
+            "module": "1",
+            "clearance": 481.03013102213436
+          },
+          {
+            "id": "term_20",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_44",
+            "module": "1",
+            "clearance": 235.25006357828784
+          },
+          {
+            "id": "term_38",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_47",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_13",
+            "module": "1",
+            "clearance": 208.3800811767569
+          },
+          {
+            "id": "term_39",
+            "module": "1",
+            "clearance": 507.93017578125
+          },
+          {
+            "id": "term_66",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_43",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_8",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_21",
+            "module": "1",
+            "clearance": 454.2201894124328
+          },
+          {
+            "id": "term_81",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_7",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_64",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_65",
+            "module": "1",
+            "clearance": 362.0301488240543
+          },
+          {
+            "id": "term_68",
+            "module": "1",
+            "clearance": 700.0602976481096
+          },
+          {
+            "id": "term_18",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_75",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_33",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_12",
+            "module": "1",
+            "clearance": 208.3800811767569
+          },
+          {
+            "id": "term_53",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_69",
+            "module": "1",
+            "clearance": 185.31005859375
+          },
+          {
+            "id": "term_41",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_24",
+            "module": "1",
+            "clearance": 54.730013529459484
+          },
+          {
+            "id": "term_5",
+            "module": "1",
+            "clearance": 116.19004058837845
+          },
+          {
+            "id": "term_34",
+            "module": "1",
+            "clearance": 208.3800811767569
+          },
+          {
+            "id": "term_27",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_57",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_49",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_16",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_59",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_70",
+            "module": "1",
+            "clearance": 269.84010823567587
+          },
+          {
+            "id": "term_87",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_80",
+            "module": "1",
+            "clearance": 362.00010172526163
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_29",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_35",
+            "module": "1",
+            "clearance": 404.25011444091933
+          },
+          {
+            "id": "term_3",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_25",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_88",
+            "module": "1",
+            "clearance": 454.2201894124328
+          },
+          {
+            "id": "term_32",
+            "module": "1",
+            "clearance": 24
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "c54cc214236057597661d086b77e48f88068d05f0550890f5cc8ebcf4a513785"
+    },
+    {
+      "dataset": "gsea_ruzicka_OPC",
+      "module": "1",
+      "normal": {
+        "pathways": 5,
+        "geneLabels": 5,
+        "genesOnConnections": true,
+        "geneConflicts": 0,
+        "placements": [
+          {
+            "id": "term_3",
+            "module": "1",
+            "clearance": 55.015584309895985
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 66.53558349609375
+          },
+          {
+            "id": "term_5",
+            "module": "1",
+            "clearance": 43.495582580566406
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 23.999999999999886
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 24
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "d00854dde2080ee7e2efde77862f4e693bd3f7de56a73e2aaa5db69b1d9a5408"
+    },
+    {
+      "dataset": "gsea_ruzicka_Oli",
+      "module": "1",
+      "normal": {
+        "pathways": 38,
+        "geneLabels": 404,
+        "genesOnConnections": true,
+        "geneConflicts": 3214,
+        "placements": [
+          {
+            "id": "term_9",
+            "module": "1",
+            "clearance": 388.1922912597656
+          },
+          {
+            "id": "term_8",
+            "module": "1",
+            "clearance": 327.4935760498047
+          },
+          {
+            "id": "term_27",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_5",
+            "module": "1",
+            "clearance": 191.4774373372402
+          },
+          {
+            "id": "term_15",
+            "module": "1",
+            "clearance": 233.34679667155024
+          },
+          {
+            "id": "term_21",
+            "module": "1",
+            "clearance": 24.000000000000455
+          },
+          {
+            "id": "term_20",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_16",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_17",
+            "module": "1",
+            "clearance": 65.86935933430982
+          },
+          {
+            "id": "term_26",
+            "module": "1",
+            "clearance": 357.84293365478516
+          },
+          {
+            "id": "term_31",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_19",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_22",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_13",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_10",
+            "module": "1",
+            "clearance": 317.08551534017033
+          },
+          {
+            "id": "term_12",
+            "module": "1",
+            "clearance": 23.999999999999545
+          },
+          {
+            "id": "term_36",
+            "module": "1",
+            "clearance": 479.24036407470703
+          },
+          {
+            "id": "term_23",
+            "module": "1",
+            "clearance": 327.4935760498047
+          },
+          {
+            "id": "term_25",
+            "module": "1",
+            "clearance": 771.4510904947938
+          },
+          {
+            "id": "term_24",
+            "module": "1",
+            "clearance": 327.4935760498047
+          },
+          {
+            "id": "term_18",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_38",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_2",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_41",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_1",
+            "module": "1",
+            "clearance": 136.97612762451263
+          },
+          {
+            "id": "term_43",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_42",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_34",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_14",
+            "module": "1",
+            "clearance": 175.74678802490234
+          },
+          {
+            "id": "term_4",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_3",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_44",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_6",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_28",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_39",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_7",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_29",
+            "module": "1",
+            "clearance": 24
+          },
+          {
+            "id": "term_40",
+            "module": "1",
+            "clearance": 327.4935760498047
+          }
+        ],
+        "pathwayGeneOverlaps": 0,
+        "offConnection": 0,
+        "wrongGenes": 0,
+        "autoFit": true
+      },
+      "errors": [],
+      "published_html_sha256": "c981b62aa850526b4f819fea570b1c9f7b9f82be1d37b3661424363aee1c996e"
+    }
+  ]
+}

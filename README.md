@@ -91,3 +91,6 @@ public_maps.json records each published path, full and displayed counts, source 
 Pathway focus now uses an ellipse matched to the panel. Complete gene labels remain along their connections; rotated text bounds are planned jointly with pathway labels and markers. Resizing, Auto-fit, stable hover and native PDF export are checked in browser_checks.json.
 
 Pathways with larger shared-gene lists now occupy the left and right sides of pathway focus. Shorter lists occupy more vertical spokes. Layout checks are recorded in lateral_placement_checks.json; statistical results are unchanged.
+
+
+**30 November 2026 label update:** Module-view pathway names are repelled beyond their module hulls, with leaders back to their markers. Complete gene lists stay on their connections. Small focused modules expand when gene lists need clearance. See [module-label checks](module_label_priority_checks.json) for the tested views and remaining dense gene-label conflicts.

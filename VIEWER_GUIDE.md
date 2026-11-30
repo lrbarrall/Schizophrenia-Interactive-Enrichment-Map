@@ -45,3 +45,10 @@ Pathway focus assigns neighbours with the most shared genes to the most lateral 
 ## Public inclusion threshold
 
 The public gallery includes every active ORA and GSEA panel with at least five pathways at within-analysis BH FDR < 0.05 in its full results. Selection precedes the display cap and module filtering. There are 30 public panels: 15 ORA and 15 GSEA. The 56 active panels below this cutoff, the full manuscript, raw inputs and archived sensitivity panels remain private. The original schizophrenia URL is preserved. ORA and GSEA, including directional expression panels, qualify separately. A map can qualify with five full corrected pathways while displaying fewer than five module terms.
+
+
+## Exterior pathway labels in module views
+
+Pathway-name boxes are repelled beyond their own module hull, with leaders back to their pathway markers. Complete shared-gene lists take placement priority and stay on their own connections. The planner tries several positions along each connection and jointly resolves crossings in small modules. Small focused modules use an ellipse matched to the viewing panel. Auto-fit and current-view PDF export include the exterior labels. Dense modules can still have collisions between gene lists; selecting a pathway reduces the visible connections. Analysis membership and statistics are unchanged.
+
+The 30 November module-label check covers the largest corrected module in each public viewer, with additional SCHEMA text-size, portrait and PDF checks. See `module_label_priority_checks.json` in the public repository or `provenance/module_label_priority_checks.json` in the research project for exact scope and remaining dense gene-label conflicts.
