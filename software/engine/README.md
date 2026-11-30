@@ -2,7 +2,7 @@
 
 MIT-licensed Python/R engine for constructing interactive enrichment maps from your own gene lists, eligible backgrounds and pathway membership files. The Python, R, JavaScript, CSS and bundled viewer assets here are byte-for-byte copies of the package files inside the accompanying archived wheel. The packaging configuration and this README were added for public source installation; rebuilt wheel metadata and archive hashes can differ from the archived wheel.
 
-Follow [Make your own map](../../MAKE_YOUR_OWN_MAP.md) for complete input formats, R setup and a verified artificial example. No account or private repository access is required. R and its packages must be installed separately.
+Follow [Make your own map](../../docs/MAKE_YOUR_OWN_MAP.md) for complete input formats, R setup and a verified artificial example. No account or private repository access is required. R and its packages must be installed separately.
 
 From the public repository root, install the archived wheel:
 

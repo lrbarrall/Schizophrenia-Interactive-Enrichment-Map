@@ -1,0 +1,23 @@
+# Current version and verification
+
+The public atlas snapshot is dated **30 November 2026** and contains 30 qualified maps. Its catalog, complete map-file hashes and counts are in [public_maps.json](../public_maps.json). The [snapshot manifest](../provenance/public_snapshot.json) records current scope. Existing map URLs remain unchanged.
+
+## Files retained for the current atlas
+
+| Record | Scope |
+| --- | --- |
+| [Publication policy](../provenance/publication_policy.json) | At least five full-analysis BH-FDR-supported pathways, evaluated separately for ORA/GSEA panels. |
+| [30-map release checks](../provenance/public_release_checks.json) | Both network counts, pathway focus, complete gene lists, lateral ordering, text bounds, Auto-fit, third-view counts and native PDF export. |
+| [Module-label checks](../provenance/module_label_priority_checks.json) | Largest corrected module in each map; additional SCHEMA text-size, portrait and PDF states. |
+| [Hover-label checks](../provenance/hover_label_bounds_checks.json) | Real-pointer hover in overview, module and pathway views, with additional dense-text, narrow-panel and manual-zoom states. |
+| [Biological findings evidence](../provenance/biological_findings_evidence.json) | Corrected public-map terms supporting the descriptive findings guide. |
+
+These records describe the tested states, not exhaustive usability or biological validation. Dense gene/gene collisions remain possible; pathway focus reduces visible connections. Earlier 11-map browser reports and superseded layout reports have been removed from the current tree; repository history retains prior revisions.
+
+## Public map-building software
+
+The installable engine is **0.3.1a11**, with [editable source](../software/engine/), [wheel/package hashes](../software/source_manifest.json) and [release checks](../software/release_checks.json). The archived wheel, extracted package source and source-built wheel have identical package files. Fresh Python environments produced the expected artificial ORA results and offline viewers. The R environment matched the pinned dependency versions; fresh CRAN dependency downloads were not repeated.
+
+The atlas uses later study-specific viewer adaptations. The public engine creates its own complete interactive viewer; its interface is not identical to every detail of the current atlas. Use [the vignette](MAKE_YOUR_OWN_MAP.md) to build with your own data. Record the engine version and repository commit separately from the atlas snapshot date.
+
+The [repository-organization check](../provenance/repository_checks.json) validates local documentation links, citation metadata, the 30-row inventory, gallery navigation and unchanged map bytes after this cleanup.

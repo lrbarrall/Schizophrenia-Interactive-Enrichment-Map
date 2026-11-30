@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "date": "2026-11-30",
+  "scope": "Public repository organization, citation metadata and gallery navigation; no new map-layout behavior introduced.",
+  "atlas_maps_byte_identical_to_pre_cleanup": 30,
+  "map_inventory_rows": 30,
+  "local_markdown_links_checked": 50,
+  "citation_schema": "CFF 1.2.0 official schema: PASS",
+  "superseded_reports_removed": [
+    "browser_checks.json",
+    "browser_checks_previous.json",
+    "lateral_placement_checks.json"
+  ],
+  "preserved": [
+    "All 30 standalone map HTML files and URLs",
+    "Engine wheel and editable package source",
+    "Artificial starter inputs and pinned R dependency setup",
+    "Full study attribution and biological findings illustration"
+  ],
+  "browser": {
+    "gallery_map_buttons": 30,
+    "viewer_vignette_citation_navigation": "PASS",
+    "original_map_opened": true,
+    "javascript_errors": []
+  }
+}

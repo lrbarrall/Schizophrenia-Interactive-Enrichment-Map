@@ -1,0 +1,37 @@
+{
+  "revision": "2026-11-30",
+  "atlas": "Schizophrenia Genomics Interactive Enrichment Map Atlas",
+  "published_maps": 30,
+  "analysis_panels": {
+    "ORA": 15,
+    "GSEA": 15
+  },
+  "catalog": "public_maps.json",
+  "gallery": "gallery.html",
+  "original_root_url_preserved": true,
+  "root_map_sha256": "1fbf4d99acd91f7ab1d01851ccf7cdded3f69ecaef398f372bc111ac26f81247",
+  "analysis_statistics_unchanged": true,
+  "network_display_limit": 100,
+  "publication_policy": "provenance/publication_policy.json",
+  "evidence_views": [
+    "FDR-supported modules",
+    "Exploratory modules",
+    "Other significant pathways"
+  ],
+  "documentation": "docs/ATLAS.md",
+  "construction_vignette": "docs/MAKE_YOUR_OWN_MAP.md",
+  "citation": "CITATION.cff",
+  "engine": {
+    "version": "0.3.1a11",
+    "wheel": "software/build_interactive_enrichment_map-0.3.1a11-py3-none-any.whl",
+    "source": "software/engine/",
+    "checks": "software/release_checks.json",
+    "interface_scope": "Archived engine viewer; atlas contains subsequent study-specific display adaptations"
+  },
+  "current_atlas_checks": [
+    "provenance/public_release_checks.json",
+    "provenance/module_label_priority_checks.json",
+    "provenance/hover_label_bounds_checks.json"
+  ],
+  "biological_evidence": "provenance/biological_findings_evidence.json"
+}

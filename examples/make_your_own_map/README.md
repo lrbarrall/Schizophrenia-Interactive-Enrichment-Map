@@ -1,6 +1,6 @@
 # Artificial starter inputs
 
-Follow [Make your own map](../../MAKE_YOUR_OWN_MAP.md). Run its commands from the repository root.
+Follow [Make your own map](../../docs/MAKE_YOUR_OWN_MAP.md). Run its commands from the repository root.
 
 These original, MIT-licensed software examples contain artificial G001–G300 identifiers, 18 selected genes, nine overlapping process terms and three zero-hit controls. They are not study observations or biological pathway catalogues. Each process has ten eligible members and four selected hits; the nine terms form three triangles. The inputs originate from the build_interactive_enrichment_map software synthetic example.
 

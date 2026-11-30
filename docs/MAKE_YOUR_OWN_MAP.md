@@ -1,10 +1,10 @@
 # Make your own interactive enrichment map
 
-This vignette builds a small gene-list **over-representation analysis (ORA)** map, then explains how it relates to the [schizophrenia viewer](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/index.html). Start with the [artificial example files](examples/make_your_own_map/), then substitute your own genes and versioned pathway annotations.
+This vignette builds a small gene-list **over-representation analysis (ORA)** map, then explains how it relates to the [schizophrenia viewer](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/index.html). Start with the [artificial example files](../examples/make_your_own_map/), then substitute your own genes and versioned pathway annotations.
 
 ## 1. Obtain the build software
 
-The open-source analysis engine is **build_interactive_enrichment_map 0.3.1a11**, a Python package that calls R. The [installable wheel](software/build_interactive_enrichment_map-0.3.1a11-py3-none-any.whl), [editable source](software/engine/) and license are included in this public repository. No login, private access or author-provided file is required. It is not an R package installed with `install.packages()`.
+The open-source analysis engine is **build_interactive_enrichment_map 0.3.1a11**, a Python package that calls R. The [installable wheel](../software/build_interactive_enrichment_map-0.3.1a11-py3-none-any.whl), [editable source](../software/engine/) and license are included in this public repository. No login, private access or author-provided file is required. It is not an R package installed with `install.packages()`.
 
 Install Python 3.9 or later and R, with `Rscript` on your PATH. The study used R 4.6.1. Download/extract this public repository, open a terminal in its root folder, and run:
 
@@ -17,7 +17,7 @@ python -m pip install software/build_interactive_enrichment_map-0.3.1a11-py3-non
 Rscript --vanilla examples/make_your_own_map/install_dependencies.R examples/make_your_own_map/dependencies.dcf .Rlib-map
 ```
 
-To modify the engine, install from source instead with `python -m pip install -e software/engine`. [Checksums and source provenance](software/source_manifest.json) accompany the wheel. The R installer restores the study versions of `data.table` (1.18.4), `igraph` (2.3.3), `jsonlite` (2.0.0), and their listed dependencies. It does not install R itself. Alternatively, for a new analysis using current packages, run `install.packages(c("data.table", "igraph", "jsonlite"))` in R and record `sessionInfo()`; this does not reproduce the pinned study environment. See the [official igraph documentation](https://cran.r-project.org/web/packages/igraph/index.html).
+To modify the engine, install from source instead with `python -m pip install -e software/engine`. [Checksums and source provenance](../software/source_manifest.json) accompany the wheel. The R installer restores the study versions of `data.table` (1.18.4), `igraph` (2.3.3), `jsonlite` (2.0.0), and their listed dependencies. It does not install R itself. Alternatively, for a new analysis using current packages, run `install.packages(c("data.table", "igraph", "jsonlite"))` in R and record `sessionInfo()`; this does not reproduce the pinned study environment. See the [official igraph documentation](https://cran.r-project.org/web/packages/igraph/index.html).
 
 ## 2. Prepare four input files
 
@@ -57,24 +57,13 @@ The backslashes continue a command in macOS/Linux shells; in PowerShell put the 
 
 The supplied settings test pathways with 10–500 background genes, use pathway BH FDR < 0.05, and select exploratory terms at nominal P < 0.01 with at least three query hits. Edges require at least two shared query genes and hit-set Jaccard ≥ 0.15. Minimum module size is three; within-source redundancy Jaccard is 0.5; source caps are disabled. Repeated clustering uses 500 runs, seed 149 and consensus cutoff 0.8. These are study choices, not universal biological thresholds. ORA uses a one-sided hypergeometric test and pooled BH over all size-eligible pathways, including zero-hit terms.
 
-Check `tables/all_terms.tsv`: the artificial example should contain twelve tests, nine with P ≈ 0.001540236 and q ≈ 0.002053648. Its evidence graphs contain nine links and three three-term groups. Then replace the three data files with your own and choose a fresh output directory. The [recorded example check](examples/make_your_own_map/verification.json) includes input hashes, exact expected values and an offline browser smoke check; it used an existing R library matching the pins, rather than testing a fresh CRAN install.
+Check `tables/all_terms.tsv`: the artificial example should contain twelve tests, nine with P ≈ 0.001540236 and q ≈ 0.002053648. Its evidence graphs contain nine links and three three-term groups. Then replace the three data files with your own and choose a fresh output directory. The [recorded example check](../examples/make_your_own_map/verification.json) includes input hashes, exact expected values and an offline browser smoke check; it used an existing R library matching the pins, rather than testing a fresh CRAN install.
 
 Keep `inputs/`, `tables/`, `provenance.json`, `analysis.log`, `community.log` and `timings.json` with the viewer. `map_data.json` stores the network; `map.svg` and `context.svg` provide static views. The HTML offers interactive focus, hover and current-view PDF export without an R server.
 
-## Optional: reproduce the study gallery’s custom layout
+## The engine and the current atlas
 
-The steps above complete an interactive map with your own data, using only public software. The gallery adds study-specific rendering to the engine output. The wheel alone produces the engine viewer. Exact current-gallery reconstruction also needs these files from the private research project:
-
-| Stage | Study files |
-| --- | --- |
-| ORA generation | `scripts/build_genetic_maps.py`, `build_expression_maps.py`, `build_ruzicka_directional_maps.py`, `build_caudate_map.py`, `build_pops_map.py`; per-analysis query, background and configuration |
-| Display selection | `scripts/apply_display_limit.py`, `display_graph.py`, `module_evidence_views.py` and its JavaScript |
-| Layout and interactions | `scripts/module_overview_layout.py`, `module_palette.py`, `gene_label_spacing.py`, `text_size_800.py`, `readable_text_zoom.py` and their local Python/JavaScript dependencies, including the collision, ellipse, Auto-fit and hover helpers |
-| Publication | `scripts/prepare_public_gallery.py`, `catalog.json`, `sensitivity_catalog.json` and the generated `display_maps/` |
-
-Use the complete project checkout rather than copying individual helpers: imports and adjacent JavaScript assets are required. Its [atlas reproduction guide](https://github.com/lrbarrall/SOBP-Schizophrenia-Pathway-Comparison/blob/main/docs/reproduce_atlas.md) records the build order. For the existing study atlas, `python scripts/apply_display_limit.py` applies ORA display revisions; `python scripts/prepare_public_gallery.py` prepares the public gallery. These are atlas commands, not commands that automatically discover an arbitrary new `my_map` folder. A new analysis must first be registered in the project catalog and connected to its full analysis output.
-
-Current gallery rules retain at most 100 pathways per network after full testing/correction, show qualifying modules only, and list corrected outsiders under **Other significant pathways**. Exploratory outsiders are omitted. Elliptical focus, lateral placement of larger gene lists, exterior pathway labels, hover bounds and persistent Auto-fit are display features; they do not recalculate enrichment. The [viewer guide](VIEWER_GUIDE.md) describes their operation and limits.
+The steps above produce a complete interactive map using the public engine. Version 0.3.1a11 is the archived analysis engine; the dated atlas snapshot adds subsequent study-specific rendering refinements. These include module-only displays capped at 100 terms, a separate corrected-outsider table, elliptical focus and newer label/hover handling. Installing the engine alone does not add every atlas refinement. See the [viewer guide](VIEWER_GUIDE.md) and [current version and verification notes](VERIFICATION.md) for the distinction.
 
 ## Optional: ranked GSEA instead of a selected gene list
 
@@ -91,3 +80,7 @@ For the exact study version, use `scripts/install_gsea_dependencies.R` (fgsea 1.
 ## Share your map
 
 Share the generated HTML, or host `index.html` with GitHub Pages for a public interactive link. Opening HTML in GitHub's file browser displays source; Pages serves the viewer. Retain the input versions, configuration, software versions, full test table and checksums for reproducibility. Attribute the studies and annotation providers used. Shared-gene links represent membership overlap; they do not establish physical interactions, direction or independent genetic effects.
+
+## Cite the tool
+
+If you use this software, cite Barrall and Walss-Bass (2026), **build_interactive_enrichment_map**, version **0.3.1a11**, and this public repository. See [citation text and BibTeX](CITING.md). Record the version, configuration and repository commit used; also cite your study data, annotation providers and analysis packages.

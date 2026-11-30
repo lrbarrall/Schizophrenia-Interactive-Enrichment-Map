@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata. For atlas and source-study attribution, see docs/CITING.md."
+type: software
+title: "build_interactive_enrichment_map"
+version: "0.3.1a11"
+date-released: "2026-11-30"
+authors:
+  - family-names: "Barrall"
+    given-names: "Lorna"
+  - family-names: "Walss-Bass"
+    given-names: "Consuelo"
+url: "https://github.com/lrbarrall/Schizophrenia-Interactive-Enrichment-Map"
+repository-code: "https://github.com/lrbarrall/Schizophrenia-Interactive-Enrichment-Map"
+license: MIT
+keywords:
+  - enrichment analysis
+  - interactive visualization
+  - pathway analysis
+  - schizophrenia
