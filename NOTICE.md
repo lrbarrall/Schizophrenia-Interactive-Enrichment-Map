@@ -4,13 +4,20 @@ Original viewer adaptations and documentation: copyright 2026 GWAS Pathway Map c
 
 These 30 viewers present fixed sets of derived enrichment results. The repository does not distribute the full pathway catalogs, GWAS summary-statistics files, individual-level data or the private project history. Study results and annotation resources retain their original rights and attribution requirements.
 
-- Schizophrenia GWAS: Trubetskoy et al., Nature (2022), https://doi.org/10.1038/s41586-022-04434-5.
-- SCHEMA rare coding variants: Singh et al., Nature (2022), https://doi.org/10.1038/s41586-022-04556-w; SCHEMA v2 source release: https://schema.broadinstitute.org/downloads.
-- BrainSeq Phase II DLPFC: https://doi.org/10.1016/j.neuron.2019.05.013.
-- Ruzicka cell-type results: https://doi.org/10.1126/science.adg5136.
-- PsychENCODE bulk: https://doi.org/10.1126/science.aat8127.
-- Caudate expression: https://doi.org/10.1038/s41593-022-01182-7.
-- PoPS prioritization: https://doi.org/10.1038/s41562-024-02091-4.
+- **Trubetskoy et al. (2022).** [Mapping genomic loci implicates genes and synaptic biology in schizophrenia](https://doi.org/10.1038/s41586-022-04434-5). *Nature*. Map label: **Schizophrenia GWAS-prioritized genes**; map identifiers: `schizophrenia_core`.
+
+- **Singh et al. (2022).** [Rare coding variants in ten genes confer substantial risk for schizophrenia](https://doi.org/10.1038/s41586-022-04556-w). *Nature*. Map label: **SCHEMA v2**; map identifiers: `schema_v2`. SCHEMA means Schizophrenia Exome Meta-Analysis. The v2 map uses the separately recorded downloaded release; the paper citation and release provenance are distinct. [SCHEMA release downloads](https://schema.broadinstitute.org/downloads).
+
+- **Dang et al. (2025).** [Gene-level analysis reveals the genetic aetiology and therapeutic targets of schizophrenia](https://doi.org/10.1038/s41562-024-02091-4). *Nature Human Behaviour*. Map label: **Ancestry 2025 PoPS-selected genes**; map identifiers: `ancestry2025_pops`. PoPS means polygenic priority score. The map uses the published PoPS gene selection.
+
+- **Collado-Torres et al. (2019).** [Regional Heterogeneity in Gene Expression, Regulation, and Coherence in the Frontal Cortex and Hippocampus across Development and Schizophrenia](https://doi.org/10.1016/j.neuron.2019.05.013). *Neuron*. Map label: **BrainSeq DLPFC**; map identifiers: `gsea_brainseq_dlpfc`. BrainSeq Phase II; DLPFC means dorsolateral prefrontal cortex.
+
+- **Gandal et al. (2018).** [Transcriptome-wide isoform-level dysregulation in ASD, schizophrenia, and bipolar disorder](https://doi.org/10.1126/science.aat8127). *Science*. Map label: **PsychENCODE bulk**; map identifiers: `gsea_psychencode_bulk`. ASD in the publication title means autism spectrum disorder; the map uses the schizophrenia bulk-expression comparison.
+
+- **Ruzicka et al. (2024).** [Single-cell multi-cohort dissection of the schizophrenia transcriptome](https://doi.org/10.1126/science.adg5136). *Science*. Map label: **Ruzicka cell-type maps**; map identifiers: `ruzicka_*` (ORA), `gsea_ruzicka_*` (GSEA). Identifiers beginning with ruzicka_ denote directional ORA panels; gsea_ruzicka_ denotes ranked GSEA panels. Cell labels retain the source annotations; Ast = astrocytes, Oli = oligodendrocytes, OPC = oligodendrocyte precursor cells, Ex = excitatory neurons, and In = inhibitory neurons.
+
+- **Benjamin et al. (2022).** [Analysis of the caudate nucleus transcriptome in individuals with schizophrenia highlights effects of antipsychotics and new risk genes](https://doi.org/10.1038/s41593-022-01182-7). *Nature Neuroscience*. Map label: **BrainSeq caudate**; map identifiers: `brainseq_caudate`, `gsea_brainseq_caudate`.
+
 - Enrichr: Kuleshov et al., Nucleic Acids Research (2016), https://doi.org/10.1093/nar/gkw377.
 - Gene Ontology: https://geneontology.org/docs/go-citation-policy/.
 - Reactome: https://reactome.org/license.
