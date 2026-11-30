@@ -2,9 +2,9 @@
 
 **[Open the public gallery — 30 interactive maps](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/gallery.html)**
 
-[Original schizophrenia GWAS map](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/) · [Viewer guide](VIEWER_GUIDE.md)
+[Viewer guide](VIEWER_GUIDE.md)
 
-A curated gallery of fixed research results from schizophrenia genetic prioritization, bulk brain expression and cell-type expression. Prepared by Lorna Barrall and Consuelo Walss-Bass for the SOBP conference project. No login or analysis installation is required. The full research project and unselected viewers remain private.
+A curated gallery of fixed research results from schizophrenia genetic prioritization, bulk brain expression and cell-type expression. Prepared by Lorna Barrall and Consuelo Walss-Bass for the SOBP conference project. No login or analysis installation is required. 
 
 ## Maps and corrected-pathway counts
 
@@ -46,6 +46,9 @@ The public gallery includes every active ORA and GSEA panel with at least five p
 ## Biological findings
 
 Read [Convergent and divergent schizophrenia pathway findings](BIOLOGICAL_FINDINGS.md) for the corrected-results synthesis. It distinguishes synaptic genetic-risk convergence from cell- and region-specific expression signatures, with [exact supporting terms and statistics](biological_findings_evidence.json). These comparisons are descriptive and do not establish causal mediation or independent replication.
+
+<img width="3600" height="3000" alt="image" src="https://github.com/user-attachments/assets/0425fd57-14ce-4c82-9d2f-e3b0cf46b8bd" />
+
 
 ## Use the maps
 
