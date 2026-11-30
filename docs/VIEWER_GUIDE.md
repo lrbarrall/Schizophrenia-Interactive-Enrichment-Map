@@ -37,3 +37,5 @@ See the [current verification notes](VERIFICATION.md) for the exercised browser 
 ## Build and cite
 
 Use [Make your own map](MAKE_YOUR_OWN_MAP.md) to install the public engine and supply your own data. See [Citing the tool and atlas](CITING.md) for attribution and version reporting.
+
+The HTML logo block shows **Designed by Lorna Barrall**, then **PI: Consuelo Walss-Bass** on the next line. These credits stay outside exported map graphics.

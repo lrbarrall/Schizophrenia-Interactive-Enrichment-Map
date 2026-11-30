@@ -1,0 +1,314 @@
+{
+  "status": "PASS",
+  "date": "2026-11-30",
+  "public_maps": 30,
+  "viewport_widths": [
+    1440,
+    640
+  ],
+  "cases": 60,
+  "credit": "Designed by Lorna Barrall\nPI: Consuelo Walss-Bass",
+  "scope": "Actual outer-header rendering; each credit line is visible, ordered vertically and within viewport; no map-layout interaction changes.",
+  "records": [
+    {
+      "dataset": "schizophrenia_core",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ancestry2025_pops",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "schema_v2",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_brainseq_dlpfc",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_brainseq_caudate",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "brainseq_caudate",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_psychencode_bulk",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L2_lower",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L23",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L23_higher",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L23_lower",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L3",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L3_lower",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L45_LRRK1_higher",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L45_LRRK1_lower",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L45_MET_higher",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L4_MYLK",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L56_higher",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L56_CC_NTNG2",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L5b_HTR2C",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L6_CC_SEMA3A",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L6_CC_SEMA3A_lower",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L6b_SEMA3D",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L6b_SEMA3D_higher",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L6b_SEMA3D_lower",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_In-PV_Basket",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_In-PV_Chandelier",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ast",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_OPC",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Oli",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "dataset": "schizophrenia_core",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ancestry2025_pops",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "schema_v2",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_brainseq_dlpfc",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_brainseq_caudate",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "brainseq_caudate",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_psychencode_bulk",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L2_lower",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L23",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L23_higher",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L23_lower",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L3",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L3_lower",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L45_LRRK1_higher",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L45_LRRK1_lower",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L45_MET_higher",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L4_MYLK",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L56_higher",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L56_CC_NTNG2",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L5b_HTR2C",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L6_CC_SEMA3A",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L6_CC_SEMA3A_lower",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ex-L6b_SEMA3D",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L6b_SEMA3D_higher",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ruzicka_Ex-L6b_SEMA3D_lower",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_In-PV_Basket",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_In-PV_Chandelier",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Ast",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_OPC",
+      "width": 640,
+      "status": "PASS"
+    },
+    {
+      "dataset": "gsea_ruzicka_Oli",
+      "width": 640,
+      "status": "PASS"
+    }
+  ]
+}

@@ -21,3 +21,5 @@ The installable engine is **0.3.1a11**, with [editable source](../software/engin
 The atlas uses later study-specific viewer adaptations. The public engine creates its own complete interactive viewer; its interface is not identical to every detail of the current atlas. Use [the vignette](MAKE_YOUR_OWN_MAP.md) to build with your own data. Record the engine version and repository commit separately from the atlas snapshot date.
 
 The [repository-organization check](../provenance/repository_checks.json) validates local documentation links, citation metadata, the 30-row inventory, gallery navigation and unchanged map bytes after this cleanup.
+
+The [PI-credit header check](../provenance/pi_credit_checks.json) covers the current two-line attribution at desktop and narrow widths; this header-only revision leaves embedded map payloads unchanged.

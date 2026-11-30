@@ -9,7 +9,7 @@
   "catalog": "public_maps.json",
   "gallery": "gallery.html",
   "original_root_url_preserved": true,
-  "root_map_sha256": "1fbf4d99acd91f7ab1d01851ccf7cdded3f69ecaef398f372bc111ac26f81247",
+  "root_map_sha256": "486125fb7063e9afae8734aea9d5a20f4d62a42c594b61759a05055da0bf1e6f",
   "analysis_statistics_unchanged": true,
   "network_display_limit": 100,
   "publication_policy": "provenance/publication_policy.json",
@@ -33,5 +33,9 @@
     "provenance/module_label_priority_checks.json",
     "provenance/hover_label_bounds_checks.json"
   ],
-  "biological_evidence": "provenance/biological_findings_evidence.json"
+  "biological_evidence": "provenance/biological_findings_evidence.json",
+  "html_credits": [
+    "Designed by Lorna Barrall",
+    "PI: Consuelo Walss-Bass"
+  ]
 }
