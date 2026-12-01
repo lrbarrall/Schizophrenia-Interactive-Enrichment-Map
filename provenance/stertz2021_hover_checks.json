@@ -7,7 +7,7 @@
   "records": [
     {
       "dataset": "gsea_stertz2021_hipsc_neurons",
-      "published_html_sha256": "261a119ccb5d29f17d17ee2059cf65cdb4754decaa63948d7dd454c949ebb249",
+      "published_html_sha256": "169a2bb290bcde6293ff621944edfd56772a7cdeb09a1d98122c388ff0e876cd",
       "states": [
         {
           "mode": "fdr",
@@ -50,7 +50,7 @@
     },
     {
       "dataset": "stertz2021_hipsc_neurons",
-      "published_html_sha256": "3455527fdfd7f60f934a50cbef5a3a4e08ea37bb5255eac273c8cbc713f775e9",
+      "published_html_sha256": "fcde607fa9c489d72b1083e6119afe13397cd91f0b63febd7becb941a0b8db0f",
       "states": [
         {
           "mode": "fdr",
@@ -93,7 +93,7 @@
     },
     {
       "dataset": "stertz2021_hipsc_neurons_higher",
-      "published_html_sha256": "2579ab35fbd2c5bb0a17444a133a6f90863b493c57bf1cfe73f0c2f7425c323d",
+      "published_html_sha256": "eddc4b7629302fab03e5d15fe33a3b3eef5ebc722d9bd15bca4cb5455783f125",
       "states": [
         {
           "mode": "fdr",
@@ -135,5 +135,6 @@
       "errors": []
     }
   ],
-  "wrapper_note": "After browser checks, navigation gained a study-methods link; embedded viewer template and geometry unchanged."
+  "wrapper_note": "After browser checks, navigation gained a study-methods link; embedded viewer template and geometry unchanged.",
+  "post_check_changes": "Study-notes navigation link and gene-effect table wording/NA formatting only; pointer targets, labels, camera and layout code unchanged. Gene-effect presentation separately browser-verified."
 }

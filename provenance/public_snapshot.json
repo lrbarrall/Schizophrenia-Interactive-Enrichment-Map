@@ -39,7 +39,8 @@
     "provenance/stertz_ellipse_stertz2021_hipsc_neurons.json",
     "provenance/stertz_ellipse_gsea_stertz2021_hipsc_neurons.json",
     "provenance/stertz_ellipse_stertz2021_hipsc_neurons_higher.json",
-    "provenance/stertz2021_public_release_checks.json"
+    "provenance/stertz2021_public_release_checks.json",
+    "provenance/stertz2021_effect_labels.json"
   ],
   "biological_evidence": "provenance/biological_findings_evidence.json",
   "html_credits": [
