@@ -1,0 +1,586 @@
+{
+  "status": "PASS",
+  "browser": "158.0.8127.37",
+  "revision": "2026-11-29 elliptical pathway focus",
+  "records": [
+    {
+      "dataset": "stertz2021_hipsc_neurons",
+      "id": "term_2",
+      "states": [
+        {
+          "layout": "ellipse-spokes",
+          "neighbors": 10,
+          "geneLabels": 0,
+          "aspect": 2.1011378002528445,
+          "viewportAspect": 2.1011378002528445,
+          "overlappingPairs": 0,
+          "allGenesOnConnections": true,
+          "lateralGeneRanking": true,
+          "placement": [
+            {
+              "id": "term_1",
+              "sharedGenes": 18,
+              "lateral": 1,
+              "side": "right"
+            },
+            {
+              "id": "term_17",
+              "sharedGenes": 9,
+              "lateral": 0.8090169943749475,
+              "side": "right"
+            },
+            {
+              "id": "term_13",
+              "sharedGenes": 7,
+              "lateral": 0.30901699437494745,
+              "side": "right"
+            },
+            {
+              "id": "term_7",
+              "sharedGenes": 7,
+              "lateral": 0.30901699437494734,
+              "side": "left"
+            },
+            {
+              "id": "term_8",
+              "sharedGenes": 9,
+              "lateral": 0.8090169943749473,
+              "side": "left"
+            },
+            {
+              "id": "term_3",
+              "sharedGenes": 12,
+              "lateral": 1,
+              "side": "left"
+            },
+            {
+              "id": "term_4",
+              "sharedGenes": 9,
+              "lateral": 0.8090169943749476,
+              "side": "left"
+            },
+            {
+              "id": "term_12",
+              "sharedGenes": 5,
+              "lateral": 0.30901699437494756,
+              "side": "left"
+            },
+            {
+              "id": "term_6",
+              "sharedGenes": 5,
+              "lateral": 0.30901699437494723,
+              "side": "right"
+            },
+            {
+              "id": "term_9",
+              "sharedGenes": 8,
+              "lateral": 0.8090169943749473,
+              "side": "right"
+            }
+          ],
+          "trials": 1,
+          "overlaps": 0,
+          "wrongGenes": 0,
+          "offSpoke": 0,
+          "rankingViolations": 0,
+          "font": "15.3 px",
+          "autoFit": true,
+          "viewBox": "212.466 246.745 2132.333 1031.956",
+          "percent": 100,
+          "genes": false
+        },
+        {
+          "layout": "ellipse-spokes",
+          "neighbors": 10,
+          "geneLabels": 10,
+          "aspect": 2.1011378002528445,
+          "viewportAspect": 2.1011378002528445,
+          "overlappingPairs": 0,
+          "allGenesOnConnections": true,
+          "lateralGeneRanking": true,
+          "placement": [
+            {
+              "id": "term_1",
+              "sharedGenes": 18,
+              "lateral": 1,
+              "side": "right"
+            },
+            {
+              "id": "term_17",
+              "sharedGenes": 9,
+              "lateral": 0.8090169943749475,
+              "side": "right"
+            },
+            {
+              "id": "term_13",
+              "sharedGenes": 7,
+              "lateral": 0.30901699437494745,
+              "side": "right"
+            },
+            {
+              "id": "term_7",
+              "sharedGenes": 7,
+              "lateral": 0.30901699437494734,
+              "side": "left"
+            },
+            {
+              "id": "term_8",
+              "sharedGenes": 9,
+              "lateral": 0.8090169943749473,
+              "side": "left"
+            },
+            {
+              "id": "term_3",
+              "sharedGenes": 12,
+              "lateral": 1,
+              "side": "left"
+            },
+            {
+              "id": "term_4",
+              "sharedGenes": 9,
+              "lateral": 0.8090169943749476,
+              "side": "left"
+            },
+            {
+              "id": "term_12",
+              "sharedGenes": 5,
+              "lateral": 0.30901699437494756,
+              "side": "left"
+            },
+            {
+              "id": "term_6",
+              "sharedGenes": 5,
+              "lateral": 0.30901699437494723,
+              "side": "right"
+            },
+            {
+              "id": "term_9",
+              "sharedGenes": 8,
+              "lateral": 0.8090169943749473,
+              "side": "right"
+            }
+          ],
+          "trials": 3,
+          "overlaps": 0,
+          "wrongGenes": 0,
+          "offSpoke": 0,
+          "rankingViolations": 0,
+          "font": "12.8 px",
+          "autoFit": true,
+          "viewBox": "207.507 246.642 2561.131 1231.527",
+          "percent": 100,
+          "genes": true
+        },
+        {
+          "layout": "ellipse-spokes",
+          "neighbors": 10,
+          "geneLabels": 0,
+          "aspect": 2.1011378002528445,
+          "viewportAspect": 2.1011378002528445,
+          "overlappingPairs": 0,
+          "allGenesOnConnections": true,
+          "lateralGeneRanking": true,
+          "placement": [
+            {
+              "id": "term_1",
+              "sharedGenes": 18,
+              "lateral": 1,
+              "side": "right"
+            },
+            {
+              "id": "term_17",
+              "sharedGenes": 9,
+              "lateral": 0.8090169943749475,
+              "side": "right"
+            },
+            {
+              "id": "term_13",
+              "sharedGenes": 7,
+              "lateral": 0.30901699437494745,
+              "side": "right"
+            },
+            {
+              "id": "term_7",
+              "sharedGenes": 7,
+              "lateral": 0.30901699437494734,
+              "side": "left"
+            },
+            {
+              "id": "term_8",
+              "sharedGenes": 9,
+              "lateral": 0.8090169943749473,
+              "side": "left"
+            },
+            {
+              "id": "term_3",
+              "sharedGenes": 12,
+              "lateral": 1,
+              "side": "left"
+            },
+            {
+              "id": "term_4",
+              "sharedGenes": 9,
+              "lateral": 0.8090169943749476,
+              "side": "left"
+            },
+            {
+              "id": "term_12",
+              "sharedGenes": 5,
+              "lateral": 0.30901699437494756,
+              "side": "left"
+            },
+            {
+              "id": "term_6",
+              "sharedGenes": 5,
+              "lateral": 0.30901699437494723,
+              "side": "right"
+            },
+            {
+              "id": "term_9",
+              "sharedGenes": 8,
+              "lateral": 0.8090169943749473,
+              "side": "right"
+            }
+          ],
+          "trials": 1,
+          "overlaps": 0,
+          "wrongGenes": 0,
+          "offSpoke": 0,
+          "rankingViolations": 0,
+          "font": "23.5 px",
+          "autoFit": true,
+          "viewBox": "-247.624 23.069 4233.262 2013.677",
+          "percent": 300,
+          "genes": false
+        },
+        {
+          "layout": "ellipse-spokes",
+          "neighbors": 10,
+          "geneLabels": 10,
+          "aspect": 2.1011378002528445,
+          "viewportAspect": 2.1011378002528445,
+          "overlappingPairs": 0,
+          "allGenesOnConnections": true,
+          "lateralGeneRanking": true,
+          "placement": [
+            {
+              "id": "term_1",
+              "sharedGenes": 18,
+              "lateral": 1,
+              "side": "right"
+            },
+            {
+              "id": "term_17",
+              "sharedGenes": 9,
+              "lateral": 0.8090169943749475,
+              "side": "right"
+            },
+            {
+              "id": "term_13",
+              "sharedGenes": 7,
+              "lateral": 0.30901699437494745,
+              "side": "right"
+            },
+            {
+              "id": "term_7",
+              "sharedGenes": 7,
+              "lateral": 0.30901699437494734,
+              "side": "left"
+            },
+            {
+              "id": "term_8",
+              "sharedGenes": 9,
+              "lateral": 0.8090169943749473,
+              "side": "left"
+            },
+            {
+              "id": "term_3",
+              "sharedGenes": 12,
+              "lateral": 1,
+              "side": "left"
+            },
+            {
+              "id": "term_4",
+              "sharedGenes": 9,
+              "lateral": 0.8090169943749476,
+              "side": "left"
+            },
+            {
+              "id": "term_12",
+              "sharedGenes": 5,
+              "lateral": 0.30901699437494756,
+              "side": "left"
+            },
+            {
+              "id": "term_6",
+              "sharedGenes": 5,
+              "lateral": 0.30901699437494723,
+              "side": "right"
+            },
+            {
+              "id": "term_9",
+              "sharedGenes": 8,
+              "lateral": 0.8090169943749473,
+              "side": "right"
+            }
+          ],
+          "trials": 5,
+          "overlaps": 0,
+          "wrongGenes": 0,
+          "offSpoke": 0,
+          "rankingViolations": 0,
+          "font": "16.8 px",
+          "autoFit": true,
+          "viewBox": "-267.435 23.205 5935.326 2804.595",
+          "percent": 300,
+          "genes": true
+        },
+        {
+          "layout": "ellipse-spokes",
+          "neighbors": 10,
+          "geneLabels": 0,
+          "aspect": 2.1011378002528445,
+          "viewportAspect": 2.1011378002528445,
+          "overlappingPairs": 0,
+          "allGenesOnConnections": true,
+          "lateralGeneRanking": true,
+          "placement": [
+            {
+              "id": "term_1",
+              "sharedGenes": 18,
+              "lateral": 1,
+              "side": "right"
+            },
+            {
+              "id": "term_17",
+              "sharedGenes": 9,
+              "lateral": 0.8090169943749475,
+              "side": "right"
+            },
+            {
+              "id": "term_13",
+              "sharedGenes": 7,
+              "lateral": 0.30901699437494745,
+              "side": "right"
+            },
+            {
+              "id": "term_7",
+              "sharedGenes": 7,
+              "lateral": 0.30901699437494734,
+              "side": "left"
+            },
+            {
+              "id": "term_8",
+              "sharedGenes": 9,
+              "lateral": 0.8090169943749473,
+              "side": "left"
+            },
+            {
+              "id": "term_3",
+              "sharedGenes": 12,
+              "lateral": 1,
+              "side": "left"
+            },
+            {
+              "id": "term_4",
+              "sharedGenes": 9,
+              "lateral": 0.8090169943749476,
+              "side": "left"
+            },
+            {
+              "id": "term_12",
+              "sharedGenes": 5,
+              "lateral": 0.30901699437494756,
+              "side": "left"
+            },
+            {
+              "id": "term_6",
+              "sharedGenes": 5,
+              "lateral": 0.30901699437494723,
+              "side": "right"
+            },
+            {
+              "id": "term_9",
+              "sharedGenes": 8,
+              "lateral": 0.8090169943749473,
+              "side": "right"
+            }
+          ],
+          "trials": 1,
+          "overlaps": 0,
+          "wrongGenes": 0,
+          "offSpoke": 0,
+          "rankingViolations": 0,
+          "font": "24.1 px",
+          "autoFit": true,
+          "viewBox": "-1398.031 -512.153 11022.451 5153.47",
+          "percent": 800,
+          "genes": false
+        },
+        {
+          "layout": "ellipse-spokes",
+          "neighbors": 10,
+          "geneLabels": 10,
+          "aspect": 2.1011378002528445,
+          "viewportAspect": 2.1011378002528445,
+          "overlappingPairs": 0,
+          "allGenesOnConnections": true,
+          "lateralGeneRanking": true,
+          "placement": [
+            {
+              "id": "term_1",
+              "sharedGenes": 18,
+              "lateral": 1,
+              "side": "right"
+            },
+            {
+              "id": "term_17",
+              "sharedGenes": 9,
+              "lateral": 0.8090169943749475,
+              "side": "right"
+            },
+            {
+              "id": "term_13",
+              "sharedGenes": 7,
+              "lateral": 0.30901699437494745,
+              "side": "right"
+            },
+            {
+              "id": "term_7",
+              "sharedGenes": 7,
+              "lateral": 0.30901699437494734,
+              "side": "left"
+            },
+            {
+              "id": "term_8",
+              "sharedGenes": 9,
+              "lateral": 0.8090169943749473,
+              "side": "left"
+            },
+            {
+              "id": "term_3",
+              "sharedGenes": 12,
+              "lateral": 1,
+              "side": "left"
+            },
+            {
+              "id": "term_4",
+              "sharedGenes": 9,
+              "lateral": 0.8090169943749476,
+              "side": "left"
+            },
+            {
+              "id": "term_12",
+              "sharedGenes": 5,
+              "lateral": 0.30901699437494756,
+              "side": "left"
+            },
+            {
+              "id": "term_6",
+              "sharedGenes": 5,
+              "lateral": 0.30901699437494723,
+              "side": "right"
+            },
+            {
+              "id": "term_9",
+              "sharedGenes": 8,
+              "lateral": 0.8090169943749473,
+              "side": "right"
+            }
+          ],
+          "trials": 4,
+          "overlaps": 0,
+          "wrongGenes": 0,
+          "offSpoke": 0,
+          "rankingViolations": 0,
+          "font": "18.8 px",
+          "autoFit": true,
+          "viewBox": "-1433.867 -514.214 14104.456 6590.282",
+          "percent": 800,
+          "genes": true
+        }
+      ],
+      "resized": {
+        "layout": "ellipse-spokes",
+        "neighbors": 10,
+        "geneLabels": 10,
+        "aspect": 1.2841596130592503,
+        "viewportAspect": 1.2841596130592503,
+        "overlappingPairs": 0,
+        "allGenesOnConnections": true,
+        "lateralGeneRanking": true,
+        "placement": [
+          {
+            "id": "term_1",
+            "sharedGenes": 18,
+            "lateral": 1,
+            "side": "right"
+          },
+          {
+            "id": "term_17",
+            "sharedGenes": 9,
+            "lateral": 0.8090169943749475,
+            "side": "right"
+          },
+          {
+            "id": "term_13",
+            "sharedGenes": 7,
+            "lateral": 0.30901699437494745,
+            "side": "right"
+          },
+          {
+            "id": "term_7",
+            "sharedGenes": 7,
+            "lateral": 0.30901699437494734,
+            "side": "left"
+          },
+          {
+            "id": "term_8",
+            "sharedGenes": 9,
+            "lateral": 0.8090169943749473,
+            "side": "left"
+          },
+          {
+            "id": "term_3",
+            "sharedGenes": 12,
+            "lateral": 1,
+            "side": "left"
+          },
+          {
+            "id": "term_4",
+            "sharedGenes": 9,
+            "lateral": 0.8090169943749476,
+            "side": "left"
+          },
+          {
+            "id": "term_12",
+            "sharedGenes": 5,
+            "lateral": 0.30901699437494756,
+            "side": "left"
+          },
+          {
+            "id": "term_6",
+            "sharedGenes": 5,
+            "lateral": 0.30901699437494723,
+            "side": "right"
+          },
+          {
+            "id": "term_9",
+            "sharedGenes": 8,
+            "lateral": 0.8090169943749473,
+            "side": "right"
+          }
+        ],
+        "trials": 5,
+        "autoFit": true
+      },
+      "hoverStable": true,
+      "manualZoom": {
+        "before": 16.681407837168766,
+        "after": 20.842156876618358
+      },
+      "pdf": true,
+      "errors": []
+    }
+  ]
+}

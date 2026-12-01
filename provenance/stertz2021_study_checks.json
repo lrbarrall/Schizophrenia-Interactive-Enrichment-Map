@@ -1,0 +1,181 @@
+{
+  "source_audit": {
+    "study": "Stertz et al. (2021), Convergent genomic and pharmacological evidence of PI3K/GSK3 signaling alterations in neurons from schizophrenia patients",
+    "doi": "10.1038/s41386-020-00924-0",
+    "accession": "GSE182875",
+    "retrieved": "2026-12-01",
+    "samples": 11,
+    "diagnoses": {
+      "Schizophrenia": 6,
+      "Healthy_Control": 5
+    },
+    "sex_by_diagnosis": {
+      "Healthy_Control": {
+        "Female": 5
+      },
+      "Schizophrenia": {
+        "Male": 5,
+        "Female": 1
+      }
+    },
+    "raw_genes": 60675,
+    "excluded_chrY": 546,
+    "retained_global_expression_filter": 29490,
+    "filter": "Exclude Ensembl GRCh38.83 chromosome Y; retain >5 raw reads in at least one of the 32 deposited samples; fit only 11 cortical-neuron samples",
+    "paper_reported_retained_genes": 30500,
+    "published_selected_genes": 454,
+    "published_q_max": 0.04976733,
+    "published_min_abs_log2FC": 0.591441825,
+    "published_statistic_sign_mismatches": 454,
+    "analysis_status": "DESeq2 reanalysis of deposited counts, not an exact reproduction of the 454-row native table",
+    "limitations": [
+      "Five healthy-control neuron samples are female; six cases include five males and one female. Diagnosis and sex are strongly confounded.",
+      "Most donors belong to a multiplex family; the diagnosis-only model does not account for kinship or resolve inherited causality.",
+      "Published methods/abstract state FDR <0.3 whereas the selected supplement contains only FDR <0.05; figure legend and fold-change wording also differ. The source table statistic signs oppose all stored fold-change signs.",
+      "The public count matrix with the stated >5-read filter yields a different retained-gene count from the reported 30,500; a current-version reanalysis is explicitly labelled."
+    ],
+    "files": {
+      "supplementary_methods.docx": {
+        "bytes": 20317,
+        "sha256": "5c7180129a8a8666520d616d4b638862ebf268e2e97ef62209fcc918e2f1fe57",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41386-020-00924-0/MediaObjects/41386_2020_924_MOESM1_ESM.docx"
+      },
+      "Homo_sapiens.GRCh38.83.gtf.gz": {
+        "bytes": 45686084,
+        "sha256": "687f8b330bc6297fef833fcf3c48464e1ae46115fd706295238fdf51728cd017",
+        "url": "https://ftp.ensembl.org/pub/release-83/gtf/homo_sapiens/Homo_sapiens.GRCh38.83.gtf.gz"
+      },
+      "GSE182875_counts.csv.gz": {
+        "bytes": 1673725,
+        "sha256": "ed9651864650c9541b588a622ddbdd2634dec460720c30bb06de9da2352d1dc7",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE182nnn/GSE182875/suppl/GSE182875_counts.csv.gz"
+      },
+      "geo_supplement_index.html": {
+        "bytes": 594,
+        "sha256": "59e6ba31332300b047608c7795f8e93546da89f820e6668a9f320ecf0e5db3d8",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE182nnn/GSE182875/suppl/"
+      },
+      "neuronal_differential_expression.xlsx": {
+        "bytes": 155221,
+        "sha256": "858c4879560d26999ad5bd1f7e98111979455ed6b947d311f495ee027058453e",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41386-020-00924-0/MediaObjects/41386_2020_924_MOESM3_ESM.xlsx"
+      },
+      "GSE182875_family.soft.gz": {
+        "bytes": 6737,
+        "sha256": "bf2cdfed2ed8cabd63100fffbf2e2432373e28ad2e173b20219f4f46efdfd788",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE182nnn/GSE182875/soft/GSE182875_family.soft.gz"
+      }
+    }
+  },
+  "DESeq2": {
+    "study": "Stertz et al 2021 GSE182875 cortical neurons",
+    "analysis": "DESeq2 count reanalysis; not exact recreation of the native selected table",
+    "package_version": "1.52.0",
+    "design": "~ phenotype",
+    "contrast": [
+      "phenotype",
+      "Schizophrenia",
+      "Healthy_Control"
+    ],
+    "positive": "higher expression in schizophrenia",
+    "samples": 11,
+    "modelled_genes": 29490,
+    "finite_pvalues": 28753,
+    "finite_adjusted_pvalues": 21491,
+    "independent_filter_alpha": 0.05,
+    "independent_filter_threshold": 3.842,
+    "gene_correction": "DESeq2 BH before restricting to frozen coding identifiers; independent filtering retained",
+    "betaPrior": false,
+    "minReplicatesForReplace": "Inf",
+    "sex_adjustment": false,
+    "kinship_adjustment": false,
+    "seed": 149
+  },
+  "query_checks": {
+    "reanalysis_gene_FDR_selected": 356,
+    "reanalysis_query_with_effect_cutoff": 346,
+    "reanalysis_coding_eligible": 15240,
+    "GSEA_ranked_coding_genes": 16768,
+    "source_selected_total": 454,
+    "source_selected_with_frozen_coding_identifiers": 337,
+    "overlap_source_vs_reanalysis_coding": 337,
+    "source_coding_not_reselected": [],
+    "reanalysis_only": [
+      "ENSG00000101152",
+      "ENSG00000116747",
+      "ENSG00000120075",
+      "ENSG00000125107",
+      "ENSG00000130227",
+      "ENSG00000130518",
+      "ENSG00000164164",
+      "ENSG00000168229",
+      "ENSG00000198815"
+    ],
+    "gene_threshold": 0.5849625007211562,
+    "scope": "Selected genes can differ because this is a current-version count reanalysis; the 454-row source table is retained for comparison, never used as a full ranked universe"
+  },
+  "GSEA": {
+    "dataset": "stertz2021_hipsc_neurons",
+    "rank_statistic": "DESeq2 Wald statistic (SCZ minus control; count reanalysis)",
+    "ranked_genes": 16768,
+    "tested_pathways": 6313,
+    "finite_estimates": 6313,
+    "seed": 178,
+    "fgsea_version": "1.38.0",
+    "scoreType": "std",
+    "gseaParam": 1,
+    "sampleSize": 101,
+    "nPermSimple": 1000,
+    "eps": 1e-10,
+    "correction": "BH pooled across all eligible terms from five frozen libraries per dataset",
+    "tied_statistics": 175,
+    "sign": "positive: higher in schizophrenia; negative: lower in schizophrenia"
+  },
+  "ORA": [
+    {
+      "dataset": "stertz2021_hipsc_neurons",
+      "eligible": 15240,
+      "selected": 346,
+      "higher": 248,
+      "lower": 98,
+      "fdr_terms": 17,
+      "fdr_edges": 43,
+      "context_terms": 176,
+      "context_edges": 638,
+      "study": "Stertz et al. 2021",
+      "analysis_origin": "DESeq2 1.52.0 reanalysis of GSE182875; diagnosis-only model",
+      "gene_selection": "BH FDR < 0.05 and abs(log2FC) > log2(1.5), after full gene testing and before frozen coding-gene restriction",
+      "doi": "10.1038/s41386-020-00924-0"
+    },
+    {
+      "dataset": "stertz2021_hipsc_neurons_higher",
+      "eligible": 15240,
+      "selected": 248,
+      "higher": 248,
+      "lower": 0,
+      "fdr_terms": 36,
+      "fdr_edges": 164,
+      "context_terms": 162,
+      "context_edges": 711,
+      "study": "Stertz et al. 2021",
+      "analysis_origin": "DESeq2 1.52.0 reanalysis of GSE182875; diagnosis-only model",
+      "gene_selection": "BH FDR < 0.05 and abs(log2FC) > log2(1.5), after full gene testing and before frozen coding-gene restriction",
+      "doi": "10.1038/s41386-020-00924-0"
+    },
+    {
+      "dataset": "stertz2021_hipsc_neurons_lower",
+      "eligible": 15240,
+      "selected": 98,
+      "higher": 0,
+      "lower": 98,
+      "fdr_terms": 0,
+      "fdr_edges": 0,
+      "context_terms": 46,
+      "context_edges": 75,
+      "study": "Stertz et al. 2021",
+      "analysis_origin": "DESeq2 1.52.0 reanalysis of GSE182875; diagnosis-only model",
+      "gene_selection": "BH FDR < 0.05 and abs(log2FC) > log2(1.5), after full gene testing and before frozen coding-gene restriction",
+      "doi": "10.1038/s41386-020-00924-0"
+    }
+  ]
+}

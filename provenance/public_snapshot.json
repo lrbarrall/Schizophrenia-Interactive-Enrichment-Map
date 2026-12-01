@@ -1,16 +1,16 @@
 {
-  "revision": "2026-11-30",
+  "revision": "2026-12-01",
   "atlas": "Schizophrenia Genomics Interactive Enrichment Map Atlas",
-  "published_maps": 30,
+  "published_maps": 33,
   "analysis_panels": {
-    "ORA": 15,
-    "GSEA": 15
+    "ORA": 17,
+    "GSEA": 16
   },
   "catalog": "public_maps.json",
   "gallery": "gallery.html",
   "original_root_url_preserved": true,
-  "root_map_sha256": "486125fb7063e9afae8734aea9d5a20f4d62a42c594b61759a05055da0bf1e6f",
-  "analysis_statistics_unchanged": true,
+  "root_map_sha256": "f8ecb966f6220d913760d27593fdc515169272211084df10aa959b398b9ffd93",
+  "analysis_statistics_unchanged": "Previous 30 analysis bundles unchanged; three new count-reanalysis panels added",
   "network_display_limit": 100,
   "publication_policy": "provenance/publication_policy.json",
   "evidence_views": [
@@ -31,11 +31,20 @@
   "current_atlas_checks": [
     "provenance/public_release_checks.json",
     "provenance/module_label_priority_checks.json",
-    "provenance/hover_label_bounds_checks.json"
+    "provenance/hover_label_bounds_checks.json",
+    "provenance/stertz2021_study_checks.json",
+    "provenance/stertz2021_independent_checks.json",
+    "provenance/stertz2021_gsea_checks.json",
+    "provenance/stertz2021_hover_checks.json",
+    "provenance/stertz_ellipse_stertz2021_hipsc_neurons.json",
+    "provenance/stertz_ellipse_gsea_stertz2021_hipsc_neurons.json",
+    "provenance/stertz_ellipse_stertz2021_hipsc_neurons_higher.json",
+    "provenance/stertz2021_public_release_checks.json"
   ],
   "biological_evidence": "provenance/biological_findings_evidence.json",
   "html_credits": [
     "Designed by Lorna Barrall",
     "PI: Consuelo Walss-Bass"
-  ]
+  ],
+  "study_extension": "docs/STERTZ_2021_HIPSC_NEURONS.md"
 }

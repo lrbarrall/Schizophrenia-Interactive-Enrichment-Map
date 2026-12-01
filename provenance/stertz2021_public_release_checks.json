@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "public_maps": 33,
+  "ORA": 17,
+  "GSEA": 16,
+  "local_document_links": 56,
+  "html_designer_and_PI_credits": 33,
+  "prior_30_map_report_scope_retained": true,
+  "software_version_unchanged": "0.3.1a11",
+  "new_study_panels": [
+    "gsea_stertz2021_hipsc_neurons",
+    "stertz2021_hipsc_neurons",
+    "stertz2021_hipsc_neurons_higher"
+  ]
+}

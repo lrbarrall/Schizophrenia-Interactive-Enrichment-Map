@@ -30,3 +30,7 @@ This is a research-results visualization; pathway overlap is not evidence of cau
 ## Public engine distribution
 
 The archived engine wheel and matching extracted source are included under `software/`, with their original MIT license. Bundled engine fonts (Noto Sans) retain the SIL Open Font License; font files and license text are preserved together in `software/engine/build_interactive_enrichment_map/assets/vendor/`. jsPDF and svg2pdf.js retain their bundled MIT notices. The public engine package contains no biological pathway catalogue or study dataset. See `software/source_manifest.json` for the wheel and package-file hashes.
+
+## hiPSC-derived neuronal extension — 1 December 2026
+
+Added Stertz et al. (2021), *Convergent genomic and pharmacological evidence of PI3K/GSK3 signaling alterations in neurons from schizophrenia patients* ([DOI](https://doi.org/10.1038/s41386-020-00924-0); GEO GSE182875). Three panels qualify: combined ORA, higher-expression ORA and signed GSEA. These are count-data reanalyses with strong diagnosis/sex confounding and related donors. Read the [study methods and limitations](docs/STERTZ_2021_HIPSC_NEURONS.md). The original article is open access under CC BY 4.0.

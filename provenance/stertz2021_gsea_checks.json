@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "panels": 1,
+  "complete_hypotheses": 6313,
+  "observed_ES_checks": 3,
+  "maximum_observed_ES_absolute_error": 7.982503547054876e-14,
+  "ES_check_absolute_tolerance": 1e-10,
+  "evidence_views": 2,
+  "checks": [
+    "Complete size-eligible families",
+    "Independent pooled BH recalculation",
+    "Observed weighted running-sum ES with fgsea 1.38 integer-scaled weights",
+    "Signed NES and source effects",
+    "Leading-edge overlap and minimum distinct degree",
+    "Maximum 100 terms",
+    "NES footer and background-reset patch present"
+  ],
+  "browser_execution": "Browser checks are recorded separately; this report checks statistics and data."
+}

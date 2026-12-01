@@ -1,0 +1,139 @@
+{
+  "status": "PASS",
+  "revision": "2026-11-30 hover preview containment",
+  "browser": "158.0.8127.37",
+  "maps": 3,
+  "scope": "Real pointer hover over extreme-position and longest pathway labels in corrected/context overview, corrected module and pathway views; genes enabled; extra 800 text, narrow viewport and manual zoom checks in GWAS and SCHEMA. Full preview text retained without moving camera or node targets.",
+  "records": [
+    {
+      "dataset": "gsea_stertz2021_hipsc_neurons",
+      "published_html_sha256": "261a119ccb5d29f17d17ee2059cf65cdb4754decaa63948d7dd454c949ebb249",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "stertz2021_hipsc_neurons",
+      "published_html_sha256": "3455527fdfd7f60f934a50cbef5a3a4e08ea37bb5255eac273c8cbc713f775e9",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 4,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "dataset": "stertz2021_hipsc_neurons_higher",
+      "published_html_sha256": "2579ab35fbd2c5bb0a17444a133a6f90863b493c57bf1cfe73f0c2f7425c323d",
+      "states": [
+        {
+          "mode": "fdr",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "module-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "fdr",
+          "state": "pathway-genes-on",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        },
+        {
+          "mode": "context",
+          "state": "overview",
+          "hovered": 5,
+          "fullText": true,
+          "insideVisibleMap": true,
+          "stationaryCamera": true,
+          "stationaryTargets": true
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "wrapper_note": "After browser checks, navigation gained a study-methods link; embedded viewer template and geometry unchanged."
+}

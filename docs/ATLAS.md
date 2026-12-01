@@ -1,8 +1,8 @@
 # Current schizophrenia pathway atlas
 
-[Open the 30-map gallery](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/gallery.html) · [Viewer guide](VIEWER_GUIDE.md) · [Biological findings](BIOLOGICAL_FINDINGS.md)
+[Open the 33-map gallery](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/gallery.html) · [Viewer guide](VIEWER_GUIDE.md) · [Biological findings](BIOLOGICAL_FINDINGS.md)
 
-The current snapshot is dated **30 November 2026**. It includes all active ORA and GSEA panels with at least five full-analysis pathways at within-analysis BH FDR < 0.05: **30 panels, 15 ORA and 15 GSEA**. Qualification precedes the display cap and module filtering. Each network view displays at most 100 pathways. Counts refer to each panel, not independent studies.
+The current snapshot is dated **1 December 2026**. It includes all active ORA and GSEA panels with at least five full-analysis pathways at within-analysis BH FDR < 0.05: **33 panels, 17 ORA and 16 GSEA**. Qualification precedes the display cap and module filtering. Each network view displays at most 100 pathways. Counts refer to each panel, not independent studies.
 
 | Map | Analysis | Full corrected pathways | In network modules | Other significant pathways |
 | --- | --- | ---: | ---: | ---: |
@@ -36,12 +36,19 @@ The current snapshot is dated **30 November 2026**. It includes all active ORA a
 | [Ruzicka astrocytes](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_ruzicka_Ast/index.html) | GSEA | 90 | 63 | 27 |
 | [Ruzicka oligodendrocyte precursor cells](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_ruzicka_OPC/index.html) | GSEA | 7 | 5 | 2 |
 | [Ruzicka oligodendrocytes](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_ruzicka_Oli/index.html) | GSEA | 45 | 38 | 7 |
+| [Stertz hiPSC-derived cortical neurons — DESeq2 reanalysis](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/gsea_stertz2021_hipsc_neurons/index.html) | GSEA | 1099 | 98 | 110 |
+| [Stertz hiPSC-derived cortical neurons — DESeq2 reanalysis](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/stertz2021_hipsc_neurons/index.html) | ORA | 17 | 12 | 5 |
+| [Stertz hiPSC-derived cortical neurons — DESeq2 reanalysis — higher expression](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/maps/stertz2021_hipsc_neurons_higher/index.html) | ORA | 36 | 34 | 2 |
 
 ## What the analyses represent
 
 - **ORA:** selected gene lists with unsigned pathway evidence. The PoPS map uses annotation-informed prioritized genes; its enrichment is not independent validation of those annotations. Directional Ruzicka ORA queries require source gene FDR < 0.05 and |log₂ fold change| > 0.1, with higher and lower expression analyzed separately.
 - **GSEA:** full retained coding-gene rankings using native t/meta-t statistics, without a DEG prefilter. Signed NES colours use red for negative/lower and green for positive/higher schizophrenia expression. NES is not pathway log₂ fold change or pathway activation. GSEA edges use shared leading-edge genes.
 
-The public subset is selected by corrected-pathway count; it is not a performance benchmark or independent validation. Source cohorts may overlap, and selection rules, backgrounds and null hypotheses differ. Corrected-pathway counts do not establish a power or accuracy ranking. The source atlas contains 86 active panels; 48 have at least one corrected pathway and 38 have none under their recorded settings. The 25 historical FDR-only panels remain archived outside active navigation. All 30 panels meeting the five-corrected-pathway publication rule are public.
+The public subset is selected by corrected-pathway count; it is not a performance benchmark or independent validation. Source cohorts may overlap, and selection rules, backgrounds and null hypotheses differ. Corrected-pathway counts do not establish a power or accuracy ranking. The source atlas contains 90 active panels; 51 have at least one corrected pathway and 39 have none under their recorded settings. The 25 historical FDR-only panels remain archived outside active navigation. All 33 panels meeting the five-corrected-pathway publication rule are public.
 
 Full study titles, map abbreviations and annotation attribution are in [NOTICE.md](../NOTICE.md). The machine-readable catalog is [public_maps.json](../public_maps.json).
+
+## hiPSC-derived neuronal extension — 1 December 2026
+
+Added Stertz et al. (2021), *Convergent genomic and pharmacological evidence of PI3K/GSK3 signaling alterations in neurons from schizophrenia patients* ([DOI](https://doi.org/10.1038/s41386-020-00924-0); GEO GSE182875). Three panels qualify: combined ORA, higher-expression ORA and signed GSEA. These are count-data reanalyses with strong diagnosis/sex confounding and related donors. Read the [study methods and limitations](STERTZ_2021_HIPSC_NEURONS.md). The original article is open access under CC BY 4.0.

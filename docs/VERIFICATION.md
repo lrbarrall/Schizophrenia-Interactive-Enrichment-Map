@@ -1,6 +1,6 @@
 # Current version and verification
 
-The public atlas snapshot is dated **30 November 2026** and contains 30 qualified maps. Its catalog, complete map-file hashes and counts are in [public_maps.json](../public_maps.json). The [snapshot manifest](../provenance/public_snapshot.json) records current scope. Existing map URLs remain unchanged.
+The public atlas snapshot is dated **1 December 2026** and contains 33 qualified maps. Its catalog, complete map-file hashes and counts are in [public_maps.json](../public_maps.json). The [snapshot manifest](../provenance/public_snapshot.json) records current scope. Existing map URLs remain unchanged.
 
 ## Files retained for the current atlas
 
@@ -23,3 +23,7 @@ The atlas uses later study-specific viewer adaptations. The public engine create
 The [repository-organization check](../provenance/repository_checks.json) validates local documentation links, citation metadata, the 30-row inventory, gallery navigation and unchanged map bytes after this cleanup.
 
 The [PI-credit header check](../provenance/pi_credit_checks.json) covers the current two-line attribution at desktop and narrow widths; this header-only revision leaves embedded map payloads unchanged.
+
+## Stertz neuronal extension — 1 December 2026
+
+The preceding 30-map reports retain their original dated scope. Three new qualifying maps use the same viewer. [Independent statistics and regression checks](../provenance/stertz2021_independent_checks.json) recompute gene BH and all three ORA hypergeometric/BH families, confirm full coding ranks and effect signs, and compare all previous 30 analysis bundles with the preceding commit. [GSEA checks](../provenance/stertz2021_gsea_checks.json) independently verify all 6,313 hypotheses, pooled BH, weighted ES and leading-edge graph semantics. [Hover tests](../provenance/stertz2021_hover_checks.json) exercise real pointer hover in both evidence views and corrected module/pathway focus on all three new maps. Focus-layout reports are linked from the [snapshot manifest](../provenance/public_snapshot.json); they check complete gene lists, collision bounds, lateral ordering, resize, Auto-fit, manual zoom and native PDF export. The study limitations are described in [the study notes](STERTZ_2021_HIPSC_NEURONS.md).

@@ -26,7 +26,7 @@ Replace or extend this sentence to describe the analysis actually performed. Eng
 
 ## Schizophrenia atlas
 
-If you reuse the published atlas, its results or figures, also identify the **Schizophrenia Genomics Interactive Enrichment Map Atlas, snapshot 30 November 2026**, by Lorna Barrall and Consuelo Walss-Bass, link to the [public gallery](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/gallery.html), and report the map identifier(s), analysis type and repository commit/access date. The atlas snapshot includes display adaptations beyond the archived engine version.
+If you reuse the published atlas, its results or figures, also identify the **Schizophrenia Genomics Interactive Enrichment Map Atlas, snapshot 1 December 2026**, by Lorna Barrall and Consuelo Walss-Bass, link to the [public gallery](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/gallery.html), and report the map identifier(s), analysis type and repository commit/access date. The atlas snapshot includes display adaptations beyond the archived engine version.
 
 Cite the original studies that supplied the reused evidence and the GO, Reactome, KEGG/Enrichr or other annotations used. Full study titles, map abbreviations and provider notices are in [NOTICE.md](../NOTICE.md). Cite `fgsea` or other analysis packages when used; R's `citation("fgsea")` and `citation("igraph")` provide package citations for the installed versions. Software attribution does not replace data-source attribution or grant database redistribution rights.
 

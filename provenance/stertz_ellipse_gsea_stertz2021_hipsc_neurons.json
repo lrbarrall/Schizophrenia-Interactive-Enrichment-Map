@@ -1,0 +1,1090 @@
+{
+  "status": "PASS",
+  "browser": "158.0.8127.37",
+  "revision": "2026-11-29 elliptical pathway focus",
+  "records": [
+    {
+      "dataset": "gsea_stertz2021_hipsc_neurons",
+      "id": "term_3",
+      "states": [
+        {
+          "layout": "ellipse-spokes",
+          "neighbors": 22,
+          "geneLabels": 0,
+          "aspect": 2.1011378002528445,
+          "viewportAspect": 2.1011378002528445,
+          "overlappingPairs": 0,
+          "allGenesOnConnections": true,
+          "lateralGeneRanking": true,
+          "placement": [
+            {
+              "id": "term_86",
+              "sharedGenes": 75,
+              "lateral": 1,
+              "side": "right"
+            },
+            {
+              "id": "term_50",
+              "sharedGenes": 74,
+              "lateral": 0.9594929736144974,
+              "side": "right"
+            },
+            {
+              "id": "term_53",
+              "sharedGenes": 68,
+              "lateral": 0.8412535328311812,
+              "side": "right"
+            },
+            {
+              "id": "term_94",
+              "sharedGenes": 67,
+              "lateral": 0.6548607339452851,
+              "side": "right"
+            },
+            {
+              "id": "term_60",
+              "sharedGenes": 66,
+              "lateral": 0.41541501300188644,
+              "side": "right"
+            },
+            {
+              "id": "term_73",
+              "sharedGenes": 66,
+              "lateral": 0.14231483827328534,
+              "side": "right"
+            },
+            {
+              "id": "term_81",
+              "sharedGenes": 66,
+              "lateral": 0.142314838273285,
+              "side": "left"
+            },
+            {
+              "id": "term_70",
+              "sharedGenes": 66,
+              "lateral": 0.4154150130018863,
+              "side": "left"
+            },
+            {
+              "id": "term_49",
+              "sharedGenes": 66,
+              "lateral": 0.654860733945285,
+              "side": "left"
+            },
+            {
+              "id": "term_31",
+              "sharedGenes": 67,
+              "lateral": 0.8412535328311813,
+              "side": "left"
+            },
+            {
+              "id": "term_20",
+              "sharedGenes": 72,
+              "lateral": 0.9594929736144973,
+              "side": "left"
+            },
+            {
+              "id": "term_36",
+              "sharedGenes": 74,
+              "lateral": 1,
+              "side": "left"
+            },
+            {
+              "id": "term_57",
+              "sharedGenes": 71,
+              "lateral": 0.9594929736144975,
+              "side": "left"
+            },
+            {
+              "id": "term_79",
+              "sharedGenes": 67,
+              "lateral": 0.8412535328311812,
+              "side": "left"
+            },
+            {
+              "id": "term_51",
+              "sharedGenes": 66,
+              "lateral": 0.6548607339452852,
+              "side": "left"
+            },
+            {
+              "id": "term_71",
+              "sharedGenes": 66,
+              "lateral": 0.41541501300188716,
+              "side": "left"
+            },
+            {
+              "id": "term_87",
+              "sharedGenes": 66,
+              "lateral": 0.14231483827328523,
+              "side": "left"
+            },
+            {
+              "id": "term_93",
+              "sharedGenes": 58,
+              "lateral": 0.14231483827328487,
+              "side": "right"
+            },
+            {
+              "id": "term_72",
+              "sharedGenes": 66,
+              "lateral": 0.4154150130018868,
+              "side": "right"
+            },
+            {
+              "id": "term_59",
+              "sharedGenes": 66,
+              "lateral": 0.6548607339452853,
+              "side": "right"
+            },
+            {
+              "id": "term_82",
+              "sharedGenes": 67,
+              "lateral": 0.8412535328311808,
+              "side": "right"
+            },
+            {
+              "id": "term_61",
+              "sharedGenes": 71,
+              "lateral": 0.9594929736144974,
+              "side": "right"
+            }
+          ],
+          "trials": 3,
+          "overlaps": 0,
+          "wrongGenes": 0,
+          "offSpoke": 0,
+          "rankingViolations": 0,
+          "font": "11.1 px",
+          "autoFit": true,
+          "viewBox": "58.857 192.253 2972.087 1428.326",
+          "percent": 100,
+          "genes": false
+        },
+        {
+          "layout": "ellipse-spokes",
+          "neighbors": 22,
+          "geneLabels": 22,
+          "aspect": 2.1011378002528445,
+          "viewportAspect": 2.1011378002528445,
+          "overlappingPairs": 0,
+          "allGenesOnConnections": true,
+          "lateralGeneRanking": true,
+          "placement": [
+            {
+              "id": "term_86",
+              "sharedGenes": 75,
+              "lateral": 1,
+              "side": "right"
+            },
+            {
+              "id": "term_50",
+              "sharedGenes": 74,
+              "lateral": 0.9594929736144974,
+              "side": "right"
+            },
+            {
+              "id": "term_53",
+              "sharedGenes": 68,
+              "lateral": 0.8412535328311812,
+              "side": "right"
+            },
+            {
+              "id": "term_94",
+              "sharedGenes": 67,
+              "lateral": 0.6548607339452851,
+              "side": "right"
+            },
+            {
+              "id": "term_60",
+              "sharedGenes": 66,
+              "lateral": 0.41541501300188644,
+              "side": "right"
+            },
+            {
+              "id": "term_73",
+              "sharedGenes": 66,
+              "lateral": 0.14231483827328534,
+              "side": "right"
+            },
+            {
+              "id": "term_81",
+              "sharedGenes": 66,
+              "lateral": 0.142314838273285,
+              "side": "left"
+            },
+            {
+              "id": "term_70",
+              "sharedGenes": 66,
+              "lateral": 0.4154150130018863,
+              "side": "left"
+            },
+            {
+              "id": "term_49",
+              "sharedGenes": 66,
+              "lateral": 0.654860733945285,
+              "side": "left"
+            },
+            {
+              "id": "term_31",
+              "sharedGenes": 67,
+              "lateral": 0.8412535328311813,
+              "side": "left"
+            },
+            {
+              "id": "term_20",
+              "sharedGenes": 72,
+              "lateral": 0.9594929736144973,
+              "side": "left"
+            },
+            {
+              "id": "term_36",
+              "sharedGenes": 74,
+              "lateral": 1,
+              "side": "left"
+            },
+            {
+              "id": "term_57",
+              "sharedGenes": 71,
+              "lateral": 0.9594929736144975,
+              "side": "left"
+            },
+            {
+              "id": "term_79",
+              "sharedGenes": 67,
+              "lateral": 0.8412535328311812,
+              "side": "left"
+            },
+            {
+              "id": "term_51",
+              "sharedGenes": 66,
+              "lateral": 0.6548607339452852,
+              "side": "left"
+            },
+            {
+              "id": "term_71",
+              "sharedGenes": 66,
+              "lateral": 0.41541501300188716,
+              "side": "left"
+            },
+            {
+              "id": "term_87",
+              "sharedGenes": 66,
+              "lateral": 0.14231483827328523,
+              "side": "left"
+            },
+            {
+              "id": "term_93",
+              "sharedGenes": 58,
+              "lateral": 0.14231483827328487,
+              "side": "right"
+            },
+            {
+              "id": "term_72",
+              "sharedGenes": 66,
+              "lateral": 0.4154150130018868,
+              "side": "right"
+            },
+            {
+              "id": "term_59",
+              "sharedGenes": 66,
+              "lateral": 0.6548607339452853,
+              "side": "right"
+            },
+            {
+              "id": "term_82",
+              "sharedGenes": 67,
+              "lateral": 0.8412535328311808,
+              "side": "right"
+            },
+            {
+              "id": "term_61",
+              "sharedGenes": 71,
+              "lateral": 0.9594929736144974,
+              "side": "right"
+            }
+          ],
+          "trials": 8,
+          "overlaps": 0,
+          "wrongGenes": 0,
+          "offSpoke": 0,
+          "rankingViolations": 0,
+          "font": "6.9 px",
+          "autoFit": true,
+          "viewBox": "37.267 201.577 4805.326 2288.153",
+          "percent": 100,
+          "genes": true
+        },
+        {
+          "layout": "ellipse-spokes",
+          "neighbors": 22,
+          "geneLabels": 0,
+          "aspect": 2.1011378002528445,
+          "viewportAspect": 2.1011378002528445,
+          "overlappingPairs": 0,
+          "allGenesOnConnections": true,
+          "lateralGeneRanking": true,
+          "placement": [
+            {
+              "id": "term_86",
+              "sharedGenes": 75,
+              "lateral": 1,
+              "side": "right"
+            },
+            {
+              "id": "term_50",
+              "sharedGenes": 74,
+              "lateral": 0.9594929736144974,
+              "side": "right"
+            },
+            {
+              "id": "term_53",
+              "sharedGenes": 68,
+              "lateral": 0.8412535328311812,
+              "side": "right"
+            },
+            {
+              "id": "term_94",
+              "sharedGenes": 67,
+              "lateral": 0.6548607339452851,
+              "side": "right"
+            },
+            {
+              "id": "term_60",
+              "sharedGenes": 66,
+              "lateral": 0.41541501300188644,
+              "side": "right"
+            },
+            {
+              "id": "term_73",
+              "sharedGenes": 66,
+              "lateral": 0.14231483827328534,
+              "side": "right"
+            },
+            {
+              "id": "term_81",
+              "sharedGenes": 66,
+              "lateral": 0.142314838273285,
+              "side": "left"
+            },
+            {
+              "id": "term_70",
+              "sharedGenes": 66,
+              "lateral": 0.4154150130018863,
+              "side": "left"
+            },
+            {
+              "id": "term_49",
+              "sharedGenes": 66,
+              "lateral": 0.654860733945285,
+              "side": "left"
+            },
+            {
+              "id": "term_31",
+              "sharedGenes": 67,
+              "lateral": 0.8412535328311813,
+              "side": "left"
+            },
+            {
+              "id": "term_20",
+              "sharedGenes": 72,
+              "lateral": 0.9594929736144973,
+              "side": "left"
+            },
+            {
+              "id": "term_36",
+              "sharedGenes": 74,
+              "lateral": 1,
+              "side": "left"
+            },
+            {
+              "id": "term_57",
+              "sharedGenes": 71,
+              "lateral": 0.9594929736144975,
+              "side": "left"
+            },
+            {
+              "id": "term_79",
+              "sharedGenes": 67,
+              "lateral": 0.8412535328311812,
+              "side": "left"
+            },
+            {
+              "id": "term_51",
+              "sharedGenes": 66,
+              "lateral": 0.6548607339452852,
+              "side": "left"
+            },
+            {
+              "id": "term_71",
+              "sharedGenes": 66,
+              "lateral": 0.41541501300188716,
+              "side": "left"
+            },
+            {
+              "id": "term_87",
+              "sharedGenes": 66,
+              "lateral": 0.14231483827328523,
+              "side": "left"
+            },
+            {
+              "id": "term_93",
+              "sharedGenes": 58,
+              "lateral": 0.14231483827328487,
+              "side": "right"
+            },
+            {
+              "id": "term_72",
+              "sharedGenes": 66,
+              "lateral": 0.4154150130018868,
+              "side": "right"
+            },
+            {
+              "id": "term_59",
+              "sharedGenes": 66,
+              "lateral": 0.6548607339452853,
+              "side": "right"
+            },
+            {
+              "id": "term_82",
+              "sharedGenes": 67,
+              "lateral": 0.8412535328311808,
+              "side": "right"
+            },
+            {
+              "id": "term_61",
+              "sharedGenes": 71,
+              "lateral": 0.9594929736144974,
+              "side": "right"
+            }
+          ],
+          "trials": 8,
+          "overlaps": 0,
+          "wrongGenes": 0,
+          "offSpoke": 0,
+          "rankingViolations": 0,
+          "font": "11.7 px",
+          "autoFit": true,
+          "viewBox": "-706.195 -124.976 8548.276 4019.892",
+          "percent": 300,
+          "genes": false
+        },
+        {
+          "layout": "ellipse-spokes",
+          "neighbors": 22,
+          "geneLabels": 22,
+          "aspect": 2.1011378002528445,
+          "viewportAspect": 2.1011378002528445,
+          "overlappingPairs": 0,
+          "allGenesOnConnections": true,
+          "lateralGeneRanking": true,
+          "placement": [
+            {
+              "id": "term_86",
+              "sharedGenes": 75,
+              "lateral": 1,
+              "side": "right"
+            },
+            {
+              "id": "term_50",
+              "sharedGenes": 74,
+              "lateral": 0.9594929736144974,
+              "side": "right"
+            },
+            {
+              "id": "term_53",
+              "sharedGenes": 68,
+              "lateral": 0.8412535328311812,
+              "side": "right"
+            },
+            {
+              "id": "term_94",
+              "sharedGenes": 67,
+              "lateral": 0.6548607339452851,
+              "side": "right"
+            },
+            {
+              "id": "term_60",
+              "sharedGenes": 66,
+              "lateral": 0.41541501300188644,
+              "side": "right"
+            },
+            {
+              "id": "term_73",
+              "sharedGenes": 66,
+              "lateral": 0.14231483827328534,
+              "side": "right"
+            },
+            {
+              "id": "term_81",
+              "sharedGenes": 66,
+              "lateral": 0.142314838273285,
+              "side": "left"
+            },
+            {
+              "id": "term_70",
+              "sharedGenes": 66,
+              "lateral": 0.4154150130018863,
+              "side": "left"
+            },
+            {
+              "id": "term_49",
+              "sharedGenes": 66,
+              "lateral": 0.654860733945285,
+              "side": "left"
+            },
+            {
+              "id": "term_31",
+              "sharedGenes": 67,
+              "lateral": 0.8412535328311813,
+              "side": "left"
+            },
+            {
+              "id": "term_20",
+              "sharedGenes": 72,
+              "lateral": 0.9594929736144973,
+              "side": "left"
+            },
+            {
+              "id": "term_36",
+              "sharedGenes": 74,
+              "lateral": 1,
+              "side": "left"
+            },
+            {
+              "id": "term_57",
+              "sharedGenes": 71,
+              "lateral": 0.9594929736144975,
+              "side": "left"
+            },
+            {
+              "id": "term_79",
+              "sharedGenes": 67,
+              "lateral": 0.8412535328311812,
+              "side": "left"
+            },
+            {
+              "id": "term_51",
+              "sharedGenes": 66,
+              "lateral": 0.6548607339452852,
+              "side": "left"
+            },
+            {
+              "id": "term_71",
+              "sharedGenes": 66,
+              "lateral": 0.41541501300188716,
+              "side": "left"
+            },
+            {
+              "id": "term_87",
+              "sharedGenes": 66,
+              "lateral": 0.14231483827328523,
+              "side": "left"
+            },
+            {
+              "id": "term_93",
+              "sharedGenes": 58,
+              "lateral": 0.14231483827328487,
+              "side": "right"
+            },
+            {
+              "id": "term_72",
+              "sharedGenes": 66,
+              "lateral": 0.4154150130018868,
+              "side": "right"
+            },
+            {
+              "id": "term_59",
+              "sharedGenes": 66,
+              "lateral": 0.6548607339452853,
+              "side": "right"
+            },
+            {
+              "id": "term_82",
+              "sharedGenes": 67,
+              "lateral": 0.8412535328311808,
+              "side": "right"
+            },
+            {
+              "id": "term_61",
+              "sharedGenes": 71,
+              "lateral": 0.9594929736144974,
+              "side": "right"
+            }
+          ],
+          "trials": 13,
+          "overlaps": 0,
+          "wrongGenes": 0,
+          "offSpoke": 0,
+          "rankingViolations": 0,
+          "font": "7.2 px",
+          "autoFit": true,
+          "viewBox": "-768.421 -80.705 13826.992 6474.157",
+          "percent": 300,
+          "genes": true
+        },
+        {
+          "layout": "ellipse-spokes",
+          "neighbors": 22,
+          "geneLabels": 0,
+          "aspect": 2.1011378002528445,
+          "viewportAspect": 2.1011378002528445,
+          "overlappingPairs": 0,
+          "allGenesOnConnections": true,
+          "lateralGeneRanking": true,
+          "placement": [
+            {
+              "id": "term_86",
+              "sharedGenes": 75,
+              "lateral": 1,
+              "side": "right"
+            },
+            {
+              "id": "term_50",
+              "sharedGenes": 74,
+              "lateral": 0.9594929736144974,
+              "side": "right"
+            },
+            {
+              "id": "term_53",
+              "sharedGenes": 68,
+              "lateral": 0.8412535328311812,
+              "side": "right"
+            },
+            {
+              "id": "term_94",
+              "sharedGenes": 67,
+              "lateral": 0.6548607339452851,
+              "side": "right"
+            },
+            {
+              "id": "term_60",
+              "sharedGenes": 66,
+              "lateral": 0.41541501300188644,
+              "side": "right"
+            },
+            {
+              "id": "term_73",
+              "sharedGenes": 66,
+              "lateral": 0.14231483827328534,
+              "side": "right"
+            },
+            {
+              "id": "term_81",
+              "sharedGenes": 66,
+              "lateral": 0.142314838273285,
+              "side": "left"
+            },
+            {
+              "id": "term_70",
+              "sharedGenes": 66,
+              "lateral": 0.4154150130018863,
+              "side": "left"
+            },
+            {
+              "id": "term_49",
+              "sharedGenes": 66,
+              "lateral": 0.654860733945285,
+              "side": "left"
+            },
+            {
+              "id": "term_31",
+              "sharedGenes": 67,
+              "lateral": 0.8412535328311813,
+              "side": "left"
+            },
+            {
+              "id": "term_20",
+              "sharedGenes": 72,
+              "lateral": 0.9594929736144973,
+              "side": "left"
+            },
+            {
+              "id": "term_36",
+              "sharedGenes": 74,
+              "lateral": 1,
+              "side": "left"
+            },
+            {
+              "id": "term_57",
+              "sharedGenes": 71,
+              "lateral": 0.9594929736144975,
+              "side": "left"
+            },
+            {
+              "id": "term_79",
+              "sharedGenes": 67,
+              "lateral": 0.8412535328311812,
+              "side": "left"
+            },
+            {
+              "id": "term_51",
+              "sharedGenes": 66,
+              "lateral": 0.6548607339452852,
+              "side": "left"
+            },
+            {
+              "id": "term_71",
+              "sharedGenes": 66,
+              "lateral": 0.41541501300188716,
+              "side": "left"
+            },
+            {
+              "id": "term_87",
+              "sharedGenes": 66,
+              "lateral": 0.14231483827328523,
+              "side": "left"
+            },
+            {
+              "id": "term_93",
+              "sharedGenes": 58,
+              "lateral": 0.14231483827328487,
+              "side": "right"
+            },
+            {
+              "id": "term_72",
+              "sharedGenes": 66,
+              "lateral": 0.4154150130018868,
+              "side": "right"
+            },
+            {
+              "id": "term_59",
+              "sharedGenes": 66,
+              "lateral": 0.6548607339452853,
+              "side": "right"
+            },
+            {
+              "id": "term_82",
+              "sharedGenes": 67,
+              "lateral": 0.8412535328311808,
+              "side": "right"
+            },
+            {
+              "id": "term_61",
+              "sharedGenes": 71,
+              "lateral": 0.9594929736144974,
+              "side": "right"
+            }
+          ],
+          "trials": 8,
+          "overlaps": 0,
+          "wrongGenes": 0,
+          "offSpoke": 0,
+          "rankingViolations": 0,
+          "font": "12.2 px",
+          "autoFit": true,
+          "viewBox": "-2581.606 -887.122 21875.383 10189.67",
+          "percent": 800,
+          "genes": false
+        },
+        {
+          "layout": "ellipse-spokes",
+          "neighbors": 22,
+          "geneLabels": 22,
+          "aspect": 2.1011378002528445,
+          "viewportAspect": 2.1011378002528445,
+          "overlappingPairs": 0,
+          "allGenesOnConnections": true,
+          "lateralGeneRanking": true,
+          "placement": [
+            {
+              "id": "term_86",
+              "sharedGenes": 75,
+              "lateral": 1,
+              "side": "right"
+            },
+            {
+              "id": "term_50",
+              "sharedGenes": 74,
+              "lateral": 0.9594929736144974,
+              "side": "right"
+            },
+            {
+              "id": "term_53",
+              "sharedGenes": 68,
+              "lateral": 0.8412535328311812,
+              "side": "right"
+            },
+            {
+              "id": "term_94",
+              "sharedGenes": 67,
+              "lateral": 0.6548607339452851,
+              "side": "right"
+            },
+            {
+              "id": "term_60",
+              "sharedGenes": 66,
+              "lateral": 0.41541501300188644,
+              "side": "right"
+            },
+            {
+              "id": "term_73",
+              "sharedGenes": 66,
+              "lateral": 0.14231483827328534,
+              "side": "right"
+            },
+            {
+              "id": "term_81",
+              "sharedGenes": 66,
+              "lateral": 0.142314838273285,
+              "side": "left"
+            },
+            {
+              "id": "term_70",
+              "sharedGenes": 66,
+              "lateral": 0.4154150130018863,
+              "side": "left"
+            },
+            {
+              "id": "term_49",
+              "sharedGenes": 66,
+              "lateral": 0.654860733945285,
+              "side": "left"
+            },
+            {
+              "id": "term_31",
+              "sharedGenes": 67,
+              "lateral": 0.8412535328311813,
+              "side": "left"
+            },
+            {
+              "id": "term_20",
+              "sharedGenes": 72,
+              "lateral": 0.9594929736144973,
+              "side": "left"
+            },
+            {
+              "id": "term_36",
+              "sharedGenes": 74,
+              "lateral": 1,
+              "side": "left"
+            },
+            {
+              "id": "term_57",
+              "sharedGenes": 71,
+              "lateral": 0.9594929736144975,
+              "side": "left"
+            },
+            {
+              "id": "term_79",
+              "sharedGenes": 67,
+              "lateral": 0.8412535328311812,
+              "side": "left"
+            },
+            {
+              "id": "term_51",
+              "sharedGenes": 66,
+              "lateral": 0.6548607339452852,
+              "side": "left"
+            },
+            {
+              "id": "term_71",
+              "sharedGenes": 66,
+              "lateral": 0.41541501300188716,
+              "side": "left"
+            },
+            {
+              "id": "term_87",
+              "sharedGenes": 66,
+              "lateral": 0.14231483827328523,
+              "side": "left"
+            },
+            {
+              "id": "term_93",
+              "sharedGenes": 58,
+              "lateral": 0.14231483827328487,
+              "side": "right"
+            },
+            {
+              "id": "term_72",
+              "sharedGenes": 66,
+              "lateral": 0.4154150130018868,
+              "side": "right"
+            },
+            {
+              "id": "term_59",
+              "sharedGenes": 66,
+              "lateral": 0.6548607339452853,
+              "side": "right"
+            },
+            {
+              "id": "term_82",
+              "sharedGenes": 67,
+              "lateral": 0.8412535328311808,
+              "side": "right"
+            },
+            {
+              "id": "term_61",
+              "sharedGenes": 71,
+              "lateral": 0.9594929736144974,
+              "side": "right"
+            }
+          ],
+          "trials": 13,
+          "overlaps": 0,
+          "wrongGenes": 0,
+          "offSpoke": 0,
+          "rankingViolations": 0,
+          "font": "7.3 px",
+          "autoFit": true,
+          "viewBox": "-2751.433 -769.751 36338.213 16918.154",
+          "percent": 800,
+          "genes": true
+        }
+      ],
+      "resized": {
+        "layout": "ellipse-spokes",
+        "neighbors": 22,
+        "geneLabels": 22,
+        "aspect": 1.2841596130592503,
+        "viewportAspect": 1.2841596130592503,
+        "overlappingPairs": 0,
+        "allGenesOnConnections": true,
+        "lateralGeneRanking": true,
+        "placement": [
+          {
+            "id": "term_86",
+            "sharedGenes": 75,
+            "lateral": 1,
+            "side": "right"
+          },
+          {
+            "id": "term_50",
+            "sharedGenes": 74,
+            "lateral": 0.9594929736144974,
+            "side": "right"
+          },
+          {
+            "id": "term_53",
+            "sharedGenes": 68,
+            "lateral": 0.8412535328311812,
+            "side": "right"
+          },
+          {
+            "id": "term_94",
+            "sharedGenes": 67,
+            "lateral": 0.6548607339452851,
+            "side": "right"
+          },
+          {
+            "id": "term_60",
+            "sharedGenes": 66,
+            "lateral": 0.41541501300188644,
+            "side": "right"
+          },
+          {
+            "id": "term_73",
+            "sharedGenes": 66,
+            "lateral": 0.14231483827328534,
+            "side": "right"
+          },
+          {
+            "id": "term_81",
+            "sharedGenes": 66,
+            "lateral": 0.142314838273285,
+            "side": "left"
+          },
+          {
+            "id": "term_70",
+            "sharedGenes": 66,
+            "lateral": 0.4154150130018863,
+            "side": "left"
+          },
+          {
+            "id": "term_49",
+            "sharedGenes": 66,
+            "lateral": 0.654860733945285,
+            "side": "left"
+          },
+          {
+            "id": "term_31",
+            "sharedGenes": 67,
+            "lateral": 0.8412535328311813,
+            "side": "left"
+          },
+          {
+            "id": "term_20",
+            "sharedGenes": 72,
+            "lateral": 0.9594929736144973,
+            "side": "left"
+          },
+          {
+            "id": "term_36",
+            "sharedGenes": 74,
+            "lateral": 1,
+            "side": "left"
+          },
+          {
+            "id": "term_57",
+            "sharedGenes": 71,
+            "lateral": 0.9594929736144975,
+            "side": "left"
+          },
+          {
+            "id": "term_79",
+            "sharedGenes": 67,
+            "lateral": 0.8412535328311812,
+            "side": "left"
+          },
+          {
+            "id": "term_51",
+            "sharedGenes": 66,
+            "lateral": 0.6548607339452852,
+            "side": "left"
+          },
+          {
+            "id": "term_71",
+            "sharedGenes": 66,
+            "lateral": 0.41541501300188716,
+            "side": "left"
+          },
+          {
+            "id": "term_87",
+            "sharedGenes": 66,
+            "lateral": 0.14231483827328523,
+            "side": "left"
+          },
+          {
+            "id": "term_93",
+            "sharedGenes": 58,
+            "lateral": 0.14231483827328487,
+            "side": "right"
+          },
+          {
+            "id": "term_72",
+            "sharedGenes": 66,
+            "lateral": 0.4154150130018868,
+            "side": "right"
+          },
+          {
+            "id": "term_59",
+            "sharedGenes": 66,
+            "lateral": 0.6548607339452853,
+            "side": "right"
+          },
+          {
+            "id": "term_82",
+            "sharedGenes": 67,
+            "lateral": 0.8412535328311808,
+            "side": "right"
+          },
+          {
+            "id": "term_61",
+            "sharedGenes": 71,
+            "lateral": 0.9594929736144974,
+            "side": "right"
+          }
+        ],
+        "trials": 15,
+        "autoFit": true
+      },
+      "hoverStable": true,
+      "manualZoom": {
+        "before": 8.989644155751332,
+        "after": 11.23420676498202
+      },
+      "pdf": true,
+      "errors": []
+    }
+  ]
+}

@@ -4,7 +4,7 @@ Create interactive enrichment maps from your own gene lists, or explore the curr
 
 | Start here | What you can do |
 | --- | --- |
-| **[Explore the atlas](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/gallery.html)** | Browse 30 public maps: 15 ORA and 15 GSEA panels. No installation required. |
+| **[Explore the atlas](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/gallery.html)** | Browse 33 public maps: 17 ORA and 16 GSEA panels. No installation required. |
 | **[Make your own map](docs/MAKE_YOUR_OWN_MAP.md)** | Install the public engine, run the artificial example and substitute your data. |
 | [Use the viewer](docs/VIEWER_GUIDE.md) | Explore modules, connections and genes; adjust text/zoom; export PDF or TSV. |
 | [Cite the tool](docs/CITING.md) | Software citation, BibTeX and atlas/data attribution. |
@@ -24,7 +24,7 @@ Continue with the [vignette](docs/MAKE_YOUR_OWN_MAP.md) to install R packages, p
 
 ## Current atlas
 
-The **30 November 2026** snapshot includes all qualifying panels with at least five full-analysis pathways at within-analysis BH FDR < 0.05. Each network shows at most 100 module-connected terms; corrected outsiders have a separate table. Publication and display filtering do not alter enrichment statistics.
+The **1 December 2026** snapshot includes all qualifying panels with at least five full-analysis pathways at within-analysis BH FDR < 0.05. Each network shows at most 100 module-connected terms; corrected outsiders have a separate table. Publication and display filtering do not alter enrichment statistics.
 
 [Map inventory and counts](docs/ATLAS.md) · [Convergent and divergent findings](docs/BIOLOGICAL_FINDINGS.md) · [Study and annotation attribution](NOTICE.md) · [Verification](docs/VERIFICATION.md)
 
@@ -45,3 +45,7 @@ Use **Cite this repository** or [citation instructions](docs/CITING.md). Also ci
 - `provenance/`, `public_maps.json` — current atlas evidence, verification and map catalog.
 
 Original software is [MIT licensed](LICENSE); bundled dependencies and study/annotation resources retain their [own notices](NOTICE.md). Full biological libraries, raw study inputs, the manuscript and private repository history are not distributed here.
+
+## hiPSC-derived neuronal extension — 1 December 2026
+
+Added Stertz et al. (2021), *Convergent genomic and pharmacological evidence of PI3K/GSK3 signaling alterations in neurons from schizophrenia patients* ([DOI](https://doi.org/10.1038/s41386-020-00924-0); GEO GSE182875). Three panels qualify: combined ORA, higher-expression ORA and signed GSEA. These are count-data reanalyses with strong diagnosis/sex confounding and related donors. Read the [study methods and limitations](docs/STERTZ_2021_HIPSC_NEURONS.md). The original article is open access under CC BY 4.0.

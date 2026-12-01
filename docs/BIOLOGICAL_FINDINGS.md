@@ -50,3 +50,7 @@ The full source titles and map abbreviations are documented in the repository's 
 ## Atlas illustration
 
 <img width="3600" height="3000" alt="image" src="https://github.com/user-attachments/assets/0425fd57-14ce-4c82-9d2f-e3b0cf46b8bd" />
+
+## Subsequent neuronal extension
+
+The synthesis above describes the preceding atlas freeze. Three Stertz hiPSC-derived neuronal reanalysis panels were added on 1 December 2026. They are not incorporated into claims of population-level genetic convergence: diagnosis is strongly confounded with sex and donors are related. See [study methods and limitations](STERTZ_2021_HIPSC_NEURONS.md).
