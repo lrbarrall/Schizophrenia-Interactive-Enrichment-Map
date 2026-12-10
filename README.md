@@ -46,6 +46,3 @@ Use **Cite this repository** or [citation instructions](docs/CITING.md). Also ci
 
 Original software is [MIT licensed](LICENSE); bundled dependencies and study/annotation resources retain their [own notices](NOTICE.md). Full biological libraries, raw study inputs, the manuscript and private repository history are not distributed here.
 
-## hiPSC-derived neuronal extension — 1 December 2026
-
-Added Stertz et al. (2021), *Convergent genomic and pharmacological evidence of PI3K/GSK3 signaling alterations in neurons from schizophrenia patients* ([DOI](https://doi.org/10.1038/s41386-020-00924-0); GEO GSE182875). Three panels qualify: combined ORA, higher-expression ORA and signed GSEA. These are count-data reanalyses with strong diagnosis/sex confounding and related donors. Read the [study methods and limitations](docs/STERTZ_2021_HIPSC_NEURONS.md). The original article is open access under CC BY 4.0.
