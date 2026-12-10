@@ -34,3 +34,7 @@ The archived engine wheel and matching extracted source are included under `soft
 ## hiPSC-derived neuronal extension — 1 December 2026
 
 Added Stertz et al. (2021), *Convergent genomic and pharmacological evidence of PI3K/GSK3 signaling alterations in neurons from schizophrenia patients* ([DOI](https://doi.org/10.1038/s41386-020-00924-0); GEO GSE182875). Three panels qualify: combined ORA, higher-expression ORA and signed GSEA. These are count-data reanalyses with strong diagnosis/sex confounding and related donors. Read the [study methods and limitations](docs/STERTZ_2021_HIPSC_NEURONS.md). The original article is open access under CC BY 4.0.
+
+## Heart failure GSEA vignette example
+
+The worked example uses derived enrichment results from Ramirez Flores et al. (2021), *Consensus Transcriptional Landscape of Human End-Stage Heart Failure*. The displayed P values, adjusted P values, ES, NES and leading-edge genes come from the ReHeaT author's published results. The processed-data archive is attributed under CC BY 4.0. Gene sets were drawn from MSigDB collections downloaded by the authors in December 2019. The example links to the upstream results and publishes the atlas-filtered interactive display. [Study](https://doi.org/10.1161/JAHA.120.019667) · [ReHeaT source](https://github.com/saezlab/reheat/tree/3af79e23d1ce4245f5fa6c2baf13b1a57d37e0d8/data) · [Processed-data archive](https://doi.org/10.5281/zenodo.3797044) · [MSigDB terms](https://www.gsea-msigdb.org/gsea/msigdb_license_terms.jsp)

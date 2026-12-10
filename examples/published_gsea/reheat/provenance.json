@@ -1,0 +1,30 @@
+{
+  "mode": "published GSEA with atlas display selection and layout",
+  "input_sha256": "bf9f83f4605bc009584ade306d6dd4b964ee6baf853adba10c927d676c8f4d28",
+  "supplied_tests": 5998,
+  "corrected_terms": 0,
+  "corrected_in_modules": 0,
+  "other_significant": 0,
+  "display_config": {
+    "nominal_p_cutoff": 0.05,
+    "min_hits": 3,
+    "min_shared_genes": 2,
+    "min_jaccard": 0.15,
+    "min_module_terms": 3,
+    "stability_runs": 0,
+    "apply_source_caps": false
+  },
+  "context": {
+    "candidates": 533,
+    "eligible_before_cap": 365,
+    "terms": 74,
+    "edges": 185,
+    "groups": 9
+  },
+  "outputs": {
+    "index.html": "94947b77b333bf5796c6eb516c279eaed380fc940ecafb89802bc6f6c3a8c8a1",
+    "map_data.json": "8620100cf73e4c71fc746107c5adb94b3ed0f9f33d35c266558d5f6005eadc66",
+    "map.svg": "3aad24243a025157f51be1a4a30131f6f9b7c05ff895bbee33e4ddd9eea3977e",
+    "context.svg": "776c58c6653978fcb5e553595bebbdf8dc8316a3c64d47706af8cd77ddcb8d54"
+  }
+}
