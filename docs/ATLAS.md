@@ -49,6 +49,4 @@ The public subset is selected by corrected-pathway count; it is not a performanc
 
 Full study titles, map abbreviations and annotation attribution are in [NOTICE.md](../NOTICE.md). The machine-readable catalog is [public_maps.json](../public_maps.json).
 
-## hiPSC-derived neuronal extension — 1 December 2026
 
-Added Stertz et al. (2021), *Convergent genomic and pharmacological evidence of PI3K/GSK3 signaling alterations in neurons from schizophrenia patients* ([DOI](https://doi.org/10.1038/s41386-020-00924-0); GEO GSE182875). Three panels qualify: combined ORA, higher-expression ORA and signed GSEA. These are count-data reanalyses with strong diagnosis/sex confounding and related donors. Read the [study methods and limitations](STERTZ_2021_HIPSC_NEURONS.md). The original article is open access under CC BY 4.0.
